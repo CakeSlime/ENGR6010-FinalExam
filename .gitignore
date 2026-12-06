@@ -10,6 +10,14 @@ runs/*/plugins/
 /gpu_verification/
 /training_runs/*
 
+# Exact matched simulation set needed to reproduce segmented Q1 forecasts.
+!/training_runs/q1_overnight_20261204-220831/
+/training_runs/q1_overnight_20261204-220831/**
+!/training_runs/q1_overnight_20261204-220831/validation/
+!/training_runs/q1_overnight_20261204-220831/validation/*.npz
+!/training_runs/q1_overnight_20261204-220831/validation/SHA256SUMS
+!/training_runs/q1_overnight_20261204-220831/validation/collection.jsonl
+
 # Keep the selected VLA model and compact evaluation evidence publishable.
 !/training_runs/vla_500_20261204-211308/
 /training_runs/vla_500_20261204-211308/**
