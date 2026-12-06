@@ -1,0 +1,30 @@
+[
+  {
+    "layout": 110,
+    "target": "red",
+    "steps": 200,
+    "reason": "timeout",
+    "final_error_m": 0.17747465429683465
+  },
+  {
+    "layout": 110,
+    "target": "blue",
+    "steps": 82,
+    "reason": "arrival",
+    "final_error_m": 0.11712815047621057
+  },
+  {
+    "layout": 111,
+    "target": "red",
+    "steps": 200,
+    "reason": "timeout",
+    "final_error_m": 0.2795450428494836
+  },
+  {
+    "layout": 111,
+    "target": "blue",
+    "steps": 200,
+    "reason": "timeout",
+    "final_error_m": 0.1881740516770978
+  }
+]

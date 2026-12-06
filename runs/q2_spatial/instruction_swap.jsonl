@@ -1,0 +1,4 @@
+{"mirrored": false, "instruction": "Inspect the red station", "stop": false, "requested_vx_mps": 0.1284564208984375, "requested_yaw_radps": -0.39664917290210727}
+{"mirrored": false, "instruction": "Inspect the blue station", "stop": false, "requested_vx_mps": 0.11968910694122314, "requested_yaw_radps": 0.4239264339208603}
+{"mirrored": true, "instruction": "Inspect the red station", "stop": false, "requested_vx_mps": 0.1389971923828125, "requested_yaw_radps": 0.3872472256422043}
+{"mirrored": true, "instruction": "Inspect the blue station", "stop": false, "requested_vx_mps": 0.126663818359375, "requested_yaw_radps": -0.44283281564712523}

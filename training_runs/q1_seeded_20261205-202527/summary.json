@@ -1,0 +1,141 @@
+{
+  "stages": [
+    {
+      "step": 5000,
+      "forecast": [
+        {
+          "horizon": 1,
+          "windows": 74,
+          "trajectories": 24,
+          "model_mae_m": 0.5442354868392687,
+          "persistence_mae_m": 0.03925537616069542
+        },
+        {
+          "horizon": 5,
+          "windows": 74,
+          "trajectories": 24,
+          "model_mae_m": 0.5808174634301985,
+          "persistence_mae_m": 0.1251740690975173
+        },
+        {
+          "horizon": 15,
+          "windows": 74,
+          "trajectories": 24,
+          "model_mae_m": 0.6062609110329602,
+          "persistence_mae_m": 0.29189544865811196
+        }
+      ],
+      "navigation": {
+        "nominal": {
+          "arrivals": 0,
+          "trials": 4,
+          "reasons": {
+            "collision": 3,
+            "timeout": 1
+          },
+          "mean_final_error_m": 0.8896857180624934
+        },
+        "recovery": {
+          "arrivals": 0,
+          "trials": 4,
+          "reasons": {
+            "collision": 3,
+            "timeout": 1
+          },
+          "mean_final_error_m": 0.6307088359334931
+        }
+      }
+    },
+    {
+      "step": 10000,
+      "forecast": [
+        {
+          "horizon": 1,
+          "windows": 74,
+          "trajectories": 24,
+          "model_mae_m": 0.5327265540490279,
+          "persistence_mae_m": 0.03925537616069542
+        },
+        {
+          "horizon": 5,
+          "windows": 74,
+          "trajectories": 24,
+          "model_mae_m": 0.5543157256938316,
+          "persistence_mae_m": 0.1251740690975173
+        },
+        {
+          "horizon": 15,
+          "windows": 74,
+          "trajectories": 24,
+          "model_mae_m": 0.5879659737284119,
+          "persistence_mae_m": 0.29189544865811196
+        }
+      ],
+      "navigation": {
+        "nominal": {
+          "arrivals": 0,
+          "trials": 4,
+          "reasons": {
+            "collision": 3,
+            "timeout": 1
+          },
+          "mean_final_error_m": 0.8769994227249712
+        },
+        "recovery": {
+          "arrivals": 0,
+          "trials": 4,
+          "reasons": {
+            "collision": 4
+          },
+          "mean_final_error_m": 0.6583305280853881
+        }
+      }
+    },
+    {
+      "step": 20000,
+      "forecast": [
+        {
+          "horizon": 1,
+          "windows": 74,
+          "trajectories": 24,
+          "model_mae_m": 0.4798363229712924,
+          "persistence_mae_m": 0.03925537616069542
+        },
+        {
+          "horizon": 5,
+          "windows": 74,
+          "trajectories": 24,
+          "model_mae_m": 0.5001037052354297,
+          "persistence_mae_m": 0.1251740690975173
+        },
+        {
+          "horizon": 15,
+          "windows": 74,
+          "trajectories": 24,
+          "model_mae_m": 0.5523302095967371,
+          "persistence_mae_m": 0.29189544865811196
+        }
+      ],
+      "navigation": {
+        "nominal": {
+          "arrivals": 0,
+          "trials": 4,
+          "reasons": {
+            "collision": 3,
+            "timeout": 1
+          },
+          "mean_final_error_m": 0.9284394538336641
+        },
+        "recovery": {
+          "arrivals": 0,
+          "trials": 4,
+          "reasons": {
+            "collision": 2,
+            "timeout": 2
+          },
+          "mean_final_error_m": 0.8083254083501648
+        }
+      }
+    }
+  ]
+}

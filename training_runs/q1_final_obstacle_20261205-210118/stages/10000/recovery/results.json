@@ -1,0 +1,30 @@
+[
+  {
+    "layout": 210,
+    "target": "red",
+    "steps": 135,
+    "reason": "collision",
+    "final_error_m": 0.41342474936181256
+  },
+  {
+    "layout": 210,
+    "target": "blue",
+    "steps": 173,
+    "reason": "collision",
+    "final_error_m": 0.8937183691329721
+  },
+  {
+    "layout": 211,
+    "target": "red",
+    "steps": 142,
+    "reason": "collision",
+    "final_error_m": 0.7502481190737649
+  },
+  {
+    "layout": 211,
+    "target": "blue",
+    "steps": 119,
+    "reason": "collision",
+    "final_error_m": 0.7426833206535408
+  }
+]

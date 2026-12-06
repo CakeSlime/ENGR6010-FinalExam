@@ -1,0 +1,72 @@
+[
+  {
+    "layout": 510,
+    "target": "red",
+    "steps": 70,
+    "reason": "arrival",
+    "final_error_m": 0.07067479007023178
+  },
+  {
+    "layout": 510,
+    "target": "blue",
+    "steps": 200,
+    "reason": "timeout",
+    "final_error_m": 0.21687195568423737
+  },
+  {
+    "layout": 511,
+    "target": "red",
+    "steps": 79,
+    "reason": "arrival",
+    "final_error_m": 0.13580428549608922
+  },
+  {
+    "layout": 511,
+    "target": "blue",
+    "steps": 200,
+    "reason": "timeout",
+    "final_error_m": 0.18146519787813942
+  },
+  {
+    "layout": 512,
+    "target": "red",
+    "steps": 200,
+    "reason": "timeout",
+    "final_error_m": 0.19265797986420197
+  },
+  {
+    "layout": 512,
+    "target": "blue",
+    "steps": 48,
+    "reason": "arrival",
+    "final_error_m": 0.12072241968002481
+  },
+  {
+    "layout": 513,
+    "target": "red",
+    "steps": 50,
+    "reason": "arrival",
+    "final_error_m": 0.11875183285257009
+  },
+  {
+    "layout": 513,
+    "target": "blue",
+    "steps": 200,
+    "reason": "timeout",
+    "final_error_m": 0.30738246407552927
+  },
+  {
+    "layout": 514,
+    "target": "red",
+    "steps": 200,
+    "reason": "timeout",
+    "final_error_m": 0.1671948199469579
+  },
+  {
+    "layout": 514,
+    "target": "blue",
+    "steps": 66,
+    "reason": "arrival",
+    "final_error_m": 0.1192136289721984
+  }
+]
