@@ -1,5 +1,5 @@
 # Project handoff
 
-Open [FINAL_EXAM_STATUS.md](FINAL_EXAM_STATUS.md) for the final experiment ledger, checkpoints, reproduction commands, and outstanding lab and submission items. The [submission index](submission/README.md) links the current simulation figures, machine-readable scores, and demonstrations. The Word and PDF files under `reports/` are earlier drafts.
+Open the [submission index](submission/README.md) for the final Word reports, simulation videos, training data, machine-readable results and outstanding exam deliverables. [FINAL_EXAM_STATUS.md](FINAL_EXAM_STATUS.md) contains the experiment ledger and reproduction commands. The Word and PDF files under `reports/` are earlier drafts.
 
-Use the [supervised checklist](GO2_SUPERVISED_CHECKLIST.md) for the separate stationary Go2 session. Physical camera and LiDAR capture is still pending. Keep both models in offline shadow mode during that session.
+Use the [lab quickstart](LAB_TEST_QUICKSTART.md) for the stationary Go2 session. Keep both models in control-disabled shadow mode. Physical camera and LiDAR capture is pending.

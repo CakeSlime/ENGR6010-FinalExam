@@ -1,6 +1,17 @@
-# Simulation evidence
+# ENGR 6010 final exam submission
 
-The parent [final exam status](../FINAL_EXAM_STATUS.md) identifies the selected checkpoints and reports the complete simulation suites. The [Go2 checklist](../GO2_SUPERVISED_CHECKLIST.md) covers stationary capture and offline replay. Physical robot evidence is still pending.
+| | Question 1 · DreamerV3 | Question 2 · Spatial VLA |
+|---|---|---|
+| Final Word report | [Q1 report](../final_reports/ENGR6010_Final_Exam_Q1_DreamerV3_Tyler_ODonnell.docx) | [Q2 report](../final_reports/ENGR6010_Final_Exam_Q2_VLA_Tyler_ODonnell.docx) |
+| Simulation video | [Q1 MP4](videos/Q1_DreamerV3_Simulation.mp4) | [Q2 MP4](videos/Q2_VLA_Simulation.mp4) |
+| Final YouTube video with physical segment | Pending physical footage and upload | Pending physical footage and upload |
+| Narration | [Q1 script](../final_reports/ENGR6010_Q1_Video_Narration.md) | [Q2 script](../final_reports/ENGR6010_Q2_Video_Narration.md) |
+| Collected training data | [Q1 expert seeding and online replay](data/README.md) | [Q2 expert and corrective demonstrations](data/README.md) |
+| Reproduction and measured results | [Q1 results](../FINAL_EXAM_STATUS.md#q1--dreamerv3) · [Q1 checkpoints and trial data](evidence/q1/README.md) | [Q2 results](../FINAL_EXAM_STATUS.md#q2--spatial-vision-language-action-policy) · [Q2 selection](evidence/q2/selection.json) |
+
+The [model manifest](evidence/model_manifest.json) records the frozen checkpoint paths and SHA-256 hashes. The [exam requirements checklist](../final_reports/ENGR6010_Final_Exam_Requirements_Checklist.md) maps the official slide requirements to evidence. Follow the [final delivery checklist](FINAL_SUBMISSION_CHECKLIST.md) and [video upload instructions](VIDEO_UPLOAD.md) after collecting physical footage. [GitHub repository](https://github.com/CakeSlime/ENGR6010-FinalExam)
+
+Physical testing remains pending. The [lab quickstart](../LAB_TEST_QUICKSTART.md), [printable checklist](../LAB_PRINTABLE_CHECKLIST.pdf) and [supervised checklist](../GO2_SUPERVISED_CHECKLIST.md) cover stationary capture and offline model proposals.
 
 ## Figures
 
@@ -18,4 +29,4 @@ The parent [final exam status](../FINAL_EXAM_STATUS.md) identifies the selected 
 - [Q2 arrival](demonstrations/q2/fresh_900_red.gif) and [Q2 timeout](demonstrations/q2/fresh_905_blue.gif) are examples from the selected canonical suite.
 - [Q2 paraphrase timeout](demonstrations/q2/fresh-text_1100_red.gif) and [Q2 paraphrase arrival](demonstrations/q2/fresh-text_1203_blue.gif) illustrate the weaker language transfer.
 
-The full tables are the performance record. No physical motion evidence is represented in these clips. The `reports/` directory at the repository root holds earlier drafts.
+The full tables are the performance record. All clips above show simulation. Earlier report drafts are in `reports/`.

@@ -1,5 +1,7 @@
 # Go2 supervised testing checklist
 
+Start with the unified [lab quickstart](LAB_TEST_QUICKSTART.md) and [one-page print sheet](LAB_PRINTABLE_CHECKLIST.pdf).
+
 The preliminary interface is `shadow_go2.py`. It loads existing checkpoints and scores local JSONL recordings in order on CPU. It opens no robot connection and writes proposal records to standard output. The proposals are in simulator command units and are evidence for review. The instructor or lab supervisor controls any later hardware commissioning.
 
 ## Stationary sensor preflight

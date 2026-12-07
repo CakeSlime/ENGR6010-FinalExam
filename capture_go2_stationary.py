@@ -5,6 +5,7 @@ from contextlib import ExitStack
 import json
 import math
 from pathlib import Path
+import signal
 import subprocess
 import sys
 import time
@@ -69,6 +70,10 @@ def capture(buffers, output, seconds, max_age, decode_cloud, save_image):
     last_receipt = dict.fromkeys(buffers)
     largest_gap = dict.fromkeys(buffers, 0.0)
     receipt_times = {name: [] for name in buffers}
+    last_device_time = dict.fromkeys(buffers)
+    usable_device_times = dict.fromkeys(buffers, 0)
+    repeated_device_times = dict.fromkeys(buffers, 0)
+    regressed_device_times = dict.fromkeys(buffers, 0)
     started = time.monotonic()
     with ExitStack() as stack:
         logs = {
@@ -93,6 +98,15 @@ def capture(buffers, output, seconds, max_age, decode_cloud, save_image):
                 last_sequence[name] = sequence
                 last_receipt[name] = receipt
                 receipt_times[name].append(receipt)
+                device_time = row.get("source_time")
+                if device_time:
+                    stamp = (device_time["sec"], device_time["nanosec"])
+                    if stamp > (0, 0) and 0 <= stamp[1] < 1000000000:
+                        last = last_device_time[name]
+                        usable_device_times[name] += 1
+                        repeated_device_times[name] += last == stamp
+                        regressed_device_times[name] += last is not None and stamp < last
+                        last_device_time[name] = stamp
             time.sleep(0.01)
     finished = time.monotonic()
     summary = {}
@@ -104,6 +118,9 @@ def capture(buffers, output, seconds, max_age, decode_cloud, save_image):
             max_sample_gap_s=largest_gap[name] if counts[name] > 1 else None,
             last_receipt_age_s=age,
             fresh_at_end=bool(counts[name] >= 2 and current),
+            usable_device_timestamps=usable_device_times[name],
+            repeated_device_timestamps=repeated_device_times[name],
+            regressed_device_timestamps=regressed_device_times[name],
         )
     timing = {}
     for name in ("camera", "lidar"):
@@ -117,24 +134,44 @@ def capture(buffers, output, seconds, max_age, decode_cloud, save_image):
     return summary, timing
 
 
+def capture_with_camera(camera, buffers, output, seconds, max_age, decode_cloud, save_image):
+    camera.start()
+    try:
+        return capture(buffers, output, seconds, max_age, decode_cloud, save_image)
+    finally:
+        camera.stop()
+        camera.join(timeout=4.0)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--group-root", required=True, type=Path)
-    parser.add_argument("--iface", required=True, help="Lab-approved SDK2 Ethernet interface")
-    parser.add_argument("--out", required=True, type=Path)
+    parser.add_argument("--iface", help="Lab-approved SDK2 Ethernet interface")
+    parser.add_argument("--out", type=Path)
+    parser.add_argument("--check-only", action="store_true",
+                        help="Verify local source and SDK imports without initializing DDS")
     parser.add_argument("--seconds", type=float, default=8.0)
     parser.add_argument("--max-age-s", type=float, default=1.0, help="End-of-capture diagnostic")
     args = parser.parse_args()
     if not all(math.isfinite(value) and value > 0 for value in (args.seconds, args.max_age_s)):
         parser.error("Capture duration and freshness diagnostic must be positive and finite")
+    if not args.check_only and (not args.iface or args.out is None):
+        parser.error("Capture requires --iface and --out")
 
-    stream = verified_stream_dir(args.group_root)
-    sys.path.insert(0, str(stream))
-    import cv2
-    import yaml
-    from camera import CameraThread
-    from lidar import LidarSource, StateSource, pointcloud2_to_xyz
-    from unitree_sdk2py.core.channel import ChannelFactoryInitialize
+    try:
+        stream = verified_stream_dir(args.group_root)
+        sys.path.insert(0, str(stream))
+        import cv2
+        import yaml
+        from camera import CameraThread
+        from lidar import LidarSource, StateSource, pointcloud2_to_xyz
+        from unitree_sdk2py.core.channel import ChannelFactoryInitialize
+        from unitree_sdk2py.go2.video.video_client import VideoClient
+    except (ImportError, OSError, ValueError, subprocess.CalledProcessError) as exc:
+        parser.exit(1, f"Local Go2 source or SDK check failed: {exc}\n")
+    if args.check_only:
+        print("Reviewed camera/LiDAR sources and local SDK2 imports verified. DDS not initialized.")
+        return
 
     cfg = yaml.safe_load((stream / "config.yaml").read_text())
     args.out.mkdir(parents=True)
@@ -147,15 +184,22 @@ def main():
         if not cv2.imwrite(str(path), frame):
             raise OSError(f"Cannot write {path}")
 
-    camera.start()
+    def stop_capture(_signum, _frame):
+        raise InterruptedError("Stationary capture interrupted")
+
+    original_handler = signal.signal(signal.SIGTERM, stop_capture)
     try:
-        summary, timing = capture(
+        summary, timing = capture_with_camera(
+            camera,
             {"camera": camera.buffer, "lidar": lidar.latest, "odometry": state.sport},
             args.out, args.seconds, args.max_age_s, pointcloud2_to_xyz, save_image,
         )
+    except (OSError, ValueError, RuntimeError, KeyboardInterrupt) as exc:
+        (args.out / "capture_error.json").write_text(json.dumps(
+            dict(mode="stationary_sensor_capture", error=str(exc) or "Interrupted"), indent=2) + "\n")
+        parser.exit(1, f"Capture stopped: {exc or 'interrupted'}. Retain partial logs.\n")
     finally:
-        camera.stop()
-        camera.join(timeout=4.0)
+        signal.signal(signal.SIGTERM, original_handler)
     report = dict(
         mode="stationary_sensor_capture", lidar_topic=LIDAR_TOPIC,
         camera_device_timestamp_available=False, timestamp_basis="host_monotonic_receipt",

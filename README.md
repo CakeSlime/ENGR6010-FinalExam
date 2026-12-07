@@ -4,7 +4,14 @@
 
 A physically actuated MuJoCo Go2 inspects one of two colored stations. Q1 receives a numerical waypoint and learns a DreamerV3 world model and navigation policy. Q2 receives an RGB image and a text instruction and learns a spatial vision-language-action policy. Both use the same simulated gait controller and success criteria.
 
-Start with [FINAL_EXAM_STATUS.md](FINAL_EXAM_STATUS.md) for measured results, selected checkpoints and precise reproduction commands. [Submission evidence](submission/README.md) indexes the figures, machine-readable results, and policy-generated simulation clips. The [stationary Go2 checklist](GO2_SUPERVISED_CHECKLIST.md) covers the separate supervised lab session. All run results reported here are simulation.
+| Deliverable | Location |
+|---|---|
+| Final reports, videos and exam checklist | [Submission index](submission/README.md) |
+| Collected training data and provenance | [Dataset index and verification](submission/data/README.md) |
+| Selected checkpoints, scores and commands | [Experiment results](FINAL_EXAM_STATUS.md) · [Checkpoint manifest](submission/evidence/model_manifest.json) |
+| Stationary Go2 lab session | [Lab quickstart](LAB_TEST_QUICKSTART.md) · [Supervised checklist](GO2_SUPERVISED_CHECKLIST.md) |
+
+All reported model performance comes from simulation. The selected Q1 model cut current obstacle-ray reconstruction error from 1.706 to 0.853 m, with 0/20 fresh arrivals, 11 collisions and worse aggregate forecasts. The selected Q2 model achieved 31/40 fresh canonical arrivals and 1/20 with paraphrased instructions. Physical testing and final video links are pending.
 
 ## Model and task
 
@@ -29,8 +36,8 @@ source env.sh
 Use segmented **CPU** training for Q1. The RTX 4000 Ada encountered a long-run CUDA Xid 31 fault, and CPU checkpoint resume and training were verified. Use PyTorch **CUDA** for Q2. Test outputs go into fresh directories so earlier evidence stays intact.
 
 - Q1 procedure and original weighted ablation are in [FINAL_Q1_EXPERIMENT.md](FINAL_Q1_EXPERIMENT.md). The final handoff documents the additional 2× ablation and stop-practice experiment.
-- Q2 training data can be regenerated in a fresh directory with `./collect_training.sh training_runs/vla_reproduction_data`. Set `VLA_RECORDINGS=training_runs/vla_reproduction_data/recordings` when running `run_vla_experiment.sh`. The final handoff lists the selected replay and scoring options.
-- [PUBLICATION_NOTES.md](PUBLICATION_NOTES.md) lists exact matched validation files and how to regenerate local-only artifacts. [GPU_SETUP_STATUS.md](GPU_SETUP_STATUS.md), [SATURDAY_STATUS.md](SATURDAY_STATUS.md), and [TRAINING_INSTRUCTIONS.md](TRAINING_INSTRUCTIONS.md) are historical development notes.
+- Use the collected files or regenerate Q2 training data in a fresh directory with `./collect_training.sh training_runs/vla_reproduction_data`. Use `VLA_RECORDINGS=training_runs/vla_reproduction_data/recordings` when running `run_vla_experiment.sh`. See the [dataset index](submission/data/README.md) for the exact offline split and corrective labels.
+- [PUBLICATION_NOTES.md](PUBLICATION_NOTES.md) identifies matched validation files, model provenance and upstream licenses. [GPU_SETUP_STATUS.md](GPU_SETUP_STATUS.md), [SATURDAY_STATUS.md](SATURDAY_STATUS.md), and [TRAINING_INSTRUCTIONS.md](TRAINING_INSTRUCTIONS.md) record development and smoke tests.
 
 ## Attribution
 

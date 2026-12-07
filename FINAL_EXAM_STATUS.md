@@ -40,7 +40,7 @@ All scan errors are in metres. Forecast columns are in horizon order 1/5/15. Tra
 | 2× obstacle 20,000 | 0/8 | 3/8 | 0.899 | 1.227 | 0.586/0.575/0.685 | 1.340/1.455/1.572 | 2,500 / 14.83 min |
 | 3× with stop practice 10,000 | 0/8 | 6/8 | 0.613 | 1.026 | 0.755/0.752/0.821 | 1.039/1.123/1.326 | 1,250 / 11.60 min |
 
-The 24 matched scan trajectories and 74 windows gave persistence MAE 0.039/0.125/0.292 m. The 2× run interpolated the forecast tradeoff and reduced collisions relative to the unweighted control. The stop-practice run had three positive online terminal rewards and reached a smaller development endpoint error, with six collisions and zero arrivals at 10,000 steps. The selection was locked before opening fresh scenarios, using arrivals, collisions, endpoint error and obstacle MAE in that order. The 3× 20,000-step model won on development collisions. Its stronger obstacle reconstruction came with worse maximum-range and aggregate forecast error. This is the selected Q1 model for the final evidence. Every development trial timed out.
+The 24 matched scan trajectories and 74 windows gave persistence MAE 0.039/0.125/0.292 m. The 2× run interpolated the forecast tradeoff and reduced collisions relative to the unweighted control. The stop-practice run had three positive online terminal rewards and reached a smaller development endpoint error, with six collisions and zero arrivals at 10,000 steps. The selection was locked before opening fresh scenarios, using arrivals, collisions, endpoint error and obstacle MAE in that order. The 3× 20,000-step model won on development collisions. Its stronger obstacle reconstruction came with worse maximum-range and aggregate forecast error. All eight development trials for this selected model timed out.
 
 ### Frozen fresh results
 
@@ -75,7 +75,7 @@ On the selected checkpoint’s first fresh canonical frame, the red and blue ins
 
 The fresh canonical comparison used layouts 900–909 and recovery layouts 1000–1009, red and blue at every layout. The corrective operating point improved arrivals from **26/40 (65%) to 31/40 (77.5%)**. Nominal arrivals increased from 15/20 to 17/20 and recovery arrivals from 11/20 to 14/20. Mean target error fell from 0.155 to 0.137 m. The remaining failures were timeouts and neither model collided in this suite. This closed-loop improvement falls short of the 80% canonical fresh target.
 
-The paraphrase test used nominal layouts 1100–1104 and recovery layouts 1200–1204. Both the reference and selected head reached **1/20**. Mean endpoint error was 0.360 and 0.358 m respectively. On one fixed frame the corrective head retained the correct marker-color weights (above 0.9996) for both paraphrases, while the learned commands shifted. For example, the red paraphrase raised normalized forward output from 0.338 to 0.796 and reduced yaw from 0.990 to 0.269. The language branch recognized the color on that frame, while the policy actions generalized poorly to wording beyond the training templates. Report the canonical results and this limitation separately.
+The paraphrase test used nominal layouts 1100–1104 and recovery layouts 1200–1204. Both the reference and selected head reached **1/20**. Mean endpoint error was 0.360 and 0.357 m respectively. On one fixed frame the corrective head retained the correct marker-color weights (above 0.9996) for both paraphrases, while the learned commands shifted. For example, the red paraphrase raised normalized forward output from 0.338 to 0.796 and reduced yaw from 0.990 to 0.269. The language branch recognized the color on that frame, while the policy actions generalized poorly to wording beyond the training templates.
 
 The first final-evaluation shell exited at its tail after writing all four trial tables. A subsequent run of the stable script verified the completed outputs and exited 0. Full data remain in `training_runs/vla_mission/`.
 
@@ -85,13 +85,13 @@ No physical Go2 sensor connection, command, or motion was made. [The supervised 
 
 A supervised lab session still needs the actual Go2 variant and firmware, approved interface and SDK environment, calibrated camera and LiDAR extrinsics, measured body velocities, source-clock alignment and verified conversion to the 36-ray frame. Q1 additionally needs a registered goal and previous accepted command. Physical behavior and autonomous authorization remain outstanding.
 
-The professor’s original prompt and grading rubric were unavailable in the existing workspace and connected sources searched. A requirements-to-evidence crosswalk is pending those materials. Please supply the original prompt and rubric so the remaining official requirements can be mapped without guessing.
+The professor’s eight-slide `Final Exam.pptx` is the official instruction document. The [requirements checklist](final_reports/ENGR6010_Final_Exam_Requirements_Checklist.md) maps its deliverables and theory questions to the current evidence. The course deck is kept outside the repository.
 
 ## Repository and handoff
 
 The reviewed initial commit is `fa7cd5234710c23b7f7222ad3659437e2df44179`. Its verified local bundle and SHA-256 sidecar are under `training_runs/reviewed_git_backup/`. Commit `8f9d8aa` added the exact matched forecast set and publication notes. A clean clone at that revision reproduced all 222 archived forecast rows. Local experiment and hardware tools are in commit `2fcefa0`.
 
-The public push to the configured GitHub origin was blocked by automatic approval review because the initial committed payload includes named reports, model weights and simulation data. The exact payload confirmation is pending. The local repository and bundle are retained, and no public push occurred. [Publication notes](PUBLICATION_NOTES.md) document pinned third-party attribution, local artifacts, and reproduction.
+The earliest public push attempt was blocked by automatic approval review. [Publication notes](PUBLICATION_NOTES.md) document the reviewed payload, upstream attribution and reproduction. The [submission index](submission/README.md) identifies the current delivery files.
 
 [Simulation evidence index](submission/README.md) links the figures, measured tables, and clips. Earlier report drafts remain in `reports/`. The compact local ChatGPT Work handoff at `training_runs/ENGR6010_Final_Exam_ChatGPT_Work_20261207.zip` includes this status, figures, selected machine-readable data, clips, source references, and archival copies of those drafts.
 
@@ -133,4 +133,4 @@ VLA_RECORDINGS=training_runs/vla_reproduction_data/recordings \
 ./run_vla_experiment.sh final training_runs/vla_reproduction
 ```
 
-Finish the exam with these comparisons, the official rubric crosswalk once supplied, and the separate stationary sensor capture. Preserve the unsuccessful examples alongside the useful tests.
+The [final delivery checklist](submission/FINAL_SUBMISSION_CHECKLIST.md) tracks the remaining physical evidence and video links.

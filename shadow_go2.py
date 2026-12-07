@@ -29,6 +29,14 @@ def finite_vector(value, size):
     return vector
 
 
+def capture_file(root, name):
+    relative = Path(name)
+    path = (root / relative).resolve()
+    if relative.is_absolute() or not path.is_relative_to(root.resolve()):
+        raise ValueError("Capture asset must stay within its recording folder")
+    return path
+
+
 def q1_observation(row, first):
     scan = finite_vector(row["range_m"], 36)
     if np.any((scan < 0) | (scan > 4)):
@@ -41,6 +49,14 @@ def q1_observation(row, first):
     if first and np.any(previous != 0):
         raise ValueError("A new Q1 recording must begin with a zero previous command")
     return np.concatenate((scan / 4, target / 4, velocity, previous)).astype(np.float32)
+
+
+def physical_proposal(action):
+    """Apply the simulator's forward-only convention after validating bounds."""
+    command = finite_vector(action, 2)
+    if np.any(np.abs(command) > 1.000001):
+        raise ValueError("Policy proposal outside the normalized command range")
+    return np.clip(command, [0, -1], 1) * MAX_SPEED
 
 
 def main():
@@ -59,14 +75,21 @@ def main():
     if not 0 < args.q2_stop_threshold < 1:
         parser.error("--q2-stop-threshold must be between zero and one")
     if not args.validate_only:
-        with redirect_stdout(sys.stderr):
-            if args.model == "q1":
-                decide = policy_q1(args.run, platform="cpu", recorded_previous=True)(args.target)
-            else:
-                decide = policy_q2(
-                    args.run, str(args.weights.resolve()), device="cpu",
-                    stop_threshold=args.q2_stop_threshold,
-                )(args.target)
+        try:
+            with redirect_stdout(sys.stderr):
+                if args.model == "q1":
+                    if not (args.run / "config.yaml").is_file() or not (args.run / "ckpt/latest").is_file():
+                        raise FileNotFoundError(f"config.yaml or ckpt/latest missing under {args.run}")
+                    decide = policy_q1(args.run, platform="cpu", recorded_previous=True)(args.target)
+                else:
+                    if not (args.run / "head.pt").is_file() or not args.weights.is_file():
+                        raise FileNotFoundError(f"head.pt missing under {args.run}, or weights missing at {args.weights}")
+                    decide = policy_q2(
+                        args.run, str(args.weights.resolve()), device="cpu",
+                        stop_threshold=args.q2_stop_threshold,
+                    )(args.target)
+        except (OSError, ValueError, RuntimeError, AssertionError) as exc:
+            parser.exit(1, f"Unable to load {args.model.upper()} model: {exc}\n")
 
     previous_time = None
     packets = 0
@@ -83,14 +106,14 @@ def main():
                 if args.model == "q1":
                     camera, obs = None, q1_observation(row, first)
                 else:
-                    with Image.open(args.recording.parent / row["frame"]) as image:
+                    with Image.open(capture_file(args.recording.parent, row["frame"])) as image:
                         camera, obs = RecordedCamera(np.asarray(image.convert("RGB"))), None
                 if not args.validate_only:
                     started = time.perf_counter()
                     with redirect_stdout(sys.stderr):
                         action = decide(camera, obs, first, 0.0)
                     inference_ms = 1000 * (time.perf_counter() - started)
-                    vx, yaw = np.clip(finite_vector(action, 2), [0, -1], 1) * MAX_SPEED
+                    vx, yaw = physical_proposal(action)
             except (KeyError, OSError, TypeError, ValueError) as exc:
                 raise SystemExit(f"{args.recording}:{line_number}: {exc}") from exc
             previous_time = timestamp

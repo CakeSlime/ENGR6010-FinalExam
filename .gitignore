@@ -37,6 +37,7 @@ runs/*/plugins/
 /.agents/
 /.codex/
 /.aws/
+/PRE_LAB_STATUS.md
 .env
 .env.*
 .netrc
