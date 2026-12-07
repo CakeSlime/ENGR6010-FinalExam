@@ -1,0 +1,1082 @@
+[
+  {
+    "layout": 900,
+    "target": "red",
+    "recovery": false,
+    "steps": 64,
+    "reason": "arrival",
+    "instruction": "Inspect the red station",
+    "initial_error_m": 1.0223971327031394,
+    "final_error_m": 0.11869387107801474,
+    "closest_error_m": 0.11308489320278137,
+    "progress_m": 0.9037032616251246,
+    "distance_traveled_m": 1.0314718020482734,
+    "min_lidar_return_m": 0.6836604475975037,
+    "stop_steps": 4,
+    "first_stop_m": 0.11411381438849443,
+    "stopped_outside_radius": 0,
+    "approached_other_waypoint": false,
+    "inference_ms_median": 11.314568997477181,
+    "goal_xy": [
+      0.8521375544926015,
+      0.5633293441382381
+    ],
+    "initial_xy": [
+      -0.0010656502477375282,
+      -2.116108065365605e-07
+    ]
+  },
+  {
+    "layout": 900,
+    "target": "blue",
+    "recovery": false,
+    "steps": 66,
+    "reason": "arrival",
+    "instruction": "Inspect the blue station",
+    "initial_error_m": 0.9691085637707102,
+    "final_error_m": 0.07363198216045114,
+    "closest_error_m": 0.07192325394199703,
+    "progress_m": 0.895476581610259,
+    "distance_traveled_m": 1.096458431327542,
+    "min_lidar_return_m": 0.5963118672370911,
+    "stop_steps": 4,
+    "first_stop_m": 0.07526042720131462,
+    "stopped_outside_radius": 0,
+    "approached_other_waypoint": false,
+    "inference_ms_median": 11.361535987816751,
+    "goal_xy": [
+      0.867798604118118,
+      -0.4292394407814339
+    ],
+    "initial_xy": [
+      -0.0010656502477375282,
+      -2.116108065365605e-07
+    ]
+  },
+  {
+    "layout": 901,
+    "target": "red",
+    "recovery": false,
+    "steps": 200,
+    "reason": "timeout",
+    "instruction": "Inspect the red station",
+    "initial_error_m": 1.2309237735244887,
+    "final_error_m": 0.18736428996051815,
+    "closest_error_m": 0.1841250322938591,
+    "progress_m": 1.0435594835639705,
+    "distance_traveled_m": 1.139789125199733,
+    "min_lidar_return_m": 0.822143018245697,
+    "stop_steps": 132,
+    "first_stop_m": 0.18820526978123203,
+    "stopped_outside_radius": 132,
+    "approached_other_waypoint": false,
+    "inference_ms_median": 11.419433008995838,
+    "goal_xy": [
+      1.1393222449948128,
+      0.4633449994489739
+    ],
+    "initial_xy": [
+      -0.0010656502477375282,
+      -2.116108065365605e-07
+    ]
+  },
+  {
+    "layout": 901,
+    "target": "blue",
+    "recovery": false,
+    "steps": 200,
+    "reason": "timeout",
+    "instruction": "Inspect the blue station",
+    "initial_error_m": 1.3450059619092185,
+    "final_error_m": 0.18191778486952218,
+    "closest_error_m": 0.17000203948234807,
+    "progress_m": 1.1630881770396964,
+    "distance_traveled_m": 1.268679264390627,
+    "min_lidar_return_m": 0.8117459416389465,
+    "stop_steps": 126,
+    "first_stop_m": 0.17388871110516807,
+    "stopped_outside_radius": 126,
+    "approached_other_waypoint": false,
+    "inference_ms_median": 11.40764400770422,
+    "goal_xy": [
+      1.2246538329464,
+      -0.5537626029752241
+    ],
+    "initial_xy": [
+      -0.0010656502477375282,
+      -2.116108065365605e-07
+    ]
+  },
+  {
+    "layout": 902,
+    "target": "red",
+    "recovery": false,
+    "steps": 73,
+    "reason": "arrival",
+    "instruction": "Inspect the red station",
+    "initial_error_m": 1.3164109613043806,
+    "final_error_m": 0.14864597584660846,
+    "closest_error_m": 0.14392163597589505,
+    "progress_m": 1.167764985457772,
+    "distance_traveled_m": 1.2520829811193654,
+    "min_lidar_return_m": 0.7811437845230103,
+    "stop_steps": 5,
+    "first_stop_m": 0.14758214865909905,
+    "stopped_outside_radius": 0,
+    "approached_other_waypoint": false,
+    "inference_ms_median": 11.362919001840055,
+    "goal_xy": [
+      1.2140036769978881,
+      -0.5065022836985579
+    ],
+    "initial_xy": [
+      -0.0010656502477375282,
+      -2.116108065365605e-07
+    ]
+  },
+  {
+    "layout": 902,
+    "target": "blue",
+    "recovery": false,
+    "steps": 78,
+    "reason": "arrival",
+    "instruction": "Inspect the blue station",
+    "initial_error_m": 1.0785100495954296,
+    "final_error_m": 0.15298503684633824,
+    "closest_error_m": 0.1509273319985032,
+    "progress_m": 0.9255250127490914,
+    "distance_traveled_m": 1.2547976981419937,
+    "min_lidar_return_m": 0.5750921964645386,
+    "stop_steps": 7,
+    "first_stop_m": 0.16077513185345454,
+    "stopped_outside_radius": 2,
+    "approached_other_waypoint": false,
+    "inference_ms_median": 11.331838992191479,
+    "goal_xy": [
+      0.9306032928400829,
+      0.5433016451538831
+    ],
+    "initial_xy": [
+      -0.0010656502477375282,
+      -2.116108065365605e-07
+    ]
+  },
+  {
+    "layout": 903,
+    "target": "red",
+    "recovery": false,
+    "steps": 93,
+    "reason": "arrival",
+    "instruction": "Inspect the red station",
+    "initial_error_m": 1.033832097525328,
+    "final_error_m": 0.1461747424188701,
+    "closest_error_m": 0.1336433327376891,
+    "progress_m": 0.8876573551064578,
+    "distance_traveled_m": 1.1094727742769437,
+    "min_lidar_return_m": 0.75950026512146,
+    "stop_steps": 11,
+    "first_stop_m": 0.16816420711893848,
+    "stopped_outside_radius": 6,
+    "approached_other_waypoint": false,
+    "inference_ms_median": 11.302043494652025,
+    "goal_xy": [
+      0.9010275144860473,
+      0.5050114001509466
+    ],
+    "initial_xy": [
+      -0.0010656502477375282,
+      -2.116108065365605e-07
+    ]
+  },
+  {
+    "layout": 903,
+    "target": "blue",
+    "recovery": false,
+    "steps": 76,
+    "reason": "arrival",
+    "instruction": "Inspect the blue station",
+    "initial_error_m": 1.2593414750387288,
+    "final_error_m": 0.1268335202746433,
+    "closest_error_m": 0.12398961115910305,
+    "progress_m": 1.1325079547640855,
+    "distance_traveled_m": 1.249431740888054,
+    "min_lidar_return_m": 0.7205191254615784,
+    "stop_steps": 4,
+    "first_stop_m": 0.13881037957504372,
+    "stopped_outside_radius": 0,
+    "approached_other_waypoint": false,
+    "inference_ms_median": 11.268019996350631,
+    "goal_xy": [
+      1.1257408186655447,
+      -0.5623596450409762
+    ],
+    "initial_xy": [
+      -0.0010656502477375282,
+      -2.116108065365605e-07
+    ]
+  },
+  {
+    "layout": 904,
+    "target": "red",
+    "recovery": false,
+    "steps": 135,
+    "reason": "arrival",
+    "instruction": "Inspect the red station",
+    "initial_error_m": 1.1863287891261192,
+    "final_error_m": 0.12060795085276728,
+    "closest_error_m": 0.11166897108020664,
+    "progress_m": 1.0657208382733518,
+    "distance_traveled_m": 1.3515724170932661,
+    "min_lidar_return_m": 0.7581438422203064,
+    "stop_steps": 21,
+    "first_stop_m": 0.1850611841882594,
+    "stopped_outside_radius": 16,
+    "approached_other_waypoint": false,
+    "inference_ms_median": 11.304358507914003,
+    "goal_xy": [
+      1.100447671796894,
+      -0.44050491904041394
+    ],
+    "initial_xy": [
+      -0.0010656502477375282,
+      -2.116108065365605e-07
+    ]
+  },
+  {
+    "layout": 904,
+    "target": "blue",
+    "recovery": false,
+    "steps": 64,
+    "reason": "arrival",
+    "instruction": "Inspect the blue station",
+    "initial_error_m": 1.0828057812559446,
+    "final_error_m": 0.12778099549731625,
+    "closest_error_m": 0.12245980102958891,
+    "progress_m": 0.9550247857586284,
+    "distance_traveled_m": 1.1040598796299959,
+    "min_lidar_return_m": 0.6578946113586426,
+    "stop_steps": 6,
+    "first_stop_m": 0.12245980102958891,
+    "stopped_outside_radius": 0,
+    "approached_other_waypoint": false,
+    "inference_ms_median": 11.301436999929138,
+    "goal_xy": [
+      0.9657193116802272,
+      0.4876422776282269
+    ],
+    "initial_xy": [
+      -0.0010656502477375282,
+      -2.116108065365605e-07
+    ]
+  },
+  {
+    "layout": 905,
+    "target": "red",
+    "recovery": false,
+    "steps": 116,
+    "reason": "arrival",
+    "instruction": "Inspect the red station",
+    "initial_error_m": 1.21923270192318,
+    "final_error_m": 0.13849528602292788,
+    "closest_error_m": 0.13053132978789392,
+    "progress_m": 1.080737415900252,
+    "distance_traveled_m": 1.3525566938671394,
+    "min_lidar_return_m": 0.7780911922454834,
+    "stop_steps": 15,
+    "first_stop_m": 0.1909334151342405,
+    "stopped_outside_radius": 11,
+    "approached_other_waypoint": false,
+    "inference_ms_median": 11.329835004289635,
+    "goal_xy": [
+      1.1493983164963943,
+      -0.40368454702928
+    ],
+    "initial_xy": [
+      -0.0010656502477375282,
+      -2.116108065365605e-07
+    ]
+  },
+  {
+    "layout": 905,
+    "target": "blue",
+    "recovery": false,
+    "steps": 73,
+    "reason": "arrival",
+    "instruction": "Inspect the blue station",
+    "initial_error_m": 1.312747461216329,
+    "final_error_m": 0.1491694198824244,
+    "closest_error_m": 0.14083243175980958,
+    "progress_m": 1.1635780413339045,
+    "distance_traveled_m": 1.2697656407076483,
+    "min_lidar_return_m": 0.782295286655426,
+    "stop_steps": 5,
+    "first_stop_m": 0.14083243175980958,
+    "stopped_outside_radius": 0,
+    "approached_other_waypoint": false,
+    "inference_ms_median": 11.386366502847522,
+    "goal_xy": [
+      1.2339332458168883,
+      0.44506565278352467
+    ],
+    "initial_xy": [
+      -0.0010656502477375282,
+      -2.116108065365605e-07
+    ]
+  },
+  {
+    "layout": 906,
+    "target": "red",
+    "recovery": false,
+    "steps": 200,
+    "reason": "timeout",
+    "instruction": "Inspect the red station",
+    "initial_error_m": 1.0312086634261877,
+    "final_error_m": 0.2014060023667027,
+    "closest_error_m": 0.19517315066597296,
+    "progress_m": 0.829802661059485,
+    "distance_traveled_m": 1.0985865157563255,
+    "min_lidar_return_m": 0.6364091634750366,
+    "stop_steps": 140,
+    "first_stop_m": 0.20392265749302507,
+    "stopped_outside_radius": 140,
+    "approached_other_waypoint": false,
+    "inference_ms_median": 11.365395999746397,
+    "goal_xy": [
+      0.8810680322211879,
+      -0.5340708752678149
+    ],
+    "initial_xy": [
+      -0.0010656502477375282,
+      -2.116108065365605e-07
+    ]
+  },
+  {
+    "layout": 906,
+    "target": "blue",
+    "recovery": false,
+    "steps": 74,
+    "reason": "arrival",
+    "instruction": "Inspect the blue station",
+    "initial_error_m": 1.3188870402027069,
+    "final_error_m": 0.11517372890543709,
+    "closest_error_m": 0.11029502614369878,
+    "progress_m": 1.2037133112972698,
+    "distance_traveled_m": 1.3762653688534965,
+    "min_lidar_return_m": 0.642726719379425,
+    "stop_steps": 4,
+    "first_stop_m": 0.11029502614369878,
+    "stopped_outside_radius": 0,
+    "approached_other_waypoint": false,
+    "inference_ms_median": 11.350183995091356,
+    "goal_xy": [
+      1.226607144033586,
+      0.48195677298029094
+    ],
+    "initial_xy": [
+      -0.0010656502477375282,
+      -2.116108065365605e-07
+    ]
+  },
+  {
+    "layout": 907,
+    "target": "red",
+    "recovery": false,
+    "steps": 68,
+    "reason": "arrival",
+    "instruction": "Inspect the red station",
+    "initial_error_m": 1.2259987285609992,
+    "final_error_m": 0.15767708500890332,
+    "closest_error_m": 0.15148317446736823,
+    "progress_m": 1.068321643552096,
+    "distance_traveled_m": 1.1780945702904153,
+    "min_lidar_return_m": 0.7914713025093079,
+    "stop_steps": 4,
+    "first_stop_m": 0.15646728598675133,
+    "stopped_outside_radius": 0,
+    "approached_other_waypoint": false,
+    "inference_ms_median": 11.385840000002645,
+    "goal_xy": [
+      1.1174517900185046,
+      0.501987455820815
+    ],
+    "initial_xy": [
+      -0.0010656502477375282,
+      -2.116108065365605e-07
+    ]
+  },
+  {
+    "layout": 907,
+    "target": "blue",
+    "recovery": false,
+    "steps": 59,
+    "reason": "arrival",
+    "instruction": "Inspect the blue station",
+    "initial_error_m": 0.9834666701287039,
+    "final_error_m": 0.13146878844679338,
+    "closest_error_m": 0.12565617037276877,
+    "progress_m": 0.8519978816819105,
+    "distance_traveled_m": 0.9246046406888977,
+    "min_lidar_return_m": 0.7242572903633118,
+    "stop_steps": 5,
+    "first_stop_m": 0.12565617037276877,
+    "stopped_outside_radius": 0,
+    "approached_other_waypoint": false,
+    "inference_ms_median": 11.626591498497874,
+    "goal_xy": [
+      0.869425344141094,
+      -0.4576596045461906
+    ],
+    "initial_xy": [
+      -0.0010656502477375282,
+      -2.116108065365605e-07
+    ]
+  },
+  {
+    "layout": 908,
+    "target": "red",
+    "recovery": false,
+    "steps": 200,
+    "reason": "timeout",
+    "instruction": "Inspect the red station",
+    "initial_error_m": 1.2343330591198807,
+    "final_error_m": 0.16458311680520935,
+    "closest_error_m": 0.16161691349666163,
+    "progress_m": 1.0697499423146712,
+    "distance_traveled_m": 1.311396430196785,
+    "min_lidar_return_m": 0.6018233299255371,
+    "stop_steps": 128,
+    "first_stop_m": 0.1673086459167216,
+    "stopped_outside_radius": 128,
+    "approached_other_waypoint": false,
+    "inference_ms_median": 11.484843998914585,
+    "goal_xy": [
+      1.1007149729997803,
+      -0.5564690418902334
+    ],
+    "initial_xy": [
+      -0.0010656502477375282,
+      -2.116108065365605e-07
+    ]
+  },
+  {
+    "layout": 908,
+    "target": "blue",
+    "recovery": false,
+    "steps": 200,
+    "reason": "timeout",
+    "instruction": "Inspect the blue station",
+    "initial_error_m": 1.2172970651047994,
+    "final_error_m": 0.21675795237962006,
+    "closest_error_m": 0.2119045530706067,
+    "progress_m": 1.0005391127251793,
+    "distance_traveled_m": 1.2565312766815746,
+    "min_lidar_return_m": 0.6065624952316284,
+    "stop_steps": 137,
+    "first_stop_m": 0.21640530746847383,
+    "stopped_outside_radius": 137,
+    "approached_other_waypoint": false,
+    "inference_ms_median": 11.46172999870032,
+    "goal_xy": [
+      1.0763028665141585,
+      0.5666471423961016
+    ],
+    "initial_xy": [
+      -0.0010656502477375282,
+      -2.116108065365605e-07
+    ]
+  },
+  {
+    "layout": 909,
+    "target": "red",
+    "recovery": false,
+    "steps": 102,
+    "reason": "arrival",
+    "instruction": "Inspect the red station",
+    "initial_error_m": 1.099395123964958,
+    "final_error_m": 0.13094457972688914,
+    "closest_error_m": 0.11418267431596234,
+    "progress_m": 0.9684505442380689,
+    "distance_traveled_m": 1.0886550086580435,
+    "min_lidar_return_m": 0.7373322248458862,
+    "stop_steps": 19,
+    "first_stop_m": 0.13221457335689335,
+    "stopped_outside_radius": 0,
+    "approached_other_waypoint": false,
+    "inference_ms_median": 11.494389997096732,
+    "goal_xy": [
+      0.97308007009547,
+      -0.5096174740096959
+    ],
+    "initial_xy": [
+      -0.0010656502477375282,
+      -2.116108065365605e-07
+    ]
+  },
+  {
+    "layout": 909,
+    "target": "blue",
+    "recovery": false,
+    "steps": 67,
+    "reason": "arrival",
+    "instruction": "Inspect the blue station",
+    "initial_error_m": 1.2154396546715724,
+    "final_error_m": 0.09103725306389017,
+    "closest_error_m": 0.08604998230310981,
+    "progress_m": 1.1244024016076823,
+    "distance_traveled_m": 1.257753142632706,
+    "min_lidar_return_m": 0.6644405126571655,
+    "stop_steps": 4,
+    "first_stop_m": 0.08604998230310981,
+    "stopped_outside_radius": 0,
+    "approached_other_waypoint": false,
+    "inference_ms_median": 11.50427499669604,
+    "goal_xy": [
+      1.1183813503053177,
+      0.4734255662054413
+    ],
+    "initial_xy": [
+      -0.0010656502477375282,
+      -2.116108065365605e-07
+    ]
+  },
+  {
+    "layout": 1000,
+    "target": "red",
+    "recovery": true,
+    "steps": 65,
+    "reason": "arrival",
+    "instruction": "Inspect the red station",
+    "initial_error_m": 1.163246934813597,
+    "final_error_m": 0.14647712272364538,
+    "closest_error_m": 0.1386791606931786,
+    "progress_m": 1.0167698120899515,
+    "distance_traveled_m": 1.1282607579043342,
+    "min_lidar_return_m": 0.7780656218528748,
+    "stop_steps": 4,
+    "first_stop_m": 0.1433223889098986,
+    "stopped_outside_radius": 0,
+    "approached_other_waypoint": false,
+    "inference_ms_median": 11.306699998385739,
+    "goal_xy": [
+      1.058554295190025,
+      0.48476952351800573
+    ],
+    "initial_xy": [
+      0.04099003340302826,
+      -0.07888498456927388
+    ]
+  },
+  {
+    "layout": 1000,
+    "target": "blue",
+    "recovery": true,
+    "steps": 108,
+    "reason": "arrival",
+    "instruction": "Inspect the blue station",
+    "initial_error_m": 1.1097735878648323,
+    "final_error_m": 0.15932540757106614,
+    "closest_error_m": 0.14961046686646925,
+    "progress_m": 0.9504481802937661,
+    "distance_traveled_m": 1.1662118607311553,
+    "min_lidar_return_m": 0.7905311584472656,
+    "stop_steps": 16,
+    "first_stop_m": 0.17571059868092812,
+    "stopped_outside_radius": 9,
+    "approached_other_waypoint": false,
+    "inference_ms_median": 11.314980001770891,
+    "goal_xy": [
+      1.0915367388025319,
+      -0.4365846296580422
+    ],
+    "initial_xy": [
+      0.04099003340302826,
+      -0.07888498456927388
+    ]
+  },
+  {
+    "layout": 1001,
+    "target": "red",
+    "recovery": true,
+    "steps": 68,
+    "reason": "arrival",
+    "instruction": "Inspect the red station",
+    "initial_error_m": 1.0114306359007703,
+    "final_error_m": 0.11719780727567743,
+    "closest_error_m": 0.11173426824437231,
+    "progress_m": 0.8942328286250929,
+    "distance_traveled_m": 0.9954647184776956,
+    "min_lidar_return_m": 0.710597813129425,
+    "stop_steps": 8,
+    "first_stop_m": 0.11662873485797146,
+    "stopped_outside_radius": 0,
+    "approached_other_waypoint": false,
+    "inference_ms_median": 11.341518998960964,
+    "goal_xy": [
+      0.8562801871281327,
+      -0.5544202116174024
+    ],
+    "initial_xy": [
+      0.0432429269287058,
+      0.04721285327019655
+    ]
+  },
+  {
+    "layout": 1001,
+    "target": "blue",
+    "recovery": true,
+    "steps": 200,
+    "reason": "timeout",
+    "instruction": "Inspect the blue station",
+    "initial_error_m": 1.1205847414908945,
+    "final_error_m": 0.27039618272258414,
+    "closest_error_m": 0.26583755139745197,
+    "progress_m": 0.8501885587683103,
+    "distance_traveled_m": 1.0678667734301313,
+    "min_lidar_return_m": 0.7660900354385376,
+    "stop_steps": 128,
+    "first_stop_m": 0.2668877266895728,
+    "stopped_outside_radius": 128,
+    "approached_other_waypoint": false,
+    "inference_ms_median": 11.265331006143242,
+    "goal_xy": [
+      1.0950379714279803,
+      0.43378412383874737
+    ],
+    "initial_xy": [
+      0.0432429269287058,
+      0.04721285327019655
+    ]
+  },
+  {
+    "layout": 1002,
+    "target": "red",
+    "recovery": true,
+    "steps": 70,
+    "reason": "arrival",
+    "instruction": "Inspect the red station",
+    "initial_error_m": 0.9423944515187745,
+    "final_error_m": 0.15058796699847476,
+    "closest_error_m": 0.1432456586236358,
+    "progress_m": 0.7918064845202998,
+    "distance_traveled_m": 0.9991545105114963,
+    "min_lidar_return_m": 0.7888270020484924,
+    "stop_steps": 8,
+    "first_stop_m": 0.25517595822433725,
+    "stopped_outside_radius": 4,
+    "approached_other_waypoint": false,
+    "inference_ms_median": 11.303164006676525,
+    "goal_xy": [
+      0.9928757350683788,
+      -0.4701085454388841
+    ],
+    "initial_xy": [
+      0.12107290335447896,
+      -0.112243871478185
+    ]
+  },
+  {
+    "layout": 1002,
+    "target": "blue",
+    "recovery": true,
+    "steps": 200,
+    "reason": "timeout",
+    "instruction": "Inspect the blue station",
+    "initial_error_m": 1.0931513289346575,
+    "final_error_m": 0.31523704912098904,
+    "closest_error_m": 0.30782626479362124,
+    "progress_m": 0.7779142798136685,
+    "distance_traveled_m": 1.2073042772652005,
+    "min_lidar_return_m": 0.5565600991249084,
+    "stop_steps": 130,
+    "first_stop_m": 0.30782626479362124,
+    "stopped_outside_radius": 130,
+    "approached_other_waypoint": false,
+    "inference_ms_median": 11.267426001722924,
+    "goal_xy": [
+      1.0023284637932464,
+      0.5345702170722744
+    ],
+    "initial_xy": [
+      0.12107290335447896,
+      -0.112243871478185
+    ]
+  },
+  {
+    "layout": 1003,
+    "target": "red",
+    "recovery": true,
+    "steps": 66,
+    "reason": "arrival",
+    "instruction": "Inspect the red station",
+    "initial_error_m": 0.9418940122842753,
+    "final_error_m": 0.09467944957017357,
+    "closest_error_m": 0.09299421332763982,
+    "progress_m": 0.8472145627141017,
+    "distance_traveled_m": 1.0316896127798347,
+    "min_lidar_return_m": 0.6396782398223877,
+    "stop_steps": 6,
+    "first_stop_m": 0.12108477731174608,
+    "stopped_outside_radius": 0,
+    "approached_other_waypoint": false,
+    "inference_ms_median": 11.284024003543891,
+    "goal_xy": [
+      0.9251029473074535,
+      0.4890422788939932
+    ],
+    "initial_xy": [
+      0.15802000286275084,
+      -0.057536248601384864
+    ]
+  },
+  {
+    "layout": 1003,
+    "target": "blue",
+    "recovery": true,
+    "steps": 200,
+    "reason": "timeout",
+    "instruction": "Inspect the blue station",
+    "initial_error_m": 0.9189036486314448,
+    "final_error_m": 0.20974675692006622,
+    "closest_error_m": 0.20929953077980715,
+    "progress_m": 0.7091568917113786,
+    "distance_traveled_m": 0.9044297491852127,
+    "min_lidar_return_m": 0.6416470408439636,
+    "stop_steps": 153,
+    "first_stop_m": 0.21397879209360537,
+    "stopped_outside_radius": 153,
+    "approached_other_waypoint": false,
+    "inference_ms_median": 11.31062099011615,
+    "goal_xy": [
+      0.9526823240875288,
+      -0.5189424803471533
+    ],
+    "initial_xy": [
+      0.15802000286275084,
+      -0.057536248601384864
+    ]
+  },
+  {
+    "layout": 1004,
+    "target": "red",
+    "recovery": true,
+    "steps": 62,
+    "reason": "arrival",
+    "instruction": "Inspect the red station",
+    "initial_error_m": 0.870984544145844,
+    "final_error_m": 0.15741810035273818,
+    "closest_error_m": 0.15455432905267902,
+    "progress_m": 0.7135664437931059,
+    "distance_traveled_m": 0.9459299183707055,
+    "min_lidar_return_m": 0.5726016163825989,
+    "stop_steps": 6,
+    "first_stop_m": 0.1553191581439059,
+    "stopped_outside_radius": 0,
+    "approached_other_waypoint": false,
+    "inference_ms_median": 11.373225002898835,
+    "goal_xy": [
+      0.8503521810962862,
+      0.42492592575374644
+    ],
+    "initial_xy": [
+      0.1830963483192187,
+      -0.13488094251952332
+    ]
+  },
+  {
+    "layout": 1004,
+    "target": "blue",
+    "recovery": true,
+    "steps": 200,
+    "reason": "timeout",
+    "instruction": "Inspect the blue station",
+    "initial_error_m": 0.7926052377614703,
+    "final_error_m": 0.16786363556986303,
+    "closest_error_m": 0.15467171733870608,
+    "progress_m": 0.6247416021916072,
+    "distance_traveled_m": 0.8552963066362316,
+    "min_lidar_return_m": 0.6981614828109741,
+    "stop_steps": 137,
+    "first_stop_m": 0.19275982030003716,
+    "stopped_outside_radius": 135,
+    "approached_other_waypoint": false,
+    "inference_ms_median": 11.346779996529222,
+    "goal_xy": [
+      0.9020605248510527,
+      -0.46851783465050273
+    ],
+    "initial_xy": [
+      0.1830963483192187,
+      -0.13488094251952332
+    ]
+  },
+  {
+    "layout": 1005,
+    "target": "red",
+    "recovery": true,
+    "steps": 68,
+    "reason": "arrival",
+    "instruction": "Inspect the red station",
+    "initial_error_m": 0.8811003777028034,
+    "final_error_m": 0.15314114857815528,
+    "closest_error_m": 0.15302370636242346,
+    "progress_m": 0.727959229124648,
+    "distance_traveled_m": 1.0514625201634247,
+    "min_lidar_return_m": 0.5320897102355957,
+    "stop_steps": 5,
+    "first_stop_m": 0.1637932494673971,
+    "stopped_outside_radius": 1,
+    "approached_other_waypoint": false,
+    "inference_ms_median": 11.440073998528533,
+    "goal_xy": [
+      0.8828876692271577,
+      0.4517111251061987
+    ],
+    "initial_xy": [
+      0.21381319430999365,
+      -0.12159265353331476
+    ]
+  },
+  {
+    "layout": 1005,
+    "target": "blue",
+    "recovery": true,
+    "steps": 200,
+    "reason": "timeout",
+    "instruction": "Inspect the blue station",
+    "initial_error_m": 1.0824123468852254,
+    "final_error_m": 0.17165266981853158,
+    "closest_error_m": 0.16121543166026892,
+    "progress_m": 0.9107596770666938,
+    "distance_traveled_m": 1.2480397513777128,
+    "min_lidar_return_m": 0.8014938831329346,
+    "stop_steps": 54,
+    "first_stop_m": 0.193234367005404,
+    "stopped_outside_radius": 54,
+    "approached_other_waypoint": false,
+    "inference_ms_median": 11.273133000941016,
+    "goal_xy": [
+      1.2222248169554415,
+      -0.5149404487516898
+    ],
+    "initial_xy": [
+      0.21381319430999365,
+      -0.12159265353331476
+    ]
+  },
+  {
+    "layout": 1006,
+    "target": "red",
+    "recovery": true,
+    "steps": 164,
+    "reason": "arrival",
+    "instruction": "Inspect the red station",
+    "initial_error_m": 1.0341700000092418,
+    "final_error_m": 0.10334487407792724,
+    "closest_error_m": 0.10240023682785941,
+    "progress_m": 0.9308251259313145,
+    "distance_traveled_m": 1.1285218662239713,
+    "min_lidar_return_m": 0.7211984992027283,
+    "stop_steps": 62,
+    "first_stop_m": 0.15405314017407565,
+    "stopped_outside_radius": 58,
+    "approached_other_waypoint": false,
+    "inference_ms_median": 11.359923999407329,
+    "goal_xy": [
+      0.9847685734291298,
+      0.4536096338936516
+    ],
+    "initial_xy": [
+      0.07265313960471274,
+      -0.03378448209300109
+    ]
+  },
+  {
+    "layout": 1006,
+    "target": "blue",
+    "recovery": true,
+    "steps": 200,
+    "reason": "timeout",
+    "instruction": "Inspect the blue station",
+    "initial_error_m": 1.0967933533644934,
+    "final_error_m": 0.1708520651921669,
+    "closest_error_m": 0.15518670429515008,
+    "progress_m": 0.9259412881723265,
+    "distance_traveled_m": 1.090604972010789,
+    "min_lidar_return_m": 0.8028759360313416,
+    "stop_steps": 92,
+    "first_stop_m": 0.21307271650354678,
+    "stopped_outside_radius": 90,
+    "approached_other_waypoint": false,
+    "inference_ms_median": 11.183203998371027,
+    "goal_xy": [
+      1.090342777519862,
+      -0.44276304004520317
+    ],
+    "initial_xy": [
+      0.07265313960471274,
+      -0.03378448209300109
+    ]
+  },
+  {
+    "layout": 1007,
+    "target": "red",
+    "recovery": true,
+    "steps": 200,
+    "reason": "timeout",
+    "instruction": "Inspect the red station",
+    "initial_error_m": 0.8660079692263636,
+    "final_error_m": 0.18232354385582358,
+    "closest_error_m": 0.17654300784575197,
+    "progress_m": 0.68368442537054,
+    "distance_traveled_m": 1.0670184724930065,
+    "min_lidar_return_m": 0.5547303557395935,
+    "stop_steps": 110,
+    "first_stop_m": 0.18733214927848896,
+    "stopped_outside_radius": 110,
+    "approached_other_waypoint": false,
+    "inference_ms_median": 11.332556008710526,
+    "goal_xy": [
+      0.8784899749843544,
+      0.5157271323253583
+    ],
+    "initial_xy": [
+      0.1959476853519658,
+      -0.017288651331136145
+    ]
+  },
+  {
+    "layout": 1007,
+    "target": "blue",
+    "recovery": true,
+    "steps": 79,
+    "reason": "arrival",
+    "instruction": "Inspect the blue station",
+    "initial_error_m": 1.0658694453344313,
+    "final_error_m": 0.14494772109277254,
+    "closest_error_m": 0.14098047134247793,
+    "progress_m": 0.9209217242416587,
+    "distance_traveled_m": 1.062328290038416,
+    "min_lidar_return_m": 0.7894840836524963,
+    "stop_steps": 10,
+    "first_stop_m": 0.2037265439164166,
+    "stopped_outside_radius": 6,
+    "approached_other_waypoint": false,
+    "inference_ms_median": 11.216425489692483,
+    "goal_xy": [
+      1.1763921380711773,
+      -0.4353871440689767
+    ],
+    "initial_xy": [
+      0.1959476853519658,
+      -0.017288651331136145
+    ]
+  },
+  {
+    "layout": 1008,
+    "target": "red",
+    "recovery": true,
+    "steps": 200,
+    "reason": "timeout",
+    "instruction": "Inspect the red station",
+    "initial_error_m": 0.8727733180265423,
+    "final_error_m": 0.17711340439196682,
+    "closest_error_m": 0.16956400001432262,
+    "progress_m": 0.6956599136345756,
+    "distance_traveled_m": 1.0832748229709295,
+    "min_lidar_return_m": 0.5605818629264832,
+    "stop_steps": 124,
+    "first_stop_m": 0.18042746074305183,
+    "stopped_outside_radius": 124,
+    "approached_other_waypoint": false,
+    "inference_ms_median": 11.20320700283628,
+    "goal_xy": [
+      0.9169010996218476,
+      0.43913790925856355
+    ],
+    "initial_xy": [
+      0.18477171817198296,
+      -0.035961904966719756
+    ]
+  },
+  {
+    "layout": 1008,
+    "target": "blue",
+    "recovery": true,
+    "steps": 63,
+    "reason": "arrival",
+    "instruction": "Inspect the blue station",
+    "initial_error_m": 1.128625519308455,
+    "final_error_m": 0.116097355044323,
+    "closest_error_m": 0.1019608318372976,
+    "progress_m": 1.012528164264132,
+    "distance_traveled_m": 1.1267159669290907,
+    "min_lidar_return_m": 0.7447910308837891,
+    "stop_steps": 4,
+    "first_stop_m": 0.1019608318372976,
+    "stopped_outside_radius": 0,
+    "approached_other_waypoint": false,
+    "inference_ms_median": 11.196462008228991,
+    "goal_xy": [
+      1.1752202990915117,
+      -0.5770785018187949
+    ],
+    "initial_xy": [
+      0.18477171817198296,
+      -0.035961904966719756
+    ]
+  },
+  {
+    "layout": 1009,
+    "target": "red",
+    "recovery": true,
+    "steps": 54,
+    "reason": "arrival",
+    "instruction": "Inspect the red station",
+    "initial_error_m": 0.8345967504162324,
+    "final_error_m": 0.09249061552086334,
+    "closest_error_m": 0.09070850886746323,
+    "progress_m": 0.742106134895369,
+    "distance_traveled_m": 0.8700660924197907,
+    "min_lidar_return_m": 0.7011123895645142,
+    "stop_steps": 4,
+    "first_stop_m": 0.0938084317744375,
+    "stopped_outside_radius": 0,
+    "approached_other_waypoint": false,
+    "inference_ms_median": 11.149149999255314,
+    "goal_xy": [
+      0.8726001848213758,
+      0.4089732631731757
+    ],
+    "initial_xy": [
+      0.13290939741650373,
+      0.022438303779209304
+    ]
+  },
+  {
+    "layout": 1009,
+    "target": "blue",
+    "recovery": true,
+    "steps": 200,
+    "reason": "timeout",
+    "instruction": "Inspect the blue station",
+    "initial_error_m": 0.9709083999004273,
+    "final_error_m": 0.2167557963221297,
+    "closest_error_m": 0.20291371355183085,
+    "progress_m": 0.7541526035782976,
+    "distance_traveled_m": 0.8570734853751766,
+    "min_lidar_return_m": 0.7638790607452393,
+    "stop_steps": 144,
+    "first_stop_m": 0.20291371355183085,
+    "stopped_outside_radius": 144,
+    "approached_other_waypoint": false,
+    "inference_ms_median": 11.167674994794652,
+    "goal_xy": [
+      0.9807662350691448,
+      -0.45063875531673864
+    ],
+    "initial_xy": [
+      0.13290939741650373,
+      0.022438303779209304
+    ]
+  }
+]

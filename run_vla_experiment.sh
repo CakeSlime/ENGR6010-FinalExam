@@ -74,7 +74,11 @@ PY
     for suite in fresh fresh-text; do
       for model in selected baseline; do
         dest="$out/${model}_$suite"
-        if [[ -s "$dest/results.json" ]]; then continue; fi
+        if [[ -s "$dest/results.json" && -s "$dest/settings.json" ]]; then continue; fi
+        if [[ -e "$dest" ]]; then
+          attempt=$(mktemp -d "$out/interrupted-eval.XXXXXX")
+          mv "$dest" "$attempt/"
+        fi
         path=$base
         threshold=.5
         if [[ "$model" == selected ]]; then

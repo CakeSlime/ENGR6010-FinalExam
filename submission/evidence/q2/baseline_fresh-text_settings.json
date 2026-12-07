@@ -1,0 +1,5 @@
+{
+  "suite": "fresh-text",
+  "threshold": 0.5,
+  "limits": 200
+}

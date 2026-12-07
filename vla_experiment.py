@@ -167,8 +167,10 @@ def evaluate(policy, out, suite, threshold, evidence, limit):
             grounding_probe(sim, policy, out, groups[0][0], threshold)
     finally:
         sim.close()
-    (out / "results.json").write_text(json.dumps(recorded, indent=2, allow_nan=False))
     (out / "settings.json").write_text(json.dumps(dict(suite=suite, threshold=threshold, limits=limit), indent=2))
+    results = out / "results.json.tmp"
+    results.write_text(json.dumps(recorded, indent=2, allow_nan=False))
+    results.replace(out / "results.json")
     print(dict(Counter(row["reason"] for row in recorded)), flush=True)
 
 

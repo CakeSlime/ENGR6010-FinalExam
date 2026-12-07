@@ -1,0 +1,775 @@
+{
+  "rule": [
+    "most development arrivals",
+    "fewest development collisions",
+    "lowest mean final position error",
+    "lowest obstacle posterior MAE",
+    "lowest mean obstacle forecast MAE"
+  ],
+  "nominal": [
+    1300,
+    1301,
+    1302,
+    1303,
+    1304
+  ],
+  "recovery": [
+    1400,
+    1401,
+    1402,
+    1403,
+    1404
+  ],
+  "baseline": {
+    "name": "Unweighted seeded",
+    "run": "training_runs/q1_seeded_20261205-202527",
+    "stage": 20000,
+    "checkpoint": "training_runs/q1_seeded_20261205-202527/stages/20000/checkpoint",
+    "outcomes": {
+      "collision": 5,
+      "timeout": 3
+    },
+    "trials": 8,
+    "arrivals": 0,
+    "collisions": 5,
+    "mean_final_error_m": 0.8683824310919144,
+    "posterior": {
+      "aggregate_mae_m": 0.4991167509878004,
+      "obstacle_mae_m": 1.6928199512857787,
+      "max_range_mae_m": 0.39537999921553185
+    },
+    "forecast": {
+      "1": {
+        "model": {
+          "aggregate_mae_m": 0.4798363229712924,
+          "obstacle_mae_m": 1.8015574793837386,
+          "max_range_mae_m": 0.36144902667141154
+        },
+        "persistence": {
+          "aggregate_mae_m": 0.03925537616069542,
+          "obstacle_mae_m": 0.28388633632173416,
+          "max_range_mae_m": 0.01734364617821629
+        }
+      },
+      "5": {
+        "model": {
+          "aggregate_mae_m": 0.5001037052354297,
+          "obstacle_mae_m": 1.8661692792205449,
+          "max_range_mae_m": 0.3825986722125066
+        },
+        "persistence": {
+          "aggregate_mae_m": 0.1251740690975173,
+          "obstacle_mae_m": 0.8258816044406868,
+          "max_range_mae_m": 0.06490122449128326
+        }
+      },
+      "15": {
+        "model": {
+          "aggregate_mae_m": 0.5523302095967371,
+          "obstacle_mae_m": 2.0167344705366985,
+          "max_range_mae_m": 0.4132930564135619
+        },
+        "persistence": {
+          "aggregate_mae_m": 0.29189544865811196,
+          "obstacle_mae_m": 1.8978110531191805,
+          "max_range_mae_m": 0.13942257214783152
+        }
+      }
+    },
+    "checkpoint_name": "20261205T204204F180641",
+    "agent_sha256": "024c24f1a1c9c33e4f133212ecc07b094806da8eaeabf19871ab2bf014c7e6a9",
+    "config_sha256": "cfe96b3ef42fb1d3c724c25d55e4e1e5737aed4c093d82f684ef24c6af5314e9"
+  },
+  "selected": {
+    "name": "3\u00d7 obstacle",
+    "run": "training_runs/q1_final_obstacle_20261205-210118",
+    "stage": 20000,
+    "checkpoint": "training_runs/q1_final_obstacle_20261205-210118/stages/20000/checkpoint",
+    "outcomes": {
+      "timeout": 8
+    },
+    "trials": 8,
+    "arrivals": 0,
+    "collisions": 0,
+    "mean_final_error_m": 1.3236902580110932,
+    "posterior": {
+      "aggregate_mae_m": 0.6790039555446522,
+      "obstacle_mae_m": 0.8703501782786678,
+      "max_range_mae_m": 0.6623753320922758
+    },
+    "forecast": {
+      "1": {
+        "model": {
+          "aggregate_mae_m": 0.6741622170886478,
+          "obstacle_mae_m": 0.9459025731914119,
+          "max_range_mae_m": 0.6498222764771896
+        },
+        "persistence": {
+          "aggregate_mae_m": 0.03925537616069542,
+          "obstacle_mae_m": 0.28388633632173416,
+          "max_range_mae_m": 0.01734364617821629
+        }
+      },
+      "5": {
+        "model": {
+          "aggregate_mae_m": 0.6635112770505853,
+          "obstacle_mae_m": 1.0364936423527686,
+          "max_range_mae_m": 0.6314284143961064
+        },
+        "persistence": {
+          "aggregate_mae_m": 0.1251740690975173,
+          "obstacle_mae_m": 0.8258816044406868,
+          "max_range_mae_m": 0.06490122449128326
+        }
+      },
+      "15": {
+        "model": {
+          "aggregate_mae_m": 0.7629820752788234,
+          "obstacle_mae_m": 1.0397108127544452,
+          "max_range_mae_m": 0.7367082016486667
+        },
+        "persistence": {
+          "aggregate_mae_m": 0.29189544865811196,
+          "obstacle_mae_m": 1.8978110531191805,
+          "max_range_mae_m": 0.13942257214783152
+        }
+      }
+    },
+    "checkpoint_name": "20261205T211744F188536",
+    "agent_sha256": "73d046681978098aa7f2437e8b3900b787d33065a7de11f01f32a4af9c9f7982",
+    "config_sha256": "ffe46634caeaf3959b017333476def7271811b25272dcd580fe4d8c0c5c35abb"
+  },
+  "candidates": [
+    {
+      "name": "Unweighted seeded",
+      "run": "training_runs/q1_seeded_20261205-202527",
+      "stage": 5000,
+      "checkpoint": "training_runs/q1_seeded_20261205-202527/stages/5000/checkpoint",
+      "outcomes": {
+        "collision": 6,
+        "timeout": 2
+      },
+      "trials": 8,
+      "arrivals": 0,
+      "collisions": 6,
+      "mean_final_error_m": 0.7601972769979932,
+      "posterior": {
+        "aggregate_mae_m": 0.5841544363144282,
+        "obstacle_mae_m": 1.796068225108402,
+        "max_range_mae_m": 0.4788351309805294
+      },
+      "forecast": {
+        "1": {
+          "model": {
+            "aggregate_mae_m": 0.5442354868392687,
+            "obstacle_mae_m": 1.8708816146197385,
+            "max_range_mae_m": 0.42540705574558313
+          },
+          "persistence": {
+            "aggregate_mae_m": 0.03925537616069542,
+            "obstacle_mae_m": 0.28388633632173416,
+            "max_range_mae_m": 0.01734364617821629
+          }
+        },
+        "5": {
+          "model": {
+            "aggregate_mae_m": 0.5808174634301985,
+            "obstacle_mae_m": 1.9219061158844646,
+            "max_range_mae_m": 0.46546087345686243
+          },
+          "persistence": {
+            "aggregate_mae_m": 0.1251740690975173,
+            "obstacle_mae_m": 0.8258816044406868,
+            "max_range_mae_m": 0.06490122449128326
+          }
+        },
+        "15": {
+          "model": {
+            "aggregate_mae_m": 0.6062609110329602,
+            "obstacle_mae_m": 2.030460083639467,
+            "max_range_mae_m": 0.47104101512003865
+          },
+          "persistence": {
+            "aggregate_mae_m": 0.29189544865811196,
+            "obstacle_mae_m": 1.8978110531191805,
+            "max_range_mae_m": 0.13942257214783152
+          }
+        }
+      }
+    },
+    {
+      "name": "Unweighted seeded",
+      "run": "training_runs/q1_seeded_20261205-202527",
+      "stage": 10000,
+      "checkpoint": "training_runs/q1_seeded_20261205-202527/stages/10000/checkpoint",
+      "outcomes": {
+        "collision": 7,
+        "timeout": 1
+      },
+      "trials": 8,
+      "arrivals": 0,
+      "collisions": 7,
+      "mean_final_error_m": 0.7676649754051796,
+      "posterior": {
+        "aggregate_mae_m": 0.565445368354385,
+        "obstacle_mae_m": 1.7460992674872349,
+        "max_range_mae_m": 0.4628426459359909
+      },
+      "forecast": {
+        "1": {
+          "model": {
+            "aggregate_mae_m": 0.5327265540490279,
+            "obstacle_mae_m": 1.8200084531688254,
+            "max_range_mae_m": 0.41742400812225106
+          },
+          "persistence": {
+            "aggregate_mae_m": 0.03925537616069542,
+            "obstacle_mae_m": 0.28388633632173416,
+            "max_range_mae_m": 0.01734364617821629
+          }
+        },
+        "5": {
+          "model": {
+            "aggregate_mae_m": 0.5543157256938316,
+            "obstacle_mae_m": 1.8595601026480797,
+            "max_range_mae_m": 0.4420423621286726
+          },
+          "persistence": {
+            "aggregate_mae_m": 0.1251740690975173,
+            "obstacle_mae_m": 0.8258816044406868,
+            "max_range_mae_m": 0.06490122449128326
+          }
+        },
+        "15": {
+          "model": {
+            "aggregate_mae_m": 0.5879659737284119,
+            "obstacle_mae_m": 2.0265914955180446,
+            "max_range_mae_m": 0.45137637633136696
+          },
+          "persistence": {
+            "aggregate_mae_m": 0.29189544865811196,
+            "obstacle_mae_m": 1.8978110531191805,
+            "max_range_mae_m": 0.13942257214783152
+          }
+        }
+      }
+    },
+    {
+      "name": "Unweighted seeded",
+      "run": "training_runs/q1_seeded_20261205-202527",
+      "stage": 20000,
+      "checkpoint": "training_runs/q1_seeded_20261205-202527/stages/20000/checkpoint",
+      "outcomes": {
+        "collision": 5,
+        "timeout": 3
+      },
+      "trials": 8,
+      "arrivals": 0,
+      "collisions": 5,
+      "mean_final_error_m": 0.8683824310919144,
+      "posterior": {
+        "aggregate_mae_m": 0.4991167509878004,
+        "obstacle_mae_m": 1.6928199512857787,
+        "max_range_mae_m": 0.39537999921553185
+      },
+      "forecast": {
+        "1": {
+          "model": {
+            "aggregate_mae_m": 0.4798363229712924,
+            "obstacle_mae_m": 1.8015574793837386,
+            "max_range_mae_m": 0.36144902667141154
+          },
+          "persistence": {
+            "aggregate_mae_m": 0.03925537616069542,
+            "obstacle_mae_m": 0.28388633632173416,
+            "max_range_mae_m": 0.01734364617821629
+          }
+        },
+        "5": {
+          "model": {
+            "aggregate_mae_m": 0.5001037052354297,
+            "obstacle_mae_m": 1.8661692792205449,
+            "max_range_mae_m": 0.3825986722125066
+          },
+          "persistence": {
+            "aggregate_mae_m": 0.1251740690975173,
+            "obstacle_mae_m": 0.8258816044406868,
+            "max_range_mae_m": 0.06490122449128326
+          }
+        },
+        "15": {
+          "model": {
+            "aggregate_mae_m": 0.5523302095967371,
+            "obstacle_mae_m": 2.0167344705366985,
+            "max_range_mae_m": 0.4132930564135619
+          },
+          "persistence": {
+            "aggregate_mae_m": 0.29189544865811196,
+            "obstacle_mae_m": 1.8978110531191805,
+            "max_range_mae_m": 0.13942257214783152
+          }
+        }
+      },
+      "checkpoint_name": "20261205T204204F180641",
+      "agent_sha256": "024c24f1a1c9c33e4f133212ecc07b094806da8eaeabf19871ab2bf014c7e6a9",
+      "config_sha256": "cfe96b3ef42fb1d3c724c25d55e4e1e5737aed4c093d82f684ef24c6af5314e9"
+    },
+    {
+      "name": "3\u00d7 obstacle",
+      "run": "training_runs/q1_final_obstacle_20261205-210118",
+      "stage": 5000,
+      "checkpoint": "training_runs/q1_final_obstacle_20261205-210118/stages/5000/checkpoint",
+      "outcomes": {
+        "collision": 7,
+        "timeout": 1
+      },
+      "trials": 8,
+      "arrivals": 0,
+      "collisions": 7,
+      "mean_final_error_m": 0.6551192347765284,
+      "posterior": {
+        "aggregate_mae_m": 0.8539881263230298,
+        "obstacle_mae_m": 1.1589306836396875,
+        "max_range_mae_m": 0.8274875971941207
+      },
+      "forecast": {
+        "1": {
+          "model": {
+            "aggregate_mae_m": 0.8214225398527609,
+            "obstacle_mae_m": 1.2470123035722671,
+            "max_range_mae_m": 0.7833022325073039
+          },
+          "persistence": {
+            "aggregate_mae_m": 0.03925537616069542,
+            "obstacle_mae_m": 0.28388633632173416,
+            "max_range_mae_m": 0.01734364617821629
+          }
+        },
+        "5": {
+          "model": {
+            "aggregate_mae_m": 0.8681188499605333,
+            "obstacle_mae_m": 1.3488816378805875,
+            "max_range_mae_m": 0.8267650253618196
+          },
+          "persistence": {
+            "aggregate_mae_m": 0.1251740690975173,
+            "obstacle_mae_m": 0.8258816044406868,
+            "max_range_mae_m": 0.06490122449128326
+          }
+        },
+        "15": {
+          "model": {
+            "aggregate_mae_m": 0.9367983703677719,
+            "obstacle_mae_m": 1.4108876769160812,
+            "max_range_mae_m": 0.8917861849351327
+          },
+          "persistence": {
+            "aggregate_mae_m": 0.29189544865811196,
+            "obstacle_mae_m": 1.8978110531191805,
+            "max_range_mae_m": 0.13942257214783152
+          }
+        }
+      }
+    },
+    {
+      "name": "3\u00d7 obstacle",
+      "run": "training_runs/q1_final_obstacle_20261205-210118",
+      "stage": 10000,
+      "checkpoint": "training_runs/q1_final_obstacle_20261205-210118/stages/10000/checkpoint",
+      "outcomes": {
+        "collision": 6,
+        "timeout": 2
+      },
+      "trials": 8,
+      "arrivals": 0,
+      "collisions": 6,
+      "mean_final_error_m": 0.8103692944453346,
+      "posterior": {
+        "aggregate_mae_m": 0.8064973434886417,
+        "obstacle_mae_m": 1.107763324265189,
+        "max_range_mae_m": 0.7803163361617469
+      },
+      "forecast": {
+        "1": {
+          "model": {
+            "aggregate_mae_m": 0.7810570444609668,
+            "obstacle_mae_m": 1.1690062883237726,
+            "max_range_mae_m": 0.746308221651245
+          },
+          "persistence": {
+            "aggregate_mae_m": 0.03925537616069542,
+            "obstacle_mae_m": 0.28388633632173416,
+            "max_range_mae_m": 0.01734364617821629
+          }
+        },
+        "5": {
+          "model": {
+            "aggregate_mae_m": 0.7903818729761485,
+            "obstacle_mae_m": 1.2740357173562615,
+            "max_range_mae_m": 0.7487793708887578
+          },
+          "persistence": {
+            "aggregate_mae_m": 0.1251740690975173,
+            "obstacle_mae_m": 0.8258816044406868,
+            "max_range_mae_m": 0.06490122449128326
+          }
+        },
+        "15": {
+          "model": {
+            "aggregate_mae_m": 0.8547806876736719,
+            "obstacle_mae_m": 1.4112739361725843,
+            "max_range_mae_m": 0.8019447224991733
+          },
+          "persistence": {
+            "aggregate_mae_m": 0.29189544865811196,
+            "obstacle_mae_m": 1.8978110531191805,
+            "max_range_mae_m": 0.13942257214783152
+          }
+        }
+      }
+    },
+    {
+      "name": "3\u00d7 obstacle",
+      "run": "training_runs/q1_final_obstacle_20261205-210118",
+      "stage": 20000,
+      "checkpoint": "training_runs/q1_final_obstacle_20261205-210118/stages/20000/checkpoint",
+      "outcomes": {
+        "timeout": 8
+      },
+      "trials": 8,
+      "arrivals": 0,
+      "collisions": 0,
+      "mean_final_error_m": 1.3236902580110932,
+      "posterior": {
+        "aggregate_mae_m": 0.6790039555446522,
+        "obstacle_mae_m": 0.8703501782786678,
+        "max_range_mae_m": 0.6623753320922758
+      },
+      "forecast": {
+        "1": {
+          "model": {
+            "aggregate_mae_m": 0.6741622170886478,
+            "obstacle_mae_m": 0.9459025731914119,
+            "max_range_mae_m": 0.6498222764771896
+          },
+          "persistence": {
+            "aggregate_mae_m": 0.03925537616069542,
+            "obstacle_mae_m": 0.28388633632173416,
+            "max_range_mae_m": 0.01734364617821629
+          }
+        },
+        "5": {
+          "model": {
+            "aggregate_mae_m": 0.6635112770505853,
+            "obstacle_mae_m": 1.0364936423527686,
+            "max_range_mae_m": 0.6314284143961064
+          },
+          "persistence": {
+            "aggregate_mae_m": 0.1251740690975173,
+            "obstacle_mae_m": 0.8258816044406868,
+            "max_range_mae_m": 0.06490122449128326
+          }
+        },
+        "15": {
+          "model": {
+            "aggregate_mae_m": 0.7629820752788234,
+            "obstacle_mae_m": 1.0397108127544452,
+            "max_range_mae_m": 0.7367082016486667
+          },
+          "persistence": {
+            "aggregate_mae_m": 0.29189544865811196,
+            "obstacle_mae_m": 1.8978110531191805,
+            "max_range_mae_m": 0.13942257214783152
+          }
+        }
+      },
+      "checkpoint_name": "20261205T211744F188536",
+      "agent_sha256": "73d046681978098aa7f2437e8b3900b787d33065a7de11f01f32a4af9c9f7982",
+      "config_sha256": "ffe46634caeaf3959b017333476def7271811b25272dcd580fe4d8c0c5c35abb"
+    },
+    {
+      "name": "2\u00d7 obstacle",
+      "run": "training_runs/q1_mission_mid_20261205-213411",
+      "stage": 5000,
+      "checkpoint": "training_runs/q1_mission_mid_20261205-213411/stages/5000/checkpoint",
+      "outcomes": {
+        "collision": 5,
+        "timeout": 3
+      },
+      "trials": 8,
+      "arrivals": 0,
+      "collisions": 5,
+      "mean_final_error_m": 0.8222822788566893,
+      "posterior": {
+        "aggregate_mae_m": 0.7322747908733986,
+        "obstacle_mae_m": 1.393870840050245,
+        "max_range_mae_m": 0.6747799052943118
+      },
+      "forecast": {
+        "1": {
+          "model": {
+            "aggregate_mae_m": 0.7025320819906287,
+            "obstacle_mae_m": 1.4805845416844163,
+            "max_range_mae_m": 0.6328414937957421
+          },
+          "persistence": {
+            "aggregate_mae_m": 0.03925537616069542,
+            "obstacle_mae_m": 0.28388633632173416,
+            "max_range_mae_m": 0.01734364617821629
+          }
+        },
+        "5": {
+          "model": {
+            "aggregate_mae_m": 0.7202614634423643,
+            "obstacle_mae_m": 1.5509835402547465,
+            "max_range_mae_m": 0.6488051355443971
+          },
+          "persistence": {
+            "aggregate_mae_m": 0.1251740690975173,
+            "obstacle_mae_m": 0.8258816044406868,
+            "max_range_mae_m": 0.06490122449128326
+          }
+        },
+        "15": {
+          "model": {
+            "aggregate_mae_m": 0.7956487850562947,
+            "obstacle_mae_m": 1.6096153553430137,
+            "max_range_mae_m": 0.718367125362807
+          },
+          "persistence": {
+            "aggregate_mae_m": 0.29189544865811196,
+            "obstacle_mae_m": 1.8978110531191805,
+            "max_range_mae_m": 0.13942257214783152
+          }
+        }
+      }
+    },
+    {
+      "name": "2\u00d7 obstacle",
+      "run": "training_runs/q1_mission_mid_20261205-213411",
+      "stage": 10000,
+      "checkpoint": "training_runs/q1_mission_mid_20261205-213411/stages/10000/checkpoint",
+      "outcomes": {
+        "collision": 8
+      },
+      "trials": 8,
+      "arrivals": 0,
+      "collisions": 8,
+      "mean_final_error_m": 0.6199219950170533,
+      "posterior": {
+        "aggregate_mae_m": 0.6928961405882964,
+        "obstacle_mae_m": 1.365470162299877,
+        "max_range_mae_m": 0.6344472214865324
+      },
+      "forecast": {
+        "1": {
+          "model": {
+            "aggregate_mae_m": 0.6575408940379684,
+            "obstacle_mae_m": 1.4679396890069796,
+            "max_range_mae_m": 0.5849530285121473
+          },
+          "persistence": {
+            "aggregate_mae_m": 0.03925537616069542,
+            "obstacle_mae_m": 0.28388633632173416,
+            "max_range_mae_m": 0.01734364617821629
+          }
+        },
+        "5": {
+          "model": {
+            "aggregate_mae_m": 0.6604898362546354,
+            "obstacle_mae_m": 1.5543710179803496,
+            "max_range_mae_m": 0.5836007579511105
+          },
+          "persistence": {
+            "aggregate_mae_m": 0.1251740690975173,
+            "obstacle_mae_m": 0.8258816044406868,
+            "max_range_mae_m": 0.06490122449128326
+          }
+        },
+        "15": {
+          "model": {
+            "aggregate_mae_m": 0.7169860601425171,
+            "obstacle_mae_m": 1.6808283772819486,
+            "max_range_mae_m": 0.6254745170357685
+          },
+          "persistence": {
+            "aggregate_mae_m": 0.29189544865811196,
+            "obstacle_mae_m": 1.8978110531191805,
+            "max_range_mae_m": 0.13942257214783152
+          }
+        }
+      }
+    },
+    {
+      "name": "2\u00d7 obstacle",
+      "run": "training_runs/q1_mission_mid_20261205-213411",
+      "stage": 20000,
+      "checkpoint": "training_runs/q1_mission_mid_20261205-213411/stages/20000/checkpoint",
+      "outcomes": {
+        "timeout": 5,
+        "collision": 3
+      },
+      "trials": 8,
+      "arrivals": 0,
+      "collisions": 3,
+      "mean_final_error_m": 0.8989666845279692,
+      "posterior": {
+        "aggregate_mae_m": 0.6038021848008439,
+        "obstacle_mae_m": 1.22656039340955,
+        "max_range_mae_m": 0.5496824450246756
+      },
+      "forecast": {
+        "1": {
+          "model": {
+            "aggregate_mae_m": 0.5855227306082442,
+            "obstacle_mae_m": 1.3403098765573545,
+            "max_range_mae_m": 0.5179160248891951
+          },
+          "persistence": {
+            "aggregate_mae_m": 0.03925537616069542,
+            "obstacle_mae_m": 0.28388633632173416,
+            "max_range_mae_m": 0.01734364617821629
+          }
+        },
+        "5": {
+          "model": {
+            "aggregate_mae_m": 0.5747634542954935,
+            "obstacle_mae_m": 1.4554996840761736,
+            "max_range_mae_m": 0.4990050491026067
+          },
+          "persistence": {
+            "aggregate_mae_m": 0.1251740690975173,
+            "obstacle_mae_m": 0.8258816044406868,
+            "max_range_mae_m": 0.06490122449128326
+          }
+        },
+        "15": {
+          "model": {
+            "aggregate_mae_m": 0.6845214721318837,
+            "obstacle_mae_m": 1.5724319260873836,
+            "max_range_mae_m": 0.6002192540370629
+          },
+          "persistence": {
+            "aggregate_mae_m": 0.29189544865811196,
+            "obstacle_mae_m": 1.8978110531191805,
+            "max_range_mae_m": 0.13942257214783152
+          }
+        }
+      }
+    },
+    {
+      "name": "3\u00d7 + stop practice",
+      "run": "training_runs/q1_mission_curriculum",
+      "stage": 5000,
+      "checkpoint": "training_runs/q1_mission_curriculum/stages/5000/checkpoint",
+      "outcomes": {
+        "collision": 7,
+        "timeout": 1
+      },
+      "trials": 8,
+      "arrivals": 0,
+      "collisions": 7,
+      "mean_final_error_m": 0.5534269926858578,
+      "posterior": {
+        "aggregate_mae_m": 0.8069816481422734,
+        "obstacle_mae_m": 1.0861562711532127,
+        "max_range_mae_m": 0.7827204438872554
+      },
+      "forecast": {
+        "1": {
+          "model": {
+            "aggregate_mae_m": 0.7668777365942259,
+            "obstacle_mae_m": 1.0471950340760898,
+            "max_range_mae_m": 0.7417695627134514
+          },
+          "persistence": {
+            "aggregate_mae_m": 0.03925537616069542,
+            "obstacle_mae_m": 0.28388633632173416,
+            "max_range_mae_m": 0.01734364617821629
+          }
+        },
+        "5": {
+          "model": {
+            "aggregate_mae_m": 0.8168916621723691,
+            "obstacle_mae_m": 1.1250737661151524,
+            "max_range_mae_m": 0.7903827156186638
+          },
+          "persistence": {
+            "aggregate_mae_m": 0.1251740690975173,
+            "obstacle_mae_m": 0.8258816044406868,
+            "max_range_mae_m": 0.06490122449128326
+          }
+        },
+        "15": {
+          "model": {
+            "aggregate_mae_m": 0.8275392281042563,
+            "obstacle_mae_m": 1.2633060720059779,
+            "max_range_mae_m": 0.7861655601933812
+          },
+          "persistence": {
+            "aggregate_mae_m": 0.29189544865811196,
+            "obstacle_mae_m": 1.8978110531191805,
+            "max_range_mae_m": 0.13942257214783152
+          }
+        }
+      }
+    },
+    {
+      "name": "3\u00d7 + stop practice",
+      "run": "training_runs/q1_mission_curriculum",
+      "stage": 10000,
+      "checkpoint": "training_runs/q1_mission_curriculum/stages/10000/checkpoint",
+      "outcomes": {
+        "collision": 6,
+        "timeout": 2
+      },
+      "trials": 8,
+      "arrivals": 0,
+      "collisions": 6,
+      "mean_final_error_m": 0.612738529391685,
+      "posterior": {
+        "aggregate_mae_m": 0.7461191198310336,
+        "obstacle_mae_m": 1.0260480272937829,
+        "max_range_mae_m": 0.721792386799917
+      },
+      "forecast": {
+        "1": {
+          "model": {
+            "aggregate_mae_m": 0.7547341222698624,
+            "obstacle_mae_m": 1.0393264312722368,
+            "max_range_mae_m": 0.7292430326251165
+          },
+          "persistence": {
+            "aggregate_mae_m": 0.03925537616069542,
+            "obstacle_mae_m": 0.28388633632173416,
+            "max_range_mae_m": 0.01734364617821629
+          }
+        },
+        "5": {
+          "model": {
+            "aggregate_mae_m": 0.7522586286067963,
+            "obstacle_mae_m": 1.1228342073223603,
+            "max_range_mae_m": 0.7203827923869193
+          },
+          "persistence": {
+            "aggregate_mae_m": 0.1251740690975173,
+            "obstacle_mae_m": 0.8258816044406868,
+            "max_range_mae_m": 0.06490122449128326
+          }
+        },
+        "15": {
+          "model": {
+            "aggregate_mae_m": 0.8206626047959199,
+            "obstacle_mae_m": 1.326479191129858,
+            "max_range_mae_m": 0.7726380951209564
+          },
+          "persistence": {
+            "aggregate_mae_m": 0.29189544865811196,
+            "obstacle_mae_m": 1.8978110531191805,
+            "max_range_mae_m": 0.13942257214783152
+          }
+        }
+      }
+    }
+  ]
+}

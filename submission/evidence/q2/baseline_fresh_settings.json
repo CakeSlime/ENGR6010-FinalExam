@@ -1,0 +1,5 @@
+{
+  "suite": "fresh",
+  "threshold": 0.5,
+  "limits": 200
+}

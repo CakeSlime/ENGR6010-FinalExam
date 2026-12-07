@@ -1,0 +1,816 @@
+{
+  "q1_seeded_20261205-202527": {
+    "expert_seed_episodes": 24,
+    "expert_seed_sequences": 708,
+    "expert_replay": {
+      "rows": 1476,
+      "episode_starts": 24,
+      "episode_ends": 24,
+      "obstacle_ray_fraction": 0.08538467329117735,
+      "mean_reward": 0.10976814478635788,
+      "reward_quantiles_0_5_50_95_100_percent": [
+        -0.05036444216966629,
+        -0.006000025081448257,
+        0.09170481190085411,
+        0.13014572486281395,
+        2.0956826210021973
+      ],
+      "actor_action_quantiles_0_5_50_95_100_percent": [
+        [
+          -1.0,
+          -1.0
+        ],
+        [
+          -1.0,
+          -0.5377337098121643
+        ],
+        [
+          0.7918177843093872,
+          0.0
+        ],
+        [
+          0.9773974657058716,
+          0.5914614796638494
+        ],
+        [
+          0.9996548891067505,
+          1.0
+        ]
+      ],
+      "actor_out_of_range_fraction_by_channel": [
+        0.0,
+        0.0
+      ],
+      "native_vx_under_0_01": 90,
+      "active_near_goal_rows": 90,
+      "active_near_goal_with_vx_under_0_01": 90,
+      "positive_terminal_reward_above_1_5": 24,
+      "negative_terminal_reward_below_minus_1_5": 0,
+      "truncated_end_rows": 0
+    },
+    "online_replay": {
+      "rows": 20000,
+      "episode_starts": 153,
+      "episode_ends": 149,
+      "obstacle_ray_fraction": 0.102575,
+      "mean_reward": -0.015787573531270027,
+      "reward_quantiles_0_5_50_95_100_percent": [
+        -2.1275768280029297,
+        -0.09661541953682899,
+        -0.0034571418073028326,
+        0.08464997261762619,
+        0.18792596459388733
+      ],
+      "actor_action_quantiles_0_5_50_95_100_percent": [
+        [
+          -4.129156112670898,
+          -3.529282808303833
+        ],
+        [
+          -1.5060493350028992,
+          -1.5054604411125183
+        ],
+        [
+          -0.010143907740712166,
+          -0.026867881417274475
+        ],
+        [
+          1.4828144311904907,
+          1.446881353855133
+        ],
+        [
+          3.1485912799835205,
+          3.8491899967193604
+        ]
+      ],
+      "actor_out_of_range_fraction_by_channel": [
+        0.2665860661931389,
+        0.25620875522643694
+      ],
+      "native_vx_under_0_01": 3165,
+      "active_near_goal_rows": 1199,
+      "active_near_goal_with_vx_under_0_01": 191,
+      "positive_terminal_reward_above_1_5": 0,
+      "negative_terminal_reward_below_minus_1_5": 118,
+      "truncated_end_rows": 31
+    },
+    "expert_fraction_of_final_replay": 0.06872788228720432,
+    "segment_checkpoint_reports": {
+      "5000": {
+        "step": 5000,
+        "updates": 625,
+        "chunks": 32,
+        "rows": 6476,
+        "first_flags": 64,
+        "last_flags": 63,
+        "max_range_fraction": 0.9019756708530643,
+        "out_of_range_policy_requests": 2268
+      },
+      "10000": {
+        "step": 10000,
+        "updates": 1250,
+        "chunks": 39,
+        "rows": 11476,
+        "first_flags": 103,
+        "last_flags": 101,
+        "max_range_fraction": 0.8993091863212114,
+        "out_of_range_policy_requests": 4510
+      },
+      "15000": {
+        "step": 15000,
+        "updates": 1875,
+        "chunks": 46,
+        "rows": 16476,
+        "first_flags": 140,
+        "last_flags": 137,
+        "max_range_fraction": 0.8989540341506839,
+        "out_of_range_policy_requests": 6737
+      },
+      "20000": {
+        "step": 20000,
+        "updates": 2500,
+        "chunks": 53,
+        "rows": 21476,
+        "first_flags": 177,
+        "last_flags": 173,
+        "max_range_fraction": 0.8986064547505226,
+        "out_of_range_policy_requests": 8995
+      }
+    },
+    "training_process_durations_s": [
+      254.244,
+      209.844,
+      214.2,
+      214.35
+    ],
+    "matched_development_trace": {
+      "trace_source": "training_runs/q1_mission_trace/unweighted",
+      "mean_trait_by_trial": {
+        "initial_error_m": 1.09015163977389,
+        "min_error_m": 0.42991096336502854,
+        "final_error_m": 0.8683824310919144,
+        "distance_traveled_m": 2.1429974674927283,
+        "min_lidar_return_m": 0.3286389596760273,
+        "mean_cmd_forward_mps": 0.10026728632400664,
+        "mean_executed_forward_mps": 0.09870984506876505,
+        "mean_abs_cmd_yaw_radps": 0.2700499180324444,
+        "mean_abs_executed_yaw_radps": 0.4779513918029736,
+        "stopped_fraction": 0.19323795033244892,
+        "return_total": -0.9974039503156291,
+        "mean_critic_value": -0.265723575067741
+      },
+      "actor_mean_quantiles_0_5_50_95_100_percent": [
+        [
+          -0.10192044824361801,
+          -0.09377800673246384
+        ],
+        [
+          -0.09399678558111191,
+          -0.08816684745252132
+        ],
+        [
+          -0.08466219902038574,
+          -0.07938813045620918
+        ],
+        [
+          -0.07373340353369713,
+          -0.06514475829899312
+        ],
+        [
+          -0.04554923251271248,
+          -0.04906821250915527
+        ]
+      ],
+      "critic_quantiles_0_5_50_95_100_percent": [
+        -0.270179808139801,
+        -0.2680575415492058,
+        -0.26576855778694153,
+        -0.2632508993148804,
+        -0.2615039348602295
+      ],
+      "warm_latency_quantiles_0_5_50_95_100_percent": [
+        1.007605,
+        1.07779235,
+        1.2450700000000001,
+        1.4931155500000002,
+        2.548802
+      ],
+      "goal_zone_steps": 49,
+      "close_and_stopped_steps": 12,
+      "maximum_arrival_hold": 1,
+      "paired_action_sensitivity": {
+        "1": {
+          "recorded_forecast_mae_m": 0.4798363229712924,
+          "recorded_prediction_delta_m": 0.0,
+          "no_motion_forecast_mae_m": 0.48515032674815206,
+          "no_motion_prediction_delta_m": 0.2625739383133682,
+          "reversed_yaw_forecast_mae_m": 0.47697035323929143,
+          "reversed_yaw_prediction_delta_m": 0.08556832052213517,
+          "sensor_change_m": 0.03925537616069542
+        },
+        "5": {
+          "recorded_forecast_mae_m": 0.5001037052354297,
+          "recorded_prediction_delta_m": 0.0,
+          "no_motion_forecast_mae_m": 0.5048774952018583,
+          "no_motion_prediction_delta_m": 0.27249329315649495,
+          "reversed_yaw_forecast_mae_m": 0.5121087544673198,
+          "reversed_yaw_prediction_delta_m": 0.10209340876522097,
+          "sensor_change_m": 0.1251740690975173
+        },
+        "15": {
+          "recorded_forecast_mae_m": 0.5523302095967371,
+          "recorded_prediction_delta_m": 0.0,
+          "no_motion_forecast_mae_m": 0.5218950791938884,
+          "no_motion_prediction_delta_m": 0.28156877736988906,
+          "reversed_yaw_forecast_mae_m": 0.5636411123984569,
+          "reversed_yaw_prediction_delta_m": 0.11643951727278731,
+          "sensor_change_m": 0.29189544865811196
+        }
+      }
+    }
+  },
+  "q1_final_obstacle_20261205-210118": {
+    "expert_seed_episodes": 24,
+    "expert_seed_sequences": 708,
+    "expert_replay": {
+      "rows": 1476,
+      "episode_starts": 24,
+      "episode_ends": 24,
+      "obstacle_ray_fraction": 0.08538467329117735,
+      "mean_reward": 0.10976814478635788,
+      "reward_quantiles_0_5_50_95_100_percent": [
+        -0.05036444216966629,
+        -0.006000025081448257,
+        0.09170481190085411,
+        0.13014572486281395,
+        2.0956826210021973
+      ],
+      "actor_action_quantiles_0_5_50_95_100_percent": [
+        [
+          -1.0,
+          -1.0
+        ],
+        [
+          -1.0,
+          -0.5377337098121643
+        ],
+        [
+          0.7918177843093872,
+          0.0
+        ],
+        [
+          0.9773974657058716,
+          0.5914614796638494
+        ],
+        [
+          0.9996548891067505,
+          1.0
+        ]
+      ],
+      "actor_out_of_range_fraction_by_channel": [
+        0.0,
+        0.0
+      ],
+      "native_vx_under_0_01": 90,
+      "active_near_goal_rows": 90,
+      "active_near_goal_with_vx_under_0_01": 90,
+      "positive_terminal_reward_above_1_5": 24,
+      "negative_terminal_reward_below_minus_1_5": 0,
+      "truncated_end_rows": 0
+    },
+    "online_replay": {
+      "rows": 20000,
+      "episode_starts": 147,
+      "episode_ends": 143,
+      "obstacle_ray_fraction": 0.10114166666666667,
+      "mean_reward": -0.015052013099193573,
+      "reward_quantiles_0_5_50_95_100_percent": [
+        -2.1289355754852295,
+        -0.09587361551821232,
+        -0.003715496161021292,
+        0.0833605445921421,
+        0.16131098568439484
+      ],
+      "actor_action_quantiles_0_5_50_95_100_percent": [
+        [
+          -4.175904273986816,
+          -3.409928798675537
+        ],
+        [
+          -1.5364172458648682,
+          -1.4612268686294556
+        ],
+        [
+          -0.041697412729263306,
+          0.006673870608210564
+        ],
+        [
+          1.4576778650283817,
+          1.4799096107482912
+        ],
+        [
+          3.1415770053863525,
+          3.8150432109832764
+        ]
+      ],
+      "actor_out_of_range_fraction_by_channel": [
+        0.2674623558442866,
+        0.25603061892531603
+      ],
+      "native_vx_under_0_01": 3323,
+      "active_near_goal_rows": 1329,
+      "active_near_goal_with_vx_under_0_01": 219,
+      "positive_terminal_reward_above_1_5": 0,
+      "negative_terminal_reward_below_minus_1_5": 106,
+      "truncated_end_rows": 37
+    },
+    "expert_fraction_of_final_replay": 0.06872788228720432,
+    "segment_checkpoint_reports": {
+      "5000": {
+        "step": 5000,
+        "updates": 625,
+        "chunks": 31,
+        "rows": 6476,
+        "first_flags": 59,
+        "last_flags": 58,
+        "max_range_fraction": 0.9043133621577105,
+        "out_of_range_policy_requests": 2268
+      },
+      "10000": {
+        "step": 10000,
+        "updates": 1250,
+        "chunks": 38,
+        "rows": 11476,
+        "first_flags": 96,
+        "last_flags": 94,
+        "max_range_fraction": 0.9022355834398358,
+        "out_of_range_policy_requests": 4509
+      },
+      "15000": {
+        "step": 15000,
+        "updates": 1875,
+        "chunks": 45,
+        "rows": 16476,
+        "first_flags": 134,
+        "last_flags": 131,
+        "max_range_fraction": 0.9003415742763885,
+        "out_of_range_policy_requests": 6741
+      },
+      "20000": {
+        "step": 20000,
+        "updates": 2500,
+        "chunks": 52,
+        "rows": 21476,
+        "first_flags": 171,
+        "last_flags": 167,
+        "max_range_fraction": 0.8999412781192442,
+        "out_of_range_policy_requests": 9014
+      }
+    },
+    "training_process_durations_s": [
+      249.385,
+      209.861,
+      209.582,
+      212.04500000000002
+    ],
+    "matched_development_trace": {
+      "trace_source": "training_runs/q1_mission_trace/weighted",
+      "mean_trait_by_trial": {
+        "initial_error_m": 1.09015163977389,
+        "min_error_m": 0.4961890910689594,
+        "final_error_m": 1.3236902580110932,
+        "distance_traveled_m": 2.4497100412302264,
+        "min_lidar_return_m": 0.5652367919683456,
+        "mean_cmd_forward_mps": 0.09481826676502823,
+        "mean_executed_forward_mps": 0.09432787286590003,
+        "mean_abs_cmd_yaw_radps": 0.2704082127828151,
+        "mean_abs_executed_yaw_radps": 0.46422072141204357,
+        "stopped_fraction": 0.21187499999999998,
+        "return_total": -2.167693097259871,
+        "mean_critic_value": -0.320761342253536
+      },
+      "actor_mean_quantiles_0_5_50_95_100_percent": [
+        [
+          -0.17283734679222107,
+          0.09823276102542877
+        ],
+        [
+          -0.16888035759329795,
+          0.12153396345674991
+        ],
+        [
+          -0.16265710443258286,
+          0.13167402148246765
+        ],
+        [
+          -0.1527176596224308,
+          0.13863383382558822
+        ],
+        [
+          -0.1155572459101677,
+          0.1430463343858719
+        ]
+      ],
+      "critic_quantiles_0_5_50_95_100_percent": [
+        -0.3255677819252014,
+        -0.32296100705862046,
+        -0.3207833468914032,
+        -0.318595452606678,
+        -0.3166462779045105
+      ],
+      "warm_latency_quantiles_0_5_50_95_100_percent": [
+        0.970662,
+        1.0866113,
+        1.2526245,
+        1.5540792499999998,
+        2.098357
+      ],
+      "goal_zone_steps": 27,
+      "close_and_stopped_steps": 4,
+      "maximum_arrival_hold": 1,
+      "paired_action_sensitivity": {
+        "1": {
+          "recorded_forecast_mae_m": 0.6741622170886478,
+          "recorded_prediction_delta_m": 0.0,
+          "no_motion_forecast_mae_m": 0.6740991916205432,
+          "no_motion_prediction_delta_m": 0.21760766490085706,
+          "reversed_yaw_forecast_mae_m": 0.6697153803464528,
+          "reversed_yaw_prediction_delta_m": 0.1437510759066287,
+          "sensor_change_m": 0.03925537616069542
+        },
+        "5": {
+          "recorded_forecast_mae_m": 0.6635112770505853,
+          "recorded_prediction_delta_m": 0.0,
+          "no_motion_forecast_mae_m": 0.6736024384563034,
+          "no_motion_prediction_delta_m": 0.30514139581370997,
+          "reversed_yaw_forecast_mae_m": 0.6814519779102223,
+          "reversed_yaw_prediction_delta_m": 0.15885657268400127,
+          "sensor_change_m": 0.1251740690975173
+        },
+        "15": {
+          "recorded_forecast_mae_m": 0.7629820752788234,
+          "recorded_prediction_delta_m": 0.0,
+          "no_motion_forecast_mae_m": 0.7254006202156479,
+          "no_motion_prediction_delta_m": 0.33125855360884926,
+          "reversed_yaw_forecast_mae_m": 0.7827619757201221,
+          "reversed_yaw_prediction_delta_m": 0.24409831499026433,
+          "sensor_change_m": 0.29189544865811196
+        }
+      }
+    }
+  },
+  "q1_mission_mid_20261205-213411": {
+    "expert_seed_episodes": 24,
+    "expert_seed_sequences": 708,
+    "expert_replay": {
+      "rows": 1476,
+      "episode_starts": 24,
+      "episode_ends": 24,
+      "obstacle_ray_fraction": 0.08538467329117735,
+      "mean_reward": 0.10976814478635788,
+      "reward_quantiles_0_5_50_95_100_percent": [
+        -0.05036444216966629,
+        -0.006000025081448257,
+        0.09170481190085411,
+        0.13014572486281395,
+        2.0956826210021973
+      ],
+      "actor_action_quantiles_0_5_50_95_100_percent": [
+        [
+          -1.0,
+          -1.0
+        ],
+        [
+          -1.0,
+          -0.5377337098121643
+        ],
+        [
+          0.7918177843093872,
+          0.0
+        ],
+        [
+          0.9773974657058716,
+          0.5914614796638494
+        ],
+        [
+          0.9996548891067505,
+          1.0
+        ]
+      ],
+      "actor_out_of_range_fraction_by_channel": [
+        0.0,
+        0.0
+      ],
+      "native_vx_under_0_01": 90,
+      "active_near_goal_rows": 90,
+      "active_near_goal_with_vx_under_0_01": 90,
+      "positive_terminal_reward_above_1_5": 24,
+      "negative_terminal_reward_below_minus_1_5": 0,
+      "truncated_end_rows": 0
+    },
+    "online_replay": {
+      "rows": 20000,
+      "episode_starts": 147,
+      "episode_ends": 143,
+      "obstacle_ray_fraction": 0.10386527777777778,
+      "mean_reward": -0.013368585146963596,
+      "reward_quantiles_0_5_50_95_100_percent": [
+        -2.14614200592041,
+        -0.0937857624143362,
+        -0.00226590340025723,
+        0.08457773029804229,
+        0.20301908254623413
+      ],
+      "actor_action_quantiles_0_5_50_95_100_percent": [
+        [
+          -4.19209098815918,
+          -3.470304489135742
+        ],
+        [
+          -1.5671719312667847,
+          -1.469752025604248
+        ],
+        [
+          -0.06503808498382568,
+          0.0028087275568395853
+        ],
+        [
+          1.437277865409851,
+          1.4757562637329102
+        ],
+        [
+          3.154899835586548,
+          3.8654096126556396
+        ]
+      ],
+      "actor_out_of_range_fraction_by_channel": [
+        0.27053432039079417,
+        0.25713854056504004
+      ],
+      "native_vx_under_0_01": 3476,
+      "active_near_goal_rows": 1279,
+      "active_near_goal_with_vx_under_0_01": 207,
+      "positive_terminal_reward_above_1_5": 0,
+      "negative_terminal_reward_below_minus_1_5": 111,
+      "truncated_end_rows": 32
+    },
+    "expert_fraction_of_final_replay": 0.06872788228720432,
+    "segment_checkpoint_reports": {
+      "5000": {
+        "step": 5000,
+        "updates": 625,
+        "chunks": 31,
+        "rows": 6476,
+        "first_flags": 62,
+        "last_flags": 61,
+        "max_range_fraction": 0.901319401551026,
+        "out_of_range_policy_requests": 2280
+      },
+      "10000": {
+        "step": 10000,
+        "updates": 1250,
+        "chunks": 38,
+        "rows": 11476,
+        "first_flags": 98,
+        "last_flags": 96,
+        "max_range_fraction": 0.8997811858564734,
+        "out_of_range_policy_requests": 4521
+      },
+      "15000": {
+        "step": 15000,
+        "updates": 1875,
+        "chunks": 45,
+        "rows": 16476,
+        "first_flags": 136,
+        "last_flags": 133,
+        "max_range_fraction": 0.8986657360200696,
+        "out_of_range_policy_requests": 6775
+      },
+      "20000": {
+        "step": 20000,
+        "updates": 2500,
+        "chunks": 52,
+        "rows": 21476,
+        "first_flags": 171,
+        "last_flags": 167,
+        "max_range_fraction": 0.8974048550319736,
+        "out_of_range_policy_requests": 9084
+      }
+    },
+    "training_process_durations_s": [
+      258.363,
+      210.02100000000002,
+      209.85399999999998,
+      211.266
+    ],
+    "matched_development_trace": {
+      "trace_source": "training_runs/q1_mission_final/2x_development",
+      "mean_trait_by_trial": {
+        "initial_error_m": 1.09015163977389,
+        "min_error_m": 0.44461090725165475,
+        "final_error_m": 0.8989666845279692,
+        "distance_traveled_m": 2.227249734700416,
+        "min_lidar_return_m": 0.3027081582695246,
+        "mean_cmd_forward_mps": 0.09131939748157641,
+        "mean_executed_forward_mps": 0.08962456716836503,
+        "mean_abs_cmd_yaw_radps": 0.2720878194180796,
+        "mean_abs_executed_yaw_radps": 0.459132605292424,
+        "stopped_fraction": 0.23064640974967063,
+        "return_total": -0.6928252041766427,
+        "mean_critic_value": -0.21493100753914526
+      },
+      "actor_mean_quantiles_0_5_50_95_100_percent": [
+        [
+          -0.21657080948352814,
+          -0.028289366513490677
+        ],
+        [
+          -0.21109674423933028,
+          -0.015914250072091816
+        ],
+        [
+          -0.201098270714283,
+          0.0030224431538954377
+        ],
+        [
+          -0.18295700252056124,
+          0.022539807483553883
+        ],
+        [
+          -0.1482435166835785,
+          0.03745562583208084
+        ]
+      ],
+      "critic_quantiles_0_5_50_95_100_percent": [
+        -0.22008129954338074,
+        -0.2179043248295784,
+        -0.21489973366260529,
+        -0.21195367723703384,
+        -0.2099762111902237
+      ],
+      "warm_latency_quantiles_0_5_50_95_100_percent": [
+        1.800595,
+        1.98144025,
+        2.243048,
+        2.7828429999999993,
+        5.889193
+      ],
+      "goal_zone_steps": 46,
+      "close_and_stopped_steps": 10,
+      "maximum_arrival_hold": 1,
+      "paired_action_sensitivity": {
+        "1": {
+          "recorded_forecast_mae_m": 0.5855227306082442,
+          "recorded_prediction_delta_m": 0.0,
+          "no_motion_forecast_mae_m": 0.5946556523039535,
+          "no_motion_prediction_delta_m": 0.2233464031203373,
+          "reversed_yaw_forecast_mae_m": 0.5853240860475076,
+          "reversed_yaw_prediction_delta_m": 0.1189223947695683,
+          "sensor_change_m": 0.03925537616069542
+        },
+        "5": {
+          "recorded_forecast_mae_m": 0.5747634542954935,
+          "recorded_prediction_delta_m": 0.0,
+          "no_motion_forecast_mae_m": 0.6071873798563674,
+          "no_motion_prediction_delta_m": 0.2821987098133242,
+          "reversed_yaw_forecast_mae_m": 0.5910915804875864,
+          "reversed_yaw_prediction_delta_m": 0.1287227578310145,
+          "sensor_change_m": 0.1251740690975173
+        },
+        "15": {
+          "recorded_forecast_mae_m": 0.6845214721318837,
+          "recorded_prediction_delta_m": 0.0,
+          "no_motion_forecast_mae_m": 0.6545815298686156,
+          "no_motion_prediction_delta_m": 0.3059290954591455,
+          "reversed_yaw_forecast_mae_m": 0.7042601994566016,
+          "reversed_yaw_prediction_delta_m": 0.18267581488534407,
+          "sensor_change_m": 0.29189544865811196
+        }
+      }
+    }
+  },
+  "q1_mission_curriculum": {
+    "expert_seed_episodes": 24,
+    "expert_seed_sequences": 708,
+    "expert_replay": {
+      "rows": 1476,
+      "episode_starts": 24,
+      "episode_ends": 24,
+      "obstacle_ray_fraction": 0.08538467329117735,
+      "mean_reward": 0.10976814478635788,
+      "reward_quantiles_0_5_50_95_100_percent": [
+        -0.05036444216966629,
+        -0.006000025081448257,
+        0.09170481190085411,
+        0.13014572486281395,
+        2.0956826210021973
+      ],
+      "actor_action_quantiles_0_5_50_95_100_percent": [
+        [
+          -1.0,
+          -1.0
+        ],
+        [
+          -1.0,
+          -0.5377337098121643
+        ],
+        [
+          0.7918177843093872,
+          0.0
+        ],
+        [
+          0.9773974657058716,
+          0.5914614796638494
+        ],
+        [
+          0.9996548891067505,
+          1.0
+        ]
+      ],
+      "actor_out_of_range_fraction_by_channel": [
+        0.0,
+        0.0
+      ],
+      "native_vx_under_0_01": 90,
+      "active_near_goal_rows": 90,
+      "active_near_goal_with_vx_under_0_01": 90,
+      "positive_terminal_reward_above_1_5": 24,
+      "negative_terminal_reward_below_minus_1_5": 0,
+      "truncated_end_rows": 0
+    },
+    "online_replay": {
+      "rows": 10000,
+      "episode_starts": 96,
+      "episode_ends": 94,
+      "obstacle_ray_fraction": 0.10644166666666667,
+      "mean_reward": -0.018663566559553146,
+      "reward_quantiles_0_5_50_95_100_percent": [
+        -2.1401121616363525,
+        -0.10572647042572499,
+        -0.0019536780891939998,
+        0.08880290091037742,
+        2.104008197784424
+      ],
+      "actor_action_quantiles_0_5_50_95_100_percent": [
+        [
+          -4.225167751312256,
+          -3.359856605529785
+        ],
+        [
+          -1.5318920016288757,
+          -1.438509076833725
+        ],
+        [
+          -0.019599986262619495,
+          0.03407453000545502
+        ],
+        [
+          1.4809932708740234,
+          1.4833323061466217
+        ],
+        [
+          3.129194498062134,
+          3.8845748901367188
+        ]
+      ],
+      "actor_out_of_range_fraction_by_channel": [
+        0.2721582879063194,
+        0.25681405208964264
+      ],
+      "native_vx_under_0_01": 1611,
+      "active_near_goal_rows": 1312,
+      "active_near_goal_with_vx_under_0_01": 189,
+      "positive_terminal_reward_above_1_5": 3,
+      "negative_terminal_reward_below_minus_1_5": 79,
+      "truncated_end_rows": 12
+    },
+    "expert_fraction_of_final_replay": 0.12861624259323806,
+    "segment_checkpoint_reports": {
+      "5000": {
+        "step": 5000,
+        "updates": 625,
+        "chunks": 35,
+        "rows": 6476,
+        "first_flags": 77,
+        "last_flags": 76,
+        "max_range_fraction": 0.8963308969871663,
+        "out_of_range_policy_requests": 2275
+      },
+      "10000": {
+        "step": 10000,
+        "updates": 1250,
+        "chunks": 45,
+        "rows": 11476,
+        "first_flags": 120,
+        "last_flags": 118,
+        "max_range_fraction": 0.8962666047015995,
+        "out_of_range_policy_requests": 4530
+      }
+    },
+    "training_process_durations_s": [
+      383.897,
+      312.008
+    ],
+    "matched_development_trace": null
+  }
+}

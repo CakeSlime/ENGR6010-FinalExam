@@ -1,0 +1,230 @@
+{
+  "baseline": {
+    "checkpoint": "training_runs/q1_seeded_20261205-202527/stages/20000/checkpoint",
+    "agent_sha256": "024c24f1a1c9c33e4f133212ecc07b094806da8eaeabf19871ab2bf014c7e6a9",
+    "nominal": {
+      "trials": 10,
+      "outcomes": {
+        "collision": 5,
+        "timeout": 5
+      },
+      "mean_trial_metrics": {
+        "initial_error_m": 1.1492959642265959,
+        "min_error_m": 0.4621486137162663,
+        "final_error_m": 1.0322773077068723,
+        "distance_traveled_m": 2.2451909289376117,
+        "min_lidar_return_m": 0.42840748727321626,
+        "mean_cmd_forward_mps": 0.10197346586366705,
+        "mean_executed_forward_mps": 0.10114064387849686,
+        "mean_abs_cmd_yaw_radps": 0.2693359587449654,
+        "mean_abs_executed_yaw_radps": 0.47457596858477546,
+        "stopped_fraction": 0.18976031428948598,
+        "return_total": -1.303406715933852,
+        "mean_critic_value": -0.2656829188219349
+      },
+      "goal_zone_steps": 34,
+      "close_and_stopped_steps": 8,
+      "maximum_arrival_hold": 1
+    },
+    "recovery": {
+      "trials": 10,
+      "outcomes": {
+        "timeout": 3,
+        "collision": 7
+      },
+      "mean_trial_metrics": {
+        "initial_error_m": 1.0113917575086737,
+        "min_error_m": 0.47085047473299185,
+        "final_error_m": 0.9863045852869279,
+        "distance_traveled_m": 2.059264616983679,
+        "min_lidar_return_m": 0.3446158990263939,
+        "mean_cmd_forward_mps": 0.10079176130718615,
+        "mean_executed_forward_mps": 0.09755016896471282,
+        "mean_abs_cmd_yaw_radps": 0.2693885120046331,
+        "mean_abs_executed_yaw_radps": 0.47273322180552946,
+        "stopped_fraction": 0.19101652780290324,
+        "return_total": -2.0820641294581037,
+        "mean_critic_value": -0.26567996307668124
+      },
+      "goal_zone_steps": 35,
+      "close_and_stopped_steps": 6,
+      "maximum_arrival_hold": 1
+    },
+    "combined": {
+      "trials": 20,
+      "outcomes": {
+        "collision": 12,
+        "timeout": 8
+      },
+      "mean_trial_metrics": {
+        "initial_error_m": 1.0803438608676348,
+        "min_error_m": 0.4664995442246291,
+        "final_error_m": 1.0092909464969,
+        "distance_traveled_m": 2.152227772960645,
+        "min_lidar_return_m": 0.38651169314980505,
+        "mean_cmd_forward_mps": 0.1013826135854266,
+        "mean_executed_forward_mps": 0.09934540642160485,
+        "mean_abs_cmd_yaw_radps": 0.26936223537479925,
+        "mean_abs_executed_yaw_radps": 0.47365459519515246,
+        "stopped_fraction": 0.1903884210461946,
+        "return_total": -1.6927354226959779,
+        "mean_critic_value": -0.26568144094930807
+      },
+      "goal_zone_steps": 69,
+      "close_and_stopped_steps": 14,
+      "maximum_arrival_hold": 1
+    },
+    "warm_inference": {
+      "samples": 3372,
+      "p50_ms": 2.080469,
+      "p95_ms": 2.50179585
+    },
+    "posterior_mae_m": [
+      0.4973050972871613,
+      1.7057802337634413,
+      0.39649249440198714
+    ],
+    "forecast_mae_m": {
+      "1": [
+        0.4760689369419165,
+        1.7912574904096639,
+        0.362582571611258
+      ],
+      "5": [
+        0.5071610285524737,
+        1.8947820663452148,
+        0.3834241209611012
+      ],
+      "15": [
+        0.5601860337090074,
+        2.0250373864300037,
+        0.41157792914124885
+      ]
+    }
+  },
+  "selected": {
+    "checkpoint": "training_runs/q1_final_obstacle_20261205-210118/stages/20000/checkpoint",
+    "agent_sha256": "73d046681978098aa7f2437e8b3900b787d33065a7de11f01f32a4af9c9f7982",
+    "nominal": {
+      "trials": 10,
+      "outcomes": {
+        "timeout": 7,
+        "collision": 3
+      },
+      "mean_trial_metrics": {
+        "initial_error_m": 1.1492959642265959,
+        "min_error_m": 0.3908003876720501,
+        "final_error_m": 1.0083989272524019,
+        "distance_traveled_m": 2.3700068493540427,
+        "min_lidar_return_m": 0.44778946936130526,
+        "mean_cmd_forward_mps": 0.09620968804916612,
+        "mean_executed_forward_mps": 0.09517959718474409,
+        "mean_abs_cmd_yaw_radps": 0.27034750701814464,
+        "mean_abs_executed_yaw_radps": 0.47609662338412073,
+        "stopped_fraction": 0.20554918359219435,
+        "return_total": -0.844514815506409,
+        "mean_critic_value": -0.32080183246663513
+      },
+      "goal_zone_steps": 85,
+      "close_and_stopped_steps": 20,
+      "maximum_arrival_hold": 2
+    },
+    "recovery": {
+      "trials": 10,
+      "outcomes": {
+        "collision": 8,
+        "timeout": 2
+      },
+      "mean_trial_metrics": {
+        "initial_error_m": 1.0113917575086737,
+        "min_error_m": 0.5361532456358972,
+        "final_error_m": 0.9069473686746881,
+        "distance_traveled_m": 1.951651233811346,
+        "min_lidar_return_m": 0.3106252908706665,
+        "mean_cmd_forward_mps": 0.09433454504924274,
+        "mean_executed_forward_mps": 0.0920348111935455,
+        "mean_abs_cmd_yaw_radps": 0.27110476874484324,
+        "mean_abs_executed_yaw_radps": 0.44997640898194224,
+        "stopped_fraction": 0.21105494895253435,
+        "return_total": -1.8812780661632131,
+        "mean_critic_value": -0.32077567160771187
+      },
+      "goal_zone_steps": 20,
+      "close_and_stopped_steps": 2,
+      "maximum_arrival_hold": 1
+    },
+    "combined": {
+      "trials": 20,
+      "outcomes": {
+        "timeout": 9,
+        "collision": 11
+      },
+      "mean_trial_metrics": {
+        "initial_error_m": 1.0803438608676348,
+        "min_error_m": 0.46347681665397367,
+        "final_error_m": 0.957673147963545,
+        "distance_traveled_m": 2.1608290415826943,
+        "min_lidar_return_m": 0.37920738011598587,
+        "mean_cmd_forward_mps": 0.09527211654920444,
+        "mean_executed_forward_mps": 0.09360720418914478,
+        "mean_abs_cmd_yaw_radps": 0.2707261378814939,
+        "mean_abs_executed_yaw_radps": 0.4630365161830315,
+        "stopped_fraction": 0.20830206627236436,
+        "return_total": -1.362896440834811,
+        "mean_critic_value": -0.3207887520371735
+      },
+      "goal_zone_steps": 105,
+      "close_and_stopped_steps": 22,
+      "maximum_arrival_hold": 2
+    },
+    "warm_inference": {
+      "samples": 3485,
+      "p50_ms": 2.121624,
+      "p95_ms": 2.6271455999999986
+    },
+    "posterior_mae_m": [
+      0.6756193397337931,
+      0.8530226674260972,
+      0.6608201184771255
+    ],
+    "forecast_mae_m": {
+      "1": [
+        0.6714069435470983,
+        0.924015757679208,
+        0.6496095697106098
+      ],
+      "5": [
+        0.6610846895920602,
+        1.064827369792121,
+        0.6250821419076049
+      ],
+      "15": [
+        0.7524441700232657,
+        1.0324718971101066,
+        0.7240355723466019
+      ]
+    }
+  },
+  "forecast_ray_order": [
+    "all",
+    "obstacle",
+    "max_range"
+  ],
+  "persistence_mae_m": {
+    "1": [
+      0.04605413523396444,
+      0.33583395216796846,
+      0.021049312560914243
+    ],
+    "5": [
+      0.1309118771704992,
+      0.926625912654258,
+      0.05995648491123173
+    ],
+    "15": [
+      0.2975434566798963,
+      1.9504814015494452,
+      0.12985410283745072
+    ]
+  }
+}

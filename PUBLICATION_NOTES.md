@@ -42,3 +42,9 @@ out=$(mktemp -d)
 - The VLA uses OpenAI CLIP at `d05afc436d78f1c48dc0dbf8e5980a9d471f35f6` under its upstream MIT license. The frozen ViT-B/32 checkpoint is downloaded to `.external/weights` by the setup script. [CLIP source and license](https://github.com/openai/CLIP/tree/d05afc436d78f1c48dc0dbf8e5980a9d471f35f6)
 - The MuJoCo Go2 integration is loaded from `syswonder/robot-unitree-go2-mujoco` at `d6e54647541fb7b048db5d9817457ee11d0e2cf9`. Its notice identifies inherited MIT code, Apache-2.0 Go2 integration code, and BSD-3-Clause Unitree MJCF and meshes. The original license and component notices remain in the downloaded checkout. [Go2 source and notices](https://github.com/syswonder/robot-unitree-go2-mujoco/tree/d6e54647541fb7b048db5d9817457ee11d0e2cf9)
 - The earlier team Go2 repositories are references for interface review. The individual submission generates its own station layouts and simulation trajectories and does not bundle the team repositories or course handout.
+
+## Final evidence selection
+
+The final VLA head, its metrics and model type are in `submission/checkpoints/vla_corrective/`. The selected operating threshold is 0.98, recorded with the frozen selection and hash in `submission/evidence/q2/selection.json`. Both Q1 snapshots used for the fresh comparison retain their original tracked paths. [The model manifest](submission/evidence/model_manifest.json) provides their exact hashes and configurations.
+
+The submission folder includes curated simulator evidence. Full Q1 traces, the fresh known-action recordings, VLA roll-ins and threshold-sweep run folders remain local under `training_runs/`. The commands in [the final handoff](FINAL_EXAM_STATUS.md) recreate evaluation scenarios. Use `collect_training.sh` with a fresh directory and set `VLA_RECORDINGS` to its recordings subdirectory to regenerate the VLA training corpus. The ChatGPT Work ZIP and Git bundle stay local, alongside future physical captures.

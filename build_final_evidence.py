@@ -52,7 +52,7 @@ def architecture(out):
             if i < 3:
                 ax.annotate("", xy=(x + 3.18, y + .43), xytext=(x + 2.91, y + .43),
                             arrowprops={"arrowstyle": "->", "color": GRAY})
-    ax.text(.17, .12, "Both learned policies act through the existing MuJoCo Go2 gait controller.",
+    ax.text(.17, .12, "At inference the Q1 actor uses the posterior state. Both policies use the existing simulated gait controller.",
             color=GRAY, fontsize=10.5)
     save(fig, out, "model_architectures.png")
 

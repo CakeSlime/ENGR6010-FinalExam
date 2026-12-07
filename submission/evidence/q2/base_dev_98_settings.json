@@ -1,0 +1,5 @@
+{
+  "suite": "dev",
+  "threshold": 0.98,
+  "limits": 200
+}

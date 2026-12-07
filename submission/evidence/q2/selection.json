@@ -1,0 +1,78 @@
+{
+  "selected": {
+    "checkpoint": "training_runs/vla_mission/head_corrective",
+    "source": "corrective_dev_98",
+    "threshold": 0.98,
+    "arrivals": 21,
+    "collisions": 0,
+    "final_mean_m": 0.1268969928924934
+  },
+  "sweep": [
+    {
+      "checkpoint": "training_runs/vla_500_20261204-211308/q2",
+      "source": "base_dev",
+      "threshold": 0.5,
+      "arrivals": 17,
+      "collisions": 0,
+      "final_mean_m": 0.15540987640129214
+    },
+    {
+      "checkpoint": "training_runs/vla_500_20261204-211308/q2",
+      "source": "base_dev_8",
+      "threshold": 0.8,
+      "arrivals": 16,
+      "collisions": 0,
+      "final_mean_m": 0.15829859724694842
+    },
+    {
+      "checkpoint": "training_runs/vla_500_20261204-211308/q2",
+      "source": "base_dev_98",
+      "threshold": 0.98,
+      "arrivals": 16,
+      "collisions": 0,
+      "final_mean_m": 0.15094749692613021
+    },
+    {
+      "checkpoint": "training_runs/vla_500_20261204-211308/q2",
+      "source": "base_dev_999",
+      "threshold": 0.999,
+      "arrivals": 15,
+      "collisions": 0,
+      "final_mean_m": 0.13091110623982377
+    },
+    {
+      "checkpoint": "training_runs/vla_mission/head_corrective",
+      "source": "corrective_dev_5",
+      "threshold": 0.5,
+      "arrivals": 17,
+      "collisions": 0,
+      "final_mean_m": 0.15312409812980302
+    },
+    {
+      "checkpoint": "training_runs/vla_mission/head_corrective",
+      "source": "corrective_dev_8",
+      "threshold": 0.8,
+      "arrivals": 17,
+      "collisions": 0,
+      "final_mean_m": 0.14949623869429388
+    },
+    {
+      "checkpoint": "training_runs/vla_mission/head_corrective",
+      "source": "corrective_dev_98",
+      "threshold": 0.98,
+      "arrivals": 21,
+      "collisions": 0,
+      "final_mean_m": 0.1268969928924934
+    },
+    {
+      "checkpoint": "training_runs/vla_mission/head_corrective",
+      "source": "corrective_dev_999",
+      "threshold": 0.999,
+      "arrivals": 19,
+      "collisions": 0,
+      "final_mean_m": 0.096424806005929
+    }
+  ],
+  "portable_checkpoint": "submission/checkpoints/vla_corrective",
+  "selected_sha256": "6756c0380bcb8a610908cf9ecd0137c0586816f61542cd3a3960f7d83482d769"
+}

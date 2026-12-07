@@ -1,0 +1,1845 @@
+{
+  "baseline_fresh-text": {
+    "trials": 20,
+    "reasons": {
+      "timeout": 19,
+      "arrival": 1
+    },
+    "by_start": {
+      "nominal": {
+        "timeout": 10
+      },
+      "recovery": {
+        "timeout": 9,
+        "arrival": 1
+      }
+    },
+    "mean_final_error_m": 0.36021712993997623,
+    "mean_progress_m": 0.7004585676407817,
+    "mean_path_m": 1.0463122382242778,
+    "median_episode_inference_ms": 11.169939498358872,
+    "other_waypoint_visits": 0,
+    "failed_with_stop_outside_radius": 19,
+    "median_stop_switches": 15.0,
+    "stop_confidence_bins": [
+      {
+        "from": 0.0,
+        "to": 0.2,
+        "rows": 1187,
+        "within_radius": 15
+      },
+      {
+        "from": 0.2,
+        "to": 0.4,
+        "rows": 142,
+        "within_radius": 9
+      },
+      {
+        "from": 0.4,
+        "to": 0.6,
+        "rows": 336,
+        "within_radius": 14
+      },
+      {
+        "from": 0.6,
+        "to": 0.8,
+        "rows": 713,
+        "within_radius": 5
+      },
+      {
+        "from": 0.8,
+        "to": 1.0,
+        "rows": 1528,
+        "within_radius": 3
+      }
+    ],
+    "failures": [
+      {
+        "seed": 1100,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.29282614587747813,
+        "closest_error_m": 0.29254774898303726,
+        "final_error_m": 0.3031021766393582,
+        "stop_steps_outside_radius": 139,
+        "last_stop_probability": 0.9856627404680836
+      },
+      {
+        "seed": 1100,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.29579493387072003,
+        "closest_error_m": 0.2874791604892731,
+        "final_error_m": 0.29091643844017306,
+        "stop_steps_outside_radius": 128,
+        "last_stop_probability": 0.931229294457553
+      },
+      {
+        "seed": 1101,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.39162518887518055,
+        "closest_error_m": 0.39149329691698564,
+        "final_error_m": 0.4024191437236813,
+        "stop_steps_outside_radius": 134,
+        "last_stop_probability": 0.7177378596269873
+      },
+      {
+        "seed": 1101,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.4489306614801474,
+        "closest_error_m": 0.43652011438460114,
+        "final_error_m": 0.4448066230135011,
+        "stop_steps_outside_radius": 99,
+        "last_stop_probability": 0.6324989439548532
+      },
+      {
+        "seed": 1102,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.31217922969232575,
+        "closest_error_m": 0.3118837893244691,
+        "final_error_m": 0.32070618108946586,
+        "stop_steps_outside_radius": 126,
+        "last_stop_probability": 0.9928876249687767
+      },
+      {
+        "seed": 1102,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.34965627577584235,
+        "closest_error_m": 0.3494618250526387,
+        "final_error_m": 0.36891443017406733,
+        "stop_steps_outside_radius": 130,
+        "last_stop_probability": 0.9923809606027952
+      },
+      {
+        "seed": 1103,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.4251977299320622,
+        "closest_error_m": 0.42349880349209545,
+        "final_error_m": 0.43567374246411467,
+        "stop_steps_outside_radius": 106,
+        "last_stop_probability": 0.34330121396190977
+      },
+      {
+        "seed": 1103,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.25182399435018504,
+        "closest_error_m": 0.23093160126994627,
+        "final_error_m": 0.24683352291956764,
+        "stop_steps_outside_radius": 105,
+        "last_stop_probability": 0.6783352363638516
+      },
+      {
+        "seed": 1104,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.4130414481000004,
+        "closest_error_m": 0.3985934419915515,
+        "final_error_m": 0.40430169767530216,
+        "stop_steps_outside_radius": 138,
+        "last_stop_probability": 0.9983380397836514
+      },
+      {
+        "seed": 1104,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.3561398400439466,
+        "closest_error_m": 0.3468387510533258,
+        "final_error_m": 0.3577857891963334,
+        "stop_steps_outside_radius": 133,
+        "last_stop_probability": 0.9061853736487426
+      },
+      {
+        "seed": 1200,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.32026620789120647,
+        "closest_error_m": 0.3110587926037388,
+        "final_error_m": 0.31303481557582274,
+        "stop_steps_outside_radius": 138,
+        "last_stop_probability": 0.8966187186611345
+      },
+      {
+        "seed": 1200,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.35439564059997974,
+        "closest_error_m": 0.3434037063970077,
+        "final_error_m": 0.35311261987063985,
+        "stop_steps_outside_radius": 75,
+        "last_stop_probability": 0.9636438713977313
+      },
+      {
+        "seed": 1201,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.30189252740160716,
+        "closest_error_m": 0.24373567633200607,
+        "final_error_m": 0.26245442001296093,
+        "stop_steps_outside_radius": 149,
+        "last_stop_probability": 0.8026131130452572
+      },
+      {
+        "seed": 1201,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.9427258112552983,
+        "closest_error_m": 0.9399401210091402,
+        "final_error_m": 0.9460580064358355,
+        "stop_steps_outside_radius": 189,
+        "last_stop_probability": 0.8376877588042192
+      },
+      {
+        "seed": 1202,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.45888393550425916,
+        "closest_error_m": 0.4584434073136997,
+        "final_error_m": 0.4639837971010704,
+        "stop_steps_outside_radius": 105,
+        "last_stop_probability": 0.652902248402143
+      },
+      {
+        "seed": 1202,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.2745423875701377,
+        "closest_error_m": 0.26889831178625706,
+        "final_error_m": 0.2838147678230178,
+        "stop_steps_outside_radius": 150,
+        "last_stop_probability": 0.7765302349746198
+      },
+      {
+        "seed": 1203,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.36729048719271173,
+        "closest_error_m": 0.366102630115014,
+        "final_error_m": 0.3798121801099224,
+        "stop_steps_outside_radius": 128,
+        "last_stop_probability": 0.592016572875496
+      },
+      {
+        "seed": 1204,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.19260862915616975,
+        "closest_error_m": 0.19260862915616975,
+        "final_error_m": 0.198685255070624,
+        "stop_steps_outside_radius": 137,
+        "last_stop_probability": 0.9947608353537154
+      },
+      {
+        "seed": 1204,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.30111728170979035,
+        "closest_error_m": 0.2967663795013295,
+        "final_error_m": 0.3055033703601198,
+        "stop_steps_outside_radius": 144,
+        "last_stop_probability": 0.884844743700287
+      }
+    ]
+  },
+  "base_dev_8": {
+    "trials": 24,
+    "reasons": {
+      "arrival": 16,
+      "timeout": 8
+    },
+    "by_start": {
+      "nominal": {
+        "arrival": 10,
+        "timeout": 2
+      },
+      "recovery": {
+        "arrival": 6,
+        "timeout": 6
+      }
+    },
+    "mean_final_error_m": 0.15829859724694842,
+    "mean_progress_m": 0.9411056100334555,
+    "mean_path_m": 1.1594137358820087,
+    "median_episode_inference_ms": 11.467768250440713,
+    "other_waypoint_visits": 0,
+    "failed_with_stop_outside_radius": 8,
+    "median_stop_switches": 4.0,
+    "stop_confidence_bins": [
+      {
+        "from": 0.0,
+        "to": 0.2,
+        "rows": 1552,
+        "within_radius": 155
+      },
+      {
+        "from": 0.2,
+        "to": 0.4,
+        "rows": 55,
+        "within_radius": 37
+      },
+      {
+        "from": 0.4,
+        "to": 0.6,
+        "rows": 58,
+        "within_radius": 38
+      },
+      {
+        "from": 0.6,
+        "to": 0.8,
+        "rows": 57,
+        "within_radius": 34
+      },
+      {
+        "from": 0.8,
+        "to": 1.0,
+        "rows": 1316,
+        "within_radius": 115
+      }
+    ],
+    "failures": [
+      {
+        "seed": 111,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.22721870590585677,
+        "closest_error_m": 0.13578054565463402,
+        "final_error_m": 0.16932733965970118,
+        "stop_steps_outside_radius": 114,
+        "last_stop_probability": 0.9961087720462803
+      },
+      {
+        "seed": 113,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.18145754053532123,
+        "closest_error_m": 0.16993360676730013,
+        "final_error_m": 0.17891357908363814,
+        "stop_steps_outside_radius": 143,
+        "last_stop_probability": 0.9909629623602442
+      },
+      {
+        "seed": 210,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.19965239279447217,
+        "closest_error_m": 0.19805738564246705,
+        "final_error_m": 0.20078262217245302,
+        "stop_steps_outside_radius": 119,
+        "last_stop_probability": 0.9999999312454922
+      },
+      {
+        "seed": 211,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.33895655321227874,
+        "closest_error_m": 0.33226055391144915,
+        "final_error_m": 0.35587684076633513,
+        "stop_steps_outside_radius": 138,
+        "last_stop_probability": 0.9995152294775076
+      },
+      {
+        "seed": 212,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.2729489584132535,
+        "closest_error_m": 0.27091301375359117,
+        "final_error_m": 0.2727739363653017,
+        "stop_steps_outside_radius": 137,
+        "last_stop_probability": 0.9974514414460045
+      },
+      {
+        "seed": 213,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.18906499740100538,
+        "closest_error_m": 0.18746446767303807,
+        "final_error_m": 0.19054742772568728,
+        "stop_steps_outside_radius": 146,
+        "last_stop_probability": 0.9965418620462935
+      },
+      {
+        "seed": 214,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.19933442094275922,
+        "closest_error_m": 0.1656951622783336,
+        "final_error_m": 0.16875000052494668,
+        "stop_steps_outside_radius": 150,
+        "last_stop_probability": 0.9991682416133889
+      },
+      {
+        "seed": 215,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.22982119432685416,
+        "closest_error_m": 0.22981643452784326,
+        "final_error_m": 0.2342269389589364,
+        "stop_steps_outside_radius": 149,
+        "last_stop_probability": 0.9622703319712155
+      }
+    ]
+  },
+  "base_dev_999": {
+    "trials": 24,
+    "reasons": {
+      "arrival": 15,
+      "timeout": 9
+    },
+    "by_start": {
+      "nominal": {
+        "arrival": 10,
+        "timeout": 2
+      },
+      "recovery": {
+        "arrival": 5,
+        "timeout": 7
+      }
+    },
+    "mean_final_error_m": 0.13091110623982377,
+    "mean_progress_m": 0.9684931010405802,
+    "mean_path_m": 1.2370416075157173,
+    "median_episode_inference_ms": 11.343506997945951,
+    "other_waypoint_visits": 0,
+    "failed_with_stop_outside_radius": 8,
+    "median_stop_switches": 9.0,
+    "stop_confidence_bins": [
+      {
+        "from": 0.0,
+        "to": 0.2,
+        "rows": 1480,
+        "within_radius": 103
+      },
+      {
+        "from": 0.2,
+        "to": 0.4,
+        "rows": 55,
+        "within_radius": 37
+      },
+      {
+        "from": 0.4,
+        "to": 0.6,
+        "rows": 38,
+        "within_radius": 27
+      },
+      {
+        "from": 0.6,
+        "to": 0.8,
+        "rows": 54,
+        "within_radius": 31
+      },
+      {
+        "from": 0.8,
+        "to": 1.0,
+        "rows": 1571,
+        "within_radius": 444
+      }
+    ],
+    "failures": [
+      {
+        "seed": 111,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.20336951148863158,
+        "closest_error_m": 0.16020702578029442,
+        "final_error_m": 0.17038477165812757,
+        "stop_steps_outside_radius": 111,
+        "last_stop_probability": 0.999681731728923
+      },
+      {
+        "seed": 113,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.17858334124573114,
+        "closest_error_m": 0.16993360676730013,
+        "final_error_m": 0.17844986407326638,
+        "stop_steps_outside_radius": 85,
+        "last_stop_probability": 0.9956893826012951
+      },
+      {
+        "seed": 210,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.20173054379683739,
+        "closest_error_m": 0.19334922881935737,
+        "final_error_m": 0.19966200164728293,
+        "stop_steps_outside_radius": 112,
+        "last_stop_probability": 0.9999421631616512
+      },
+      {
+        "seed": 211,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.34076333295254574,
+        "closest_error_m": 0.33226055391144915,
+        "final_error_m": 0.3617888674554388,
+        "stop_steps_outside_radius": 122,
+        "last_stop_probability": 0.9999877845707855
+      },
+      {
+        "seed": 212,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.2712423891398912,
+        "closest_error_m": 0.27091301375359117,
+        "final_error_m": 0.2734083676316656,
+        "stop_steps_outside_radius": 111,
+        "last_stop_probability": 0.9993181329514471
+      },
+      {
+        "seed": 213,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.1742447217295209,
+        "closest_error_m": 0.1635658446602747,
+        "final_error_m": 0.16514466454284873,
+        "stop_steps_outside_radius": 95,
+        "last_stop_probability": 0.9993021179011937
+      },
+      {
+        "seed": 214,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.12165531174836035,
+        "closest_error_m": 0.07427174044982529,
+        "final_error_m": 0.09428660599402469,
+        "stop_steps_outside_radius": 0,
+        "last_stop_probability": 0.9990002159596362
+      },
+      {
+        "seed": 214,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.17013052462844575,
+        "closest_error_m": 0.17013052462844575,
+        "final_error_m": 0.17159815329458325,
+        "stop_steps_outside_radius": 84,
+        "last_stop_probability": 0.9990774568698831
+      },
+      {
+        "seed": 215,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.18942172228627405,
+        "closest_error_m": 0.17967668727555933,
+        "final_error_m": 0.184935786392128,
+        "stop_steps_outside_radius": 139,
+        "last_stop_probability": 0.9999994085255414
+      }
+    ]
+  },
+  "selected_fresh-text": {
+    "trials": 20,
+    "reasons": {
+      "timeout": 19,
+      "arrival": 1
+    },
+    "by_start": {
+      "nominal": {
+        "timeout": 10
+      },
+      "recovery": {
+        "timeout": 9,
+        "arrival": 1
+      }
+    },
+    "mean_final_error_m": 0.35746011143888234,
+    "mean_progress_m": 0.7032155861418756,
+    "mean_path_m": 1.1666577855767515,
+    "median_episode_inference_ms": 10.924502501438837,
+    "other_waypoint_visits": 0,
+    "failed_with_stop_outside_radius": 19,
+    "median_stop_switches": 17.5,
+    "stop_confidence_bins": [
+      {
+        "from": 0.0,
+        "to": 0.2,
+        "rows": 1003,
+        "within_radius": 0
+      },
+      {
+        "from": 0.2,
+        "to": 0.4,
+        "rows": 50,
+        "within_radius": 0
+      },
+      {
+        "from": 0.4,
+        "to": 0.6,
+        "rows": 74,
+        "within_radius": 2
+      },
+      {
+        "from": 0.6,
+        "to": 0.8,
+        "rows": 118,
+        "within_radius": 1
+      },
+      {
+        "from": 0.8,
+        "to": 1.0,
+        "rows": 2650,
+        "within_radius": 7
+      }
+    ],
+    "failures": [
+      {
+        "seed": 1100,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.33653013173965096,
+        "closest_error_m": 0.32746607651202897,
+        "final_error_m": 0.33069861562339825,
+        "stop_steps_outside_radius": 95,
+        "last_stop_probability": 0.9951970761477742
+      },
+      {
+        "seed": 1100,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.2751133441060641,
+        "closest_error_m": 0.2640694858240446,
+        "final_error_m": 0.2723933066388913,
+        "stop_steps_outside_radius": 31,
+        "last_stop_probability": 0.9782834175423555
+      },
+      {
+        "seed": 1101,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.42937188591964104,
+        "closest_error_m": 0.4261443063975543,
+        "final_error_m": 0.4299287802904839,
+        "stop_steps_outside_radius": 137,
+        "last_stop_probability": 0.9937821440381738
+      },
+      {
+        "seed": 1101,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.3603832167584364,
+        "closest_error_m": 0.3597030841853739,
+        "final_error_m": 0.364684392485802,
+        "stop_steps_outside_radius": 129,
+        "last_stop_probability": 0.9913097510782127
+      },
+      {
+        "seed": 1102,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.37655544898053817,
+        "closest_error_m": 0.36588886522419684,
+        "final_error_m": 0.3734478074030043,
+        "stop_steps_outside_radius": 146,
+        "last_stop_probability": 0.9898710418460372
+      },
+      {
+        "seed": 1102,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.3361083928510316,
+        "closest_error_m": 0.3238499101330434,
+        "final_error_m": 0.33089355968028594,
+        "stop_steps_outside_radius": 82,
+        "last_stop_probability": 0.9729816248039971
+      },
+      {
+        "seed": 1103,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.43291472328291286,
+        "closest_error_m": 0.4231954876148644,
+        "final_error_m": 0.43320591752402354,
+        "stop_steps_outside_radius": 39,
+        "last_stop_probability": 0.9843519079027369
+      },
+      {
+        "seed": 1103,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.21951175089719213,
+        "closest_error_m": 0.1594652218488723,
+        "final_error_m": 0.17228407443664132,
+        "stop_steps_outside_radius": 37,
+        "last_stop_probability": 0.9857686197669273
+      },
+      {
+        "seed": 1104,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.42777002308706547,
+        "closest_error_m": 0.42643800641303037,
+        "final_error_m": 0.4355434432692593,
+        "stop_steps_outside_radius": 83,
+        "last_stop_probability": 0.9863707438416824
+      },
+      {
+        "seed": 1104,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.37590232031110554,
+        "closest_error_m": 0.3702434818944752,
+        "final_error_m": 0.3707295008659592,
+        "stop_steps_outside_radius": 116,
+        "last_stop_probability": 0.9808927943019333
+      },
+      {
+        "seed": 1200,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.363542565056556,
+        "closest_error_m": 0.355361289728365,
+        "final_error_m": 0.35855959650448016,
+        "stop_steps_outside_radius": 88,
+        "last_stop_probability": 0.9680565486373697
+      },
+      {
+        "seed": 1200,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.3510433429043529,
+        "closest_error_m": 0.3333366680877195,
+        "final_error_m": 0.34427473564518946,
+        "stop_steps_outside_radius": 131,
+        "last_stop_probability": 0.9911314911638057
+      },
+      {
+        "seed": 1201,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.256484184402853,
+        "closest_error_m": 0.2551629538507855,
+        "final_error_m": 0.26607268263709544,
+        "stop_steps_outside_radius": 75,
+        "last_stop_probability": 0.9834505254868442
+      },
+      {
+        "seed": 1201,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.929530087249081,
+        "closest_error_m": 0.9194020522905504,
+        "final_error_m": 0.9223377836542805,
+        "stop_steps_outside_radius": 162,
+        "last_stop_probability": 0.9864990377086982
+      },
+      {
+        "seed": 1202,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.4799962378860715,
+        "closest_error_m": 0.4795131270739211,
+        "final_error_m": 0.4863251582678025,
+        "stop_steps_outside_radius": 40,
+        "last_stop_probability": 0.9908274569634404
+      },
+      {
+        "seed": 1202,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.26312429899206746,
+        "closest_error_m": 0.20052590341929086,
+        "final_error_m": 0.20596857372411392,
+        "stop_steps_outside_radius": 26,
+        "last_stop_probability": 0.9776181506264339
+      },
+      {
+        "seed": 1203,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.35882733756931284,
+        "closest_error_m": 0.349301807768228,
+        "final_error_m": 0.3624579216159155,
+        "stop_steps_outside_radius": 15,
+        "last_stop_probability": 0.9702582744888003
+      },
+      {
+        "seed": 1204,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.24588012203945925,
+        "closest_error_m": 0.22055425774964818,
+        "final_error_m": 0.22768373016239168,
+        "stop_steps_outside_radius": 98,
+        "last_stop_probability": 0.9796963442966393
+      },
+      {
+        "seed": 1204,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.33355279936691473,
+        "closest_error_m": 0.31768553680424144,
+        "final_error_m": 0.32328292173070217,
+        "stop_steps_outside_radius": 77,
+        "last_stop_probability": 0.9856750263397557
+      }
+    ]
+  },
+  "corrective_dev_5": {
+    "trials": 24,
+    "reasons": {
+      "arrival": 17,
+      "timeout": 7
+    },
+    "by_start": {
+      "nominal": {
+        "arrival": 9,
+        "timeout": 3
+      },
+      "recovery": {
+        "arrival": 8,
+        "timeout": 4
+      }
+    },
+    "mean_final_error_m": 0.153124098129803,
+    "mean_progress_m": 0.9462801091506009,
+    "mean_path_m": 1.1111234580395946,
+    "median_episode_inference_ms": 11.284236003120895,
+    "other_waypoint_visits": 0,
+    "failed_with_stop_outside_radius": 7,
+    "median_stop_switches": 8.0,
+    "stop_confidence_bins": [
+      {
+        "from": 0.0,
+        "to": 0.2,
+        "rows": 1480,
+        "within_radius": 50
+      },
+      {
+        "from": 0.2,
+        "to": 0.4,
+        "rows": 116,
+        "within_radius": 18
+      },
+      {
+        "from": 0.4,
+        "to": 0.6,
+        "rows": 202,
+        "within_radius": 21
+      },
+      {
+        "from": 0.6,
+        "to": 0.8,
+        "rows": 463,
+        "within_radius": 25
+      },
+      {
+        "from": 0.8,
+        "to": 1.0,
+        "rows": 569,
+        "within_radius": 62
+      }
+    ],
+    "failures": [
+      {
+        "seed": 112,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.2632984150577429,
+        "closest_error_m": 0.1638399018794148,
+        "final_error_m": 0.1713217165305508,
+        "stop_steps_outside_radius": 121,
+        "last_stop_probability": 0.7455408111199946
+      },
+      {
+        "seed": 113,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.15631182683132336,
+        "closest_error_m": 0.15156738086091293,
+        "final_error_m": 0.16068862980011958,
+        "stop_steps_outside_radius": 129,
+        "last_stop_probability": 0.7960980051019131
+      },
+      {
+        "seed": 115,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.17140126180408238,
+        "closest_error_m": 0.1671953019838764,
+        "final_error_m": 0.19319487612541447,
+        "stop_steps_outside_radius": 62,
+        "last_stop_probability": 0.034803509184454254
+      },
+      {
+        "seed": 211,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.272710938529168,
+        "closest_error_m": 0.2665960736366984,
+        "final_error_m": 0.271734585245294,
+        "stop_steps_outside_radius": 147,
+        "last_stop_probability": 0.9594590853337224
+      },
+      {
+        "seed": 212,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.20631811622052657,
+        "closest_error_m": 0.20620582084199154,
+        "final_error_m": 0.21592472724224412,
+        "stop_steps_outside_radius": 134,
+        "last_stop_probability": 0.4921683620634584
+      },
+      {
+        "seed": 215,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.17553018534424863,
+        "closest_error_m": 0.17422070496408248,
+        "final_error_m": 0.17992108340001836,
+        "stop_steps_outside_radius": 115,
+        "last_stop_probability": 0.7913822686658015
+      },
+      {
+        "seed": 215,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.21891154782798453,
+        "closest_error_m": 0.1713707350430648,
+        "final_error_m": 0.20097879796046803,
+        "stop_steps_outside_radius": 130,
+        "last_stop_probability": 0.9999748105188642
+      }
+    ]
+  },
+  "selected_fresh": {
+    "trials": 40,
+    "reasons": {
+      "arrival": 31,
+      "timeout": 9
+    },
+    "by_start": {
+      "nominal": {
+        "arrival": 17,
+        "timeout": 3
+      },
+      "recovery": {
+        "arrival": 14,
+        "timeout": 6
+      }
+    },
+    "mean_final_error_m": 0.1372044350520895,
+    "mean_progress_m": 0.94231799888775,
+    "mean_path_m": 1.1707446779876154,
+    "median_episode_inference_ms": 11.449887493654387,
+    "other_waypoint_visits": 0,
+    "failed_with_stop_outside_radius": 9,
+    "median_stop_switches": 5.0,
+    "stop_confidence_bins": [
+      {
+        "from": 0.0,
+        "to": 0.2,
+        "rows": 2299,
+        "within_radius": 74
+      },
+      {
+        "from": 0.2,
+        "to": 0.4,
+        "rows": 116,
+        "within_radius": 40
+      },
+      {
+        "from": 0.4,
+        "to": 0.6,
+        "rows": 118,
+        "within_radius": 35
+      },
+      {
+        "from": 0.6,
+        "to": 0.8,
+        "rows": 185,
+        "within_radius": 61
+      },
+      {
+        "from": 0.8,
+        "to": 1.0,
+        "rows": 1839,
+        "within_radius": 596
+      }
+    ],
+    "failures": [
+      {
+        "seed": 905,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.18200569936364117,
+        "closest_error_m": 0.17642654039584638,
+        "final_error_m": 0.1960096621882958,
+        "stop_steps_outside_radius": 56,
+        "last_stop_probability": 0.9967742577506318
+      },
+      {
+        "seed": 906,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.19100938002463777,
+        "closest_error_m": 0.1512358661150674,
+        "final_error_m": 0.15722338756602935,
+        "stop_steps_outside_radius": 19,
+        "last_stop_probability": 0.9899237160998717
+      },
+      {
+        "seed": 907,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.16750106918483804,
+        "closest_error_m": 0.13725921384034015,
+        "final_error_m": 0.15367843912678292,
+        "stop_steps_outside_radius": 1,
+        "last_stop_probability": 0.6918709468670597
+      },
+      {
+        "seed": 1002,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.2844254960545419,
+        "closest_error_m": 0.2836728512641019,
+        "final_error_m": 0.2869628364412566,
+        "stop_steps_outside_radius": 125,
+        "last_stop_probability": 0.9996987007496181
+      },
+      {
+        "seed": 1003,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.21803629948507763,
+        "closest_error_m": 0.1941949405258247,
+        "final_error_m": 0.1988240908201977,
+        "stop_steps_outside_radius": 129,
+        "last_stop_probability": 0.9982431341275807
+      },
+      {
+        "seed": 1004,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.1861065658748921,
+        "closest_error_m": 0.1861048965062787,
+        "final_error_m": 0.1947952324973228,
+        "stop_steps_outside_radius": 140,
+        "last_stop_probability": 0.9978576703912219
+      },
+      {
+        "seed": 1007,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.20244512099320155,
+        "closest_error_m": 0.18635740366797682,
+        "final_error_m": 0.19242332613583288,
+        "stop_steps_outside_radius": 89,
+        "last_stop_probability": 0.994874068351774
+      },
+      {
+        "seed": 1007,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.14952587205051207,
+        "closest_error_m": 0.14952587205051207,
+        "final_error_m": 0.1735075091796617,
+        "stop_steps_outside_radius": 132,
+        "last_stop_probability": 0.9961754927384323
+      },
+      {
+        "seed": 1008,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.2262362916191409,
+        "closest_error_m": 0.2262362916191409,
+        "final_error_m": 0.2294939402736951,
+        "stop_steps_outside_radius": 111,
+        "last_stop_probability": 0.9815692781556132
+      }
+    ]
+  },
+  "corrective_dev_98": {
+    "trials": 24,
+    "reasons": {
+      "arrival": 21,
+      "timeout": 3
+    },
+    "by_start": {
+      "nominal": {
+        "arrival": 12
+      },
+      "recovery": {
+        "arrival": 9,
+        "timeout": 3
+      }
+    },
+    "mean_final_error_m": 0.1268969928924934,
+    "mean_progress_m": 0.9725072143879105,
+    "mean_path_m": 1.1582982944000317,
+    "median_episode_inference_ms": 11.346543251420371,
+    "other_waypoint_visits": 0,
+    "failed_with_stop_outside_radius": 3,
+    "median_stop_switches": 3.0,
+    "stop_confidence_bins": [
+      {
+        "from": 0.0,
+        "to": 0.2,
+        "rows": 1385,
+        "within_radius": 48
+      },
+      {
+        "from": 0.2,
+        "to": 0.4,
+        "rows": 45,
+        "within_radius": 12
+      },
+      {
+        "from": 0.4,
+        "to": 0.6,
+        "rows": 39,
+        "within_radius": 14
+      },
+      {
+        "from": 0.6,
+        "to": 0.8,
+        "rows": 53,
+        "within_radius": 36
+      },
+      {
+        "from": 0.8,
+        "to": 1.0,
+        "rows": 854,
+        "within_radius": 347
+      }
+    ],
+    "failures": [
+      {
+        "seed": 211,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.260993781592592,
+        "closest_error_m": 0.2575699531847171,
+        "final_error_m": 0.2607024704779673,
+        "stop_steps_outside_radius": 140,
+        "last_stop_probability": 0.9972010434722648
+      },
+      {
+        "seed": 212,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.19528096247064466,
+        "closest_error_m": 0.1936426722871886,
+        "final_error_m": 0.20228774447228753,
+        "stop_steps_outside_radius": 130,
+        "last_stop_probability": 0.9952481793919405
+      },
+      {
+        "seed": 215,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.18775404600101972,
+        "closest_error_m": 0.17911509987067392,
+        "final_error_m": 0.18340417907190126,
+        "stop_steps_outside_radius": 141,
+        "last_stop_probability": 0.9983403799924576
+      }
+    ]
+  },
+  "corrective_dev_999": {
+    "trials": 24,
+    "reasons": {
+      "arrival": 19,
+      "timeout": 5
+    },
+    "by_start": {
+      "nominal": {
+        "arrival": 10,
+        "timeout": 2
+      },
+      "recovery": {
+        "arrival": 9,
+        "timeout": 3
+      }
+    },
+    "mean_final_error_m": 0.096424806005929,
+    "mean_progress_m": 1.0029794012744748,
+    "mean_path_m": 1.3735364148538693,
+    "median_episode_inference_ms": 11.678560749714961,
+    "other_waypoint_visits": 0,
+    "failed_with_stop_outside_radius": 2,
+    "median_stop_switches": 2.0,
+    "stop_confidence_bins": [
+      {
+        "from": 0.0,
+        "to": 0.2,
+        "rows": 1406,
+        "within_radius": 70
+      },
+      {
+        "from": 0.2,
+        "to": 0.4,
+        "rows": 49,
+        "within_radius": 19
+      },
+      {
+        "from": 0.4,
+        "to": 0.6,
+        "rows": 46,
+        "within_radius": 23
+      },
+      {
+        "from": 0.6,
+        "to": 0.8,
+        "rows": 52,
+        "within_radius": 35
+      },
+      {
+        "from": 0.8,
+        "to": 1.0,
+        "rows": 1296,
+        "within_radius": 979
+      }
+    ],
+    "failures": [
+      {
+        "seed": 111,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.06654588571048908,
+        "closest_error_m": 0.02717247421397585,
+        "final_error_m": 0.030589506989426682,
+        "stop_steps_outside_radius": 0,
+        "last_stop_probability": 0.9979175584340915
+      },
+      {
+        "seed": 113,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.03454194822972912,
+        "closest_error_m": 0.010794914871155612,
+        "final_error_m": 0.06144403412594298,
+        "stop_steps_outside_radius": 0,
+        "last_stop_probability": 0.994602579475674
+      },
+      {
+        "seed": 211,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.2628595012431883,
+        "closest_error_m": 0.2566242609636911,
+        "final_error_m": 0.2724008700508544,
+        "stop_steps_outside_radius": 40,
+        "last_stop_probability": 0.9995583273109451
+      },
+      {
+        "seed": 213,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.06555231275998129,
+        "closest_error_m": 0.050600175005276984,
+        "final_error_m": 0.05420955826308363,
+        "stop_steps_outside_radius": 0,
+        "last_stop_probability": 0.9648310694169822
+      },
+      {
+        "seed": 215,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.20894727837319074,
+        "closest_error_m": 0.17253536348278817,
+        "final_error_m": 0.20264121184046632,
+        "stop_steps_outside_radius": 134,
+        "last_stop_probability": 0.9999502629394696
+      }
+    ]
+  },
+  "base_dev_98": {
+    "trials": 24,
+    "reasons": {
+      "arrival": 16,
+      "timeout": 8
+    },
+    "by_start": {
+      "nominal": {
+        "arrival": 10,
+        "timeout": 2
+      },
+      "recovery": {
+        "arrival": 6,
+        "timeout": 6
+      }
+    },
+    "mean_final_error_m": 0.15094749692613021,
+    "mean_progress_m": 0.9484567103542737,
+    "mean_path_m": 1.1487313549423708,
+    "median_episode_inference_ms": 11.406894751416985,
+    "other_waypoint_visits": 0,
+    "failed_with_stop_outside_radius": 8,
+    "median_stop_switches": 5.0,
+    "stop_confidence_bins": [
+      {
+        "from": 0.0,
+        "to": 0.2,
+        "rows": 1445,
+        "within_radius": 64
+      },
+      {
+        "from": 0.2,
+        "to": 0.4,
+        "rows": 39,
+        "within_radius": 20
+      },
+      {
+        "from": 0.4,
+        "to": 0.6,
+        "rows": 34,
+        "within_radius": 16
+      },
+      {
+        "from": 0.6,
+        "to": 0.8,
+        "rows": 39,
+        "within_radius": 18
+      },
+      {
+        "from": 0.8,
+        "to": 1.0,
+        "rows": 1238,
+        "within_radius": 148
+      }
+    ],
+    "failures": [
+      {
+        "seed": 111,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.22721870590585677,
+        "closest_error_m": 0.18525708037802363,
+        "final_error_m": 0.20222242524157338,
+        "stop_steps_outside_radius": 51,
+        "last_stop_probability": 0.9975064113133144
+      },
+      {
+        "seed": 113,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.17943671573196537,
+        "closest_error_m": 0.16993360676730013,
+        "final_error_m": 0.178233709269033,
+        "stop_steps_outside_radius": 137,
+        "last_stop_probability": 0.9983055927879706
+      },
+      {
+        "seed": 210,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.19965239279447217,
+        "closest_error_m": 0.19805738564246705,
+        "final_error_m": 0.20836338013955358,
+        "stop_steps_outside_radius": 127,
+        "last_stop_probability": 0.9999613880103153
+      },
+      {
+        "seed": 211,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.33895655321227874,
+        "closest_error_m": 0.33226055391144915,
+        "final_error_m": 0.3569036060161819,
+        "stop_steps_outside_radius": 125,
+        "last_stop_probability": 0.9997980441290684
+      },
+      {
+        "seed": 212,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.2712423891398912,
+        "closest_error_m": 0.27091301375359117,
+        "final_error_m": 0.2734757852936258,
+        "stop_steps_outside_radius": 99,
+        "last_stop_probability": 0.9248341554893982
+      },
+      {
+        "seed": 213,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.18906499740100538,
+        "closest_error_m": 0.18746446767303807,
+        "final_error_m": 0.1907264562753752,
+        "stop_steps_outside_radius": 132,
+        "last_stop_probability": 0.9983407260005849
+      },
+      {
+        "seed": 214,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.19933442094275922,
+        "closest_error_m": 0.1656951622783336,
+        "final_error_m": 0.1682777113691766,
+        "stop_steps_outside_radius": 149,
+        "last_stop_probability": 0.9973747937473988
+      },
+      {
+        "seed": 215,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.22982119432685416,
+        "closest_error_m": 0.22981643452784326,
+        "final_error_m": 0.23520145069181628,
+        "stop_steps_outside_radius": 142,
+        "last_stop_probability": 0.9918005967701831
+      }
+    ]
+  },
+  "base_dev": {
+    "trials": 24,
+    "reasons": {
+      "arrival": 17,
+      "timeout": 7
+    },
+    "by_start": {
+      "nominal": {
+        "arrival": 10,
+        "timeout": 2
+      },
+      "recovery": {
+        "arrival": 7,
+        "timeout": 5
+      }
+    },
+    "mean_final_error_m": 0.15540987640129214,
+    "mean_progress_m": 0.9439943308791118,
+    "mean_path_m": 1.130897122128819,
+    "median_episode_inference_ms": 6.669639002211625,
+    "other_waypoint_visits": 0,
+    "failed_with_stop_outside_radius": 7,
+    "median_stop_switches": 4.0,
+    "stop_confidence_bins": [
+      {
+        "from": 0.0,
+        "to": 0.2,
+        "rows": 1503,
+        "within_radius": 108
+      },
+      {
+        "from": 0.2,
+        "to": 0.4,
+        "rows": 46,
+        "within_radius": 17
+      },
+      {
+        "from": 0.4,
+        "to": 0.6,
+        "rows": 47,
+        "within_radius": 7
+      },
+      {
+        "from": 0.6,
+        "to": 0.8,
+        "rows": 66,
+        "within_radius": 20
+      },
+      {
+        "from": 0.8,
+        "to": 1.0,
+        "rows": 951,
+        "within_radius": 66
+      }
+    ],
+    "failures": [
+      {
+        "seed": 113,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.19439899206433187,
+        "closest_error_m": 0.18444811308160491,
+        "final_error_m": 0.192489924387302,
+        "stop_steps_outside_radius": 140,
+        "last_stop_probability": 0.9999551724516484
+      },
+      {
+        "seed": 114,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.20812841234100932,
+        "closest_error_m": 0.18868283557274665,
+        "final_error_m": 0.19088776198117738,
+        "stop_steps_outside_radius": 113,
+        "last_stop_probability": 0.9620281013507646
+      },
+      {
+        "seed": 211,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.3253241880231918,
+        "closest_error_m": 0.32003563997579865,
+        "final_error_m": 0.3274514585651932,
+        "stop_steps_outside_radius": 139,
+        "last_stop_probability": 0.9979251804918599
+      },
+      {
+        "seed": 212,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.2893853199802596,
+        "closest_error_m": 0.2890507063076211,
+        "final_error_m": 0.29217963042645323,
+        "stop_steps_outside_radius": 131,
+        "last_stop_probability": 0.8681115545577568
+      },
+      {
+        "seed": 214,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.22285049046281577,
+        "closest_error_m": 0.16589960484225527,
+        "final_error_m": 0.1719334388228336,
+        "stop_steps_outside_radius": 123,
+        "last_stop_probability": 0.9996715187821733
+      },
+      {
+        "seed": 215,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.17619864261251042,
+        "closest_error_m": 0.17349545847337208,
+        "final_error_m": 0.17887245934644785,
+        "stop_steps_outside_radius": 135,
+        "last_stop_probability": 0.9818728521295771
+      },
+      {
+        "seed": 215,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.23103012453466623,
+        "closest_error_m": 0.23103012453466623,
+        "final_error_m": 0.23527763089191073,
+        "stop_steps_outside_radius": 152,
+        "last_stop_probability": 0.9969961411312864
+      }
+    ]
+  },
+  "baseline_fresh": {
+    "trials": 40,
+    "reasons": {
+      "arrival": 26,
+      "timeout": 14
+    },
+    "by_start": {
+      "nominal": {
+        "arrival": 15,
+        "timeout": 5
+      },
+      "recovery": {
+        "arrival": 11,
+        "timeout": 9
+      }
+    },
+    "mean_final_error_m": 0.15497495087834462,
+    "mean_progress_m": 0.9245474830614949,
+    "mean_path_m": 1.1214685031935783,
+    "median_episode_inference_ms": 11.330836998240557,
+    "other_waypoint_visits": 0,
+    "failed_with_stop_outside_radius": 14,
+    "median_stop_switches": 5.0,
+    "stop_confidence_bins": [
+      {
+        "from": 0.0,
+        "to": 0.2,
+        "rows": 2695,
+        "within_radius": 144
+      },
+      {
+        "from": 0.2,
+        "to": 0.4,
+        "rows": 127,
+        "within_radius": 24
+      },
+      {
+        "from": 0.4,
+        "to": 0.6,
+        "rows": 145,
+        "within_radius": 21
+      },
+      {
+        "from": 0.6,
+        "to": 0.8,
+        "rows": 263,
+        "within_radius": 33
+      },
+      {
+        "from": 0.8,
+        "to": 1.0,
+        "rows": 1645,
+        "within_radius": 100
+      }
+    ],
+    "failures": [
+      {
+        "seed": 901,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.18820526978123203,
+        "closest_error_m": 0.1841250322938591,
+        "final_error_m": 0.18736428996051815,
+        "stop_steps_outside_radius": 132,
+        "last_stop_probability": 0.8156242617235248
+      },
+      {
+        "seed": 901,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.17388871110516807,
+        "closest_error_m": 0.17000203948234807,
+        "final_error_m": 0.18191778486952218,
+        "stop_steps_outside_radius": 126,
+        "last_stop_probability": 0.8143268219934429
+      },
+      {
+        "seed": 906,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.20392265749302507,
+        "closest_error_m": 0.19517315066597296,
+        "final_error_m": 0.2014060023667027,
+        "stop_steps_outside_radius": 140,
+        "last_stop_probability": 0.9900050225828021
+      },
+      {
+        "seed": 908,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.1673086459167216,
+        "closest_error_m": 0.16161691349666163,
+        "final_error_m": 0.16458311680520935,
+        "stop_steps_outside_radius": 128,
+        "last_stop_probability": 0.98386019392323
+      },
+      {
+        "seed": 908,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.21640530746847383,
+        "closest_error_m": 0.2119045530706067,
+        "final_error_m": 0.21675795237962006,
+        "stop_steps_outside_radius": 137,
+        "last_stop_probability": 0.9997072323652684
+      },
+      {
+        "seed": 1001,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.2668877266895728,
+        "closest_error_m": 0.26583755139745197,
+        "final_error_m": 0.27039618272258414,
+        "stop_steps_outside_radius": 128,
+        "last_stop_probability": 0.9717688894706549
+      },
+      {
+        "seed": 1002,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.30782626479362124,
+        "closest_error_m": 0.30782626479362124,
+        "final_error_m": 0.31523704912098904,
+        "stop_steps_outside_radius": 130,
+        "last_stop_probability": 0.9763071647984604
+      },
+      {
+        "seed": 1003,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.21397879209360537,
+        "closest_error_m": 0.20929953077980715,
+        "final_error_m": 0.20974675692006622,
+        "stop_steps_outside_radius": 153,
+        "last_stop_probability": 0.9997055334574853
+      },
+      {
+        "seed": 1004,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.19275982030003716,
+        "closest_error_m": 0.15467171733870608,
+        "final_error_m": 0.16786363556986303,
+        "stop_steps_outside_radius": 135,
+        "last_stop_probability": 0.9990473213979305
+      },
+      {
+        "seed": 1005,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.193234367005404,
+        "closest_error_m": 0.16121543166026892,
+        "final_error_m": 0.17165266981853158,
+        "stop_steps_outside_radius": 54,
+        "last_stop_probability": 0.807611443052382
+      },
+      {
+        "seed": 1006,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.21307271650354678,
+        "closest_error_m": 0.15518670429515008,
+        "final_error_m": 0.1708520651921669,
+        "stop_steps_outside_radius": 90,
+        "last_stop_probability": 0.7717030669719892
+      },
+      {
+        "seed": 1007,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.18733214927848896,
+        "closest_error_m": 0.17654300784575197,
+        "final_error_m": 0.18232354385582358,
+        "stop_steps_outside_radius": 110,
+        "last_stop_probability": 0.9728717747422183
+      },
+      {
+        "seed": 1008,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.18042746074305183,
+        "closest_error_m": 0.16956400001432262,
+        "final_error_m": 0.17711340439196682,
+        "stop_steps_outside_radius": 124,
+        "last_stop_probability": 0.9321774285343725
+      },
+      {
+        "seed": 1009,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.20291371355183085,
+        "closest_error_m": 0.20291371355183085,
+        "final_error_m": 0.2167557963221297,
+        "stop_steps_outside_radius": 144,
+        "last_stop_probability": 0.7252154516469934
+      }
+    ]
+  },
+  "corrective_dev_8": {
+    "trials": 24,
+    "reasons": {
+      "arrival": 17,
+      "timeout": 7
+    },
+    "by_start": {
+      "nominal": {
+        "arrival": 10,
+        "timeout": 2
+      },
+      "recovery": {
+        "arrival": 7,
+        "timeout": 5
+      }
+    },
+    "mean_final_error_m": 0.14949623869429388,
+    "mean_progress_m": 0.94990796858611,
+    "mean_path_m": 1.121393636320651,
+    "median_episode_inference_ms": 11.23458300207858,
+    "other_waypoint_visits": 0,
+    "failed_with_stop_outside_radius": 7,
+    "median_stop_switches": 4.0,
+    "stop_confidence_bins": [
+      {
+        "from": 0.0,
+        "to": 0.2,
+        "rows": 1439,
+        "within_radius": 51
+      },
+      {
+        "from": 0.2,
+        "to": 0.4,
+        "rows": 90,
+        "within_radius": 21
+      },
+      {
+        "from": 0.4,
+        "to": 0.6,
+        "rows": 84,
+        "within_radius": 26
+      },
+      {
+        "from": 0.6,
+        "to": 0.8,
+        "rows": 135,
+        "within_radius": 59
+      },
+      {
+        "from": 0.8,
+        "to": 1.0,
+        "rows": 1050,
+        "within_radius": 118
+      }
+    ],
+    "failures": [
+      {
+        "seed": 110,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.18787690712499672,
+        "closest_error_m": 0.16255008274684096,
+        "final_error_m": 0.16917152065624183,
+        "stop_steps_outside_radius": 115,
+        "last_stop_probability": 0.9860217912500561
+      },
+      {
+        "seed": 112,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.2632984150577429,
+        "closest_error_m": 0.15819317840421449,
+        "final_error_m": 0.17157986085446875,
+        "stop_steps_outside_radius": 119,
+        "last_stop_probability": 0.8952030344728726
+      },
+      {
+        "seed": 211,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.272710938529168,
+        "closest_error_m": 0.2665960736366984,
+        "final_error_m": 0.27169070009830754,
+        "stop_steps_outside_radius": 147,
+        "last_stop_probability": 0.9533680232534443
+      },
+      {
+        "seed": 212,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.19528096247064466,
+        "closest_error_m": 0.19388650311970473,
+        "final_error_m": 0.19852084874943154,
+        "stop_steps_outside_radius": 150,
+        "last_stop_probability": 0.9564051969762386
+      },
+      {
+        "seed": 214,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.19260340056192649,
+        "closest_error_m": 0.15559620562085344,
+        "final_error_m": 0.1706258562744532,
+        "stop_steps_outside_radius": 86,
+        "last_stop_probability": 0.8402157059325177
+      },
+      {
+        "seed": 215,
+        "target": "red",
+        "reason": "timeout",
+        "first_stop_m": 0.17553018534424863,
+        "closest_error_m": 0.16838966848407824,
+        "final_error_m": 0.17310449620172003,
+        "stop_steps_outside_radius": 118,
+        "last_stop_probability": 0.9731344405514932
+      },
+      {
+        "seed": 215,
+        "target": "blue",
+        "reason": "timeout",
+        "first_stop_m": 0.18775404600101972,
+        "closest_error_m": 0.17917048398768548,
+        "final_error_m": 0.18338968367484107,
+        "stop_steps_outside_radius": 143,
+        "last_stop_probability": 0.9955679099131718
+      }
+    ]
+  }
+}

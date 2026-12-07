@@ -1,0 +1,58 @@
+{
+  "original": {
+    "Inspect the red station": {
+      "raw_action": [
+        0.335195392370224,
+        0.9904663562774658,
+        -19.745210647583008
+      ],
+      "applied": [
+        0.335195392370224,
+        0.9904663562774658
+      ],
+      "stop_probability": 2.6592794076236214e-09,
+      "marker_visible": true
+    },
+    "Inspect the blue station": {
+      "raw_action": [
+        0.5505329966545105,
+        -0.9480279088020325,
+        -20.757354736328125
+      ],
+      "applied": [
+        0.5505329966545105,
+        -0.9480279088020325
+      ],
+      "stop_probability": 9.664855799136103e-10,
+      "marker_visible": true
+    }
+  },
+  "marker_swap": {
+    "Inspect the red station": {
+      "raw_action": [
+        0.5255662202835083,
+        -0.9526480436325073,
+        -24.0095157623291
+      ],
+      "applied": [
+        0.5255662202835083,
+        -0.9526480436325073
+      ],
+      "stop_probability": 3.739381638914136e-11,
+      "marker_visible": true
+    },
+    "Inspect the blue station": {
+      "raw_action": [
+        0.4186880588531494,
+        0.9868625998497009,
+        -22.343538284301758
+      ],
+      "applied": [
+        0.4186880588531494,
+        0.9868625998497009
+      ],
+      "stop_probability": 1.9784478941138218e-10,
+      "marker_visible": true
+    }
+  }
+}

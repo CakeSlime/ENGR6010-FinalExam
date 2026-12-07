@@ -1,0 +1,26 @@
+{
+  "q1_selected": {
+    "checkpoint": "training_runs/q1_final_obstacle_20261205-210118/stages/20000/checkpoint",
+    "step": 20000,
+    "device": "cpu",
+    "agent_sha256": "73d046681978098aa7f2437e8b3900b787d33065a7de11f01f32a4af9c9f7982",
+    "config_sha256": "ffe46634caeaf3959b017333476def7271811b25272dcd580fe4d8c0c5c35abb"
+  },
+  "q1_baseline": {
+    "checkpoint": "training_runs/q1_seeded_20261205-202527/stages/20000/checkpoint",
+    "step": 20000,
+    "device": "cpu",
+    "agent_sha256": "024c24f1a1c9c33e4f133212ecc07b094806da8eaeabf19871ab2bf014c7e6a9",
+    "config_sha256": "cfe96b3ef42fb1d3c724c25d55e4e1e5737aed4c093d82f684ef24c6af5314e9"
+  },
+  "q2_selected": {
+    "checkpoint": "submission/checkpoints/vla_corrective",
+    "head_sha256": "6756c0380bcb8a610908cf9ecd0137c0586816f61542cd3a3960f7d83482d769",
+    "stop_probability_threshold": 0.98
+  },
+  "q2_baseline": {
+    "checkpoint": "training_runs/vla_500_20261204-211308/q2",
+    "head_sha256": "26c84b4cf9baeaceb71f43bb2c9881fc4117779b8c5461ab77e1a3d16fc677df",
+    "stop_probability_threshold": 0.5
+  }
+}
