@@ -12,7 +12,10 @@ from station import COLORS, Station
 
 IMPROVED_TASK = "go2_stop"
 OBSTACLE_TASK = "go2_stop_obstacle"
-AFFINE_TASKS = (IMPROVED_TASK, OBSTACLE_TASK)
+OBSTACLE_MID_TASK = "go2_stop_obstacle_mid"
+STOP_CURRICULUM_TASK = "go2_stop_curriculum"
+OBSTACLE_WEIGHTS = {OBSTACLE_TASK: 3.0, OBSTACLE_MID_TASK: 2.0, STOP_CURRICULUM_TASK: 3.0}
+AFFINE_TASKS = (IMPROVED_TASK, *OBSTACLE_WEIGHTS)
 NATIVE_LOW = np.array([0.0, -1.0], np.float32)
 NATIVE_HIGH = np.ones(2, np.float32)
 
@@ -27,12 +30,13 @@ def native_to_policy(action):
 
 
 class StationEnv(embodied.Env):
-    def __init__(self, seed, diverse=False, improved=False):
+    def __init__(self, seed, diverse=False, improved=False, stop_practice=0.0):
         self.sim = Station()
         self.rng = np.random.default_rng(seed)
         self.done = True
         self.diverse = diverse
         self.improved = improved
+        self.stop_practice = stop_practice
 
     @property
     def obs_space(self):
@@ -59,7 +63,9 @@ class StationEnv(embodied.Env):
             color = self.rng.choice(COLORS)
             recovery = self.diverse and self.rng.random() < 0.65
             near_goal = self.improved and self.rng.random() < 0.2
-            x = self.sim.reset(seed, color, recovery=recovery, near_goal=near_goal)
+            practice = self.stop_practice > 0 and self.rng.random() < self.stop_practice
+            x = self.sim.reset(seed, color, recovery=recovery, near_goal=near_goal,
+                               stop_practice=practice)
             reward, reason = 0.0, ""
         else:
             x, reward, reason = self.sim.step(action["action"], shape_stop=self.improved)
@@ -77,9 +83,12 @@ class StationEnv(embodied.Env):
 
 
 def make_env(config, index, **kwargs):
+    practice = 0.0
+    if config.task == STOP_CURRICULUM_TASK:
+        practice = 0.35 if config.run.steps <= 5000 else 0.15
     env = StationEnv(
         config.seed + index, diverse=config.task in ("go2_diverse", *AFFINE_TASKS),
-        improved=config.task in AFFINE_TASKS,
+        improved=config.task in AFFINE_TASKS, stop_practice=practice,
     )
     return upstream.wrap_env(env, config)
 
@@ -92,11 +101,12 @@ if __name__ == "__main__":
 
     def checked_agent(config):
         global seed_agent
-        if config.task == OBSTACLE_TASK:
+        if config.task in OBSTACLE_WEIGHTS:
             from q1_obstacle_loss import make_obstacle_agent
 
-            agent = make_obstacle_agent(make_agent, config)
-            print("Q1 reconstruction: obstacle returns receive 3x relative LiDAR weight")
+            weight = OBSTACLE_WEIGHTS[config.task]
+            agent = make_obstacle_agent(make_agent, config, weight)
+            print(f"Q1 reconstruction: obstacle returns receive {weight:g}x relative LiDAR weight")
         else:
             agent = make_agent(config)
         if config.task in AFFINE_TASKS:

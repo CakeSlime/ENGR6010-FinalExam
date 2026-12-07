@@ -2,6 +2,7 @@
 
 import argparse
 import json
+import math
 from pathlib import Path
 import numpy as np
 from PIL import Image
@@ -52,7 +53,7 @@ def policy_q1(path, platform=None, *, recorded_previous=False):
     return episode
 
 
-def policy_q2(path, weights, device="auto"):
+def policy_q2(path, weights, device="auto", *, stop_threshold=0.5):
     import clip
     import torch
     from train_q2_pilot import crops
@@ -65,6 +66,9 @@ def policy_q2(path, weights, device="auto"):
         from train_q2_pilot import ActionHead
     from torch.nn.functional import normalize
 
+    if not 0 < stop_threshold < 1:
+        raise ValueError("Q2 stop threshold must be between zero and one")
+    stop_logit = math.log(stop_threshold / (1 - stop_threshold))
     torch.set_num_threads(2)
     if device == "auto":
         device = "cuda" if torch.cuda.is_available() else "cpu"
@@ -101,7 +105,7 @@ def policy_q2(path, weights, device="auto"):
                 geometry = torch.tensor(marker_geometry(frame), device=device)[None]
                 inputs.extend([geometry, (200 * (text @ anchors.T)).softmax(-1)])
             value = head(*inputs)[0].cpu().numpy()
-            return np.zeros(2) if value[2] > 0 else value[:2]
+            return np.zeros(2) if value[2] > stop_logit else value[:2]
 
         return decide
 
@@ -119,16 +123,20 @@ def main():
     p.add_argument("--device", choices=["cpu", "cuda"], default=None)
     p.add_argument("--recovery", action="store_true")
     p.add_argument("--no-gifs", action="store_true", help="Skip renderer for Q1 or expert")
+    p.add_argument("--q2-stop-threshold", type=float, default=0.5)
     p.add_argument("--max-steps", type=int, default=200)
     a = p.parse_args()
     if a.max_steps < 1 or a.layouts < 1:
         p.error("--max-steps and --layouts must be positive")
     if a.no_gifs and a.model == "q2":
         p.error("Q2 requires camera rendering")
+    if not 0 < a.q2_stop_threshold < 1:
+        p.error("--q2-stop-threshold must be between zero and one")
     if a.model == "q1":
         episode = policy_q1(a.run, a.device)
     elif a.model == "q2":
-        episode = policy_q2(a.run, a.weights, a.device or "auto")
+        episode = policy_q2(a.run, a.weights, a.device or "auto",
+                            stop_threshold=a.q2_stop_threshold)
     else:
         episode = lambda color: lambda sim, obs, first, reward: sim.expert()
     sim = Station()

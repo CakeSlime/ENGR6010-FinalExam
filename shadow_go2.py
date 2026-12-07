@@ -1,8 +1,11 @@
 """Generate offline Go2 policy proposals from local sensor recordings."""
 
 import argparse
+from contextlib import redirect_stdout
 import json
 from pathlib import Path
+import sys
+import time
 
 import numpy as np
 from PIL import Image
@@ -47,13 +50,26 @@ def main():
     parser.add_argument("recording", type=Path)
     parser.add_argument("--target", choices=COLORS, required=True)
     parser.add_argument("--weights", type=Path, default=Path(".external/weights/ViT-B-32.pt"))
+    parser.add_argument("--q2-stop-threshold", type=float, default=0.5)
+    parser.add_argument("--validate-only", action="store_true", help="Check records without loading the model")
+    parser.add_argument("--max-gap-s", type=float, help="Reject larger gaps between consecutive packets")
     args = parser.parse_args()
-    if args.model == "q1":
-        decide = policy_q1(args.run, platform="cpu", recorded_previous=True)(args.target)
-    else:
-        decide = policy_q2(args.run, str(args.weights.resolve()), device="cpu")(args.target)
+    if args.max_gap_s is not None and (not np.isfinite(args.max_gap_s) or args.max_gap_s <= 0):
+        parser.error("--max-gap-s must be positive and finite")
+    if not 0 < args.q2_stop_threshold < 1:
+        parser.error("--q2-stop-threshold must be between zero and one")
+    if not args.validate_only:
+        with redirect_stdout(sys.stderr):
+            if args.model == "q1":
+                decide = policy_q1(args.run, platform="cpu", recorded_previous=True)(args.target)
+            else:
+                decide = policy_q2(
+                    args.run, str(args.weights.resolve()), device="cpu",
+                    stop_threshold=args.q2_stop_threshold,
+                )(args.target)
 
     previous_time = None
+    packets = 0
     with args.recording.open() as recording:
         for line_number, line in enumerate(recording, 1):
             try:
@@ -62,24 +78,37 @@ def main():
                 first = previous_time is None
                 if not np.isfinite(timestamp) or (not first and timestamp <= previous_time):
                     raise ValueError("Source timestamps must be finite and strictly increasing")
+                if not first and args.max_gap_s is not None and timestamp - previous_time > args.max_gap_s:
+                    raise ValueError("Recording gap exceeds --max-gap-s")
                 if args.model == "q1":
-                    obs = q1_observation(row, first)
-                    action = decide(None, obs, first, 0.0)
+                    camera, obs = None, q1_observation(row, first)
                 else:
                     with Image.open(args.recording.parent / row["frame"]) as image:
-                        camera = RecordedCamera(np.asarray(image.convert("RGB")))
-                    action = decide(camera, None, first, 0.0)
-                vx, yaw = np.clip(finite_vector(action, 2), [0, -1], 1) * MAX_SPEED
+                        camera, obs = RecordedCamera(np.asarray(image.convert("RGB"))), None
+                if not args.validate_only:
+                    started = time.perf_counter()
+                    with redirect_stdout(sys.stderr):
+                        action = decide(camera, obs, first, 0.0)
+                    inference_ms = 1000 * (time.perf_counter() - started)
+                    vx, yaw = np.clip(finite_vector(action, 2), [0, -1], 1) * MAX_SPEED
             except (KeyError, OSError, TypeError, ValueError) as exc:
                 raise SystemExit(f"{args.recording}:{line_number}: {exc}") from exc
             previous_time = timestamp
-            print(json.dumps(dict(
+            packets += 1
+            if args.validate_only:
+                continue
+            proposal = dict(
                 mode="offline_shadow", model=args.model, target=args.target,
                 timestamp_s=timestamp, proposed_vx_mps=vx,
-                proposed_yaw_radps=yaw,
-            ), allow_nan=False), flush=True)
+                proposed_yaw_radps=yaw, inference_ms=inference_ms,
+            )
+            if args.model == "q2":
+                proposal["stop_threshold"] = args.q2_stop_threshold
+            print(json.dumps(proposal, allow_nan=False), flush=True)
     if previous_time is None:
         raise SystemExit(f"No packets in {args.recording}")
+    if args.validate_only:
+        print(json.dumps(dict(mode="offline_validation", model=args.model, packets=packets)))
 
 
 if __name__ == "__main__":

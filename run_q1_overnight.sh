@@ -15,8 +15,9 @@ if [[ ${1:-} != "--worker" ]]; then
     esac
     if [[ $# -gt 5 || ( "$mode" != new && "$mode" != resume ) ||
           ( "$device" != cpu && "$device" != cuda ) ||
-          ( "$variant" != online && "$variant" != expert && "$variant" != expert-obstacle ) ]]; then
-        echo "Usage: $0 new|resume RUN [--smoke|--segmented|--segmented-smoke] [cuda|cpu] [online|expert|expert-obstacle]" >&2
+          ( "$variant" != online && "$variant" != expert && "$variant" != expert-obstacle &&
+            "$variant" != expert-obstacle-mid && "$variant" != expert-curriculum ) ]]; then
+        echo "Usage: $0 new|resume RUN [--smoke|--segmented|--segmented-smoke] [cuda|cpu] [online|expert|expert-obstacle|expert-obstacle-mid|expert-curriculum]" >&2
         exit 2
     fi
     if [[ "$profile" != --segmented* && ( "$device" != cuda || "$variant" != online ) ]]; then
@@ -60,6 +61,7 @@ device=$4
 replay_variant=$5
 training_task=go2_stop
 if [[ "$replay_variant" == expert-obstacle ]]; then training_task=go2_stop_obstacle; fi
+if [[ "$replay_variant" == expert-obstacle-mid ]]; then training_task=go2_stop_obstacle_mid; fi
 trap 'code=$?; printf "%s FAILED line %s (exit %s)\n" "$(date -Is)" "$LINENO" "$code" >&2; exit "$code"' ERR
 source env.sh
 mkdir -p gpu_verification "$out/stages"
@@ -67,6 +69,8 @@ python=.venv-q1-gpu/bin/python
 export XLA_PYTHON_CLIENT_PREALLOCATE=false XLA_PYTHON_CLIENT_MEM_FRACTION=0.70
 export JAX_COMPILATION_CACHE_DIR="$PWD/.external/jax-cache"
 export MPLBACKEND=Agg
+
+if [[ "$replay_variant" == expert-curriculum ]]; then training_task=go2_stop_curriculum; fi
 
 segmented=false
 eval_device=cuda
@@ -80,6 +84,7 @@ if [[ "$profile" == --segmented* ]]; then
 fi
 if [[ "$profile" == --segmented ]]; then
     targets=(5000 10000 20000)
+    if [[ "$replay_variant" == expert-curriculum ]]; then targets=(5000 10000); fi
     nav_layouts=2
     nav_steps=200
     forecast_layouts=6

@@ -55,7 +55,7 @@ class Station:
         self.renderer = None
         self.ids = [self.model.geom(c).id for c in COLORS]
 
-    def reset(self, seed, color, *, recovery=False, near_goal=False):
+    def reset(self, seed, color, *, recovery=False, near_goal=False, stop_practice=False):
         rng = np.random.default_rng(seed)
         positions = np.column_stack(
             [
@@ -70,7 +70,9 @@ class Station:
         self.color = color
         self.data.time = 0.0
         self.control.reset()
-        if near_goal:
+        if stop_practice:
+            self.data.qpos[:2] = self.goal + [rng.uniform(-0.13, -0.08), rng.uniform(-0.04, 0.04)]
+        elif near_goal:
             self.data.qpos[:2] = self.goal + [rng.uniform(-0.34, -0.18),
                                              rng.uniform(-0.12, 0.12)]
         elif recovery:

@@ -62,9 +62,15 @@ def main():
     parser.add_argument("--stride", type=int, default=8)
     parser.add_argument("--dense-tail", type=int, default=0,
                         help="Keep every frame from the final N transitions")
+    parser.add_argument("--corrective", type=Path,
+                        help="Additional simulator roll-ins with expert action labels")
+    parser.add_argument("--init-head", type=Path, help="Warm-start from a spatial VLA head")
+    parser.add_argument("--learning-rate", type=float, default=0.003)
     args = parser.parse_args()
     if args.epochs < 1 or args.stride < 1:
         parser.error("--epochs and --stride must be positive")
+    if not math.isfinite(args.learning_rate) or args.learning_rate <= 0:
+        parser.error("--learning-rate must be finite and positive")
     if args.dense_tail < 0:
         parser.error("--dense-tail must be nonnegative")
     args.out.mkdir(parents=True, exist_ok=False)
@@ -89,9 +95,18 @@ def main():
             ).float()
         ).cpu()
     rows = []
-    for file in sorted(args.recordings.glob("*.npz")):
+    recordings = [(file, False) for file in sorted(args.recordings.glob("*.npz"))]
+    if args.corrective is not None:
+        additions = sorted(args.corrective.glob("*.npz"))
+        if not additions:
+            raise ValueError(f"No corrective trajectories in {args.corrective}")
+        recordings.extend((file, True) for file in additions)
+    for file, corrective in recordings:
         with np.load(file) as data, torch.inference_mode():
-            if str(data["reason"]) != "arrival":
+            if corrective:
+                if not bool(data["corrective_labels"]):
+                    raise ValueError(f"Missing corrective label provenance in {file}")
+            elif str(data["reason"]) != "arrival":
                 continue
             text = (
                 encoder.encode_text(
@@ -144,7 +159,9 @@ def main():
     encode_seconds = time.perf_counter() - started
     training_started = time.perf_counter()
     head = ActionHead().to(device)
-    optim = torch.optim.AdamW(head.parameters(), lr=0.003)
+    if args.init_head is not None:
+        head.load_state_dict(torch.load(args.init_head, map_location=device, weights_only=True))
+    optim = torch.optim.AdamW(head.parameters(), lr=args.learning_rate)
     best = float("inf")
     (args.out / "model_type.txt").write_text("CLIP crops and marker geometry v2")
     history = []
@@ -183,6 +200,12 @@ def main():
             test[-1],
         ),
         history=history,
+        epochs=args.epochs,
+        stride=args.stride,
+        dense_tail=args.dense_tail,
+        learning_rate=args.learning_rate,
+        corrective=str(args.corrective) if args.corrective else None,
+        initial_head=str(args.init_head) if args.init_head else None,
         device=device,
         feature_seconds=encode_seconds,
         optimizer_seconds=time.perf_counter() - training_started,

@@ -7,7 +7,7 @@ steps=${3:?Supply a total step limit}
 device=${4:-cuda}
 task=${5:-go2_stop}
 case "$task" in
-  go2_stop|go2_stop_obstacle) ;;
+  go2_stop|go2_stop_obstacle|go2_stop_obstacle_mid|go2_stop_curriculum) ;;
   *) echo "Unknown Q1 training task: $task" >&2; exit 2 ;;
 esac
 case "$device" in
