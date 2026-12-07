@@ -11,6 +11,8 @@
 
 The [model manifest](evidence/model_manifest.json) records the frozen checkpoint paths and SHA-256 hashes. The [exam requirements checklist](../final_reports/ENGR6010_Final_Exam_Requirements_Checklist.md) maps the official slide requirements to evidence. Follow the [final delivery checklist](FINAL_SUBMISSION_CHECKLIST.md) and [video upload instructions](VIDEO_UPLOAD.md) after collecting physical footage. [GitHub repository](https://github.com/CakeSlime/ENGR6010-FinalExam)
 
+The [Python presentation](../presentation/README.md) uses the same frozen experiments and recorded media for offline demonstrations. It includes a [presenter guide](../presentation/PRESENTER_GUIDE.md) and a [printable keyboard sheet](../presentation/KEYS.pdf).
+
 Physical testing remains pending. The [lab quickstart](../LAB_TEST_QUICKSTART.md), [printable checklist](../LAB_PRINTABLE_CHECKLIST.pdf) and [supervised checklist](../GO2_SUPERVISED_CHECKLIST.md) cover stationary capture and offline model proposals.
 
 ## Figures

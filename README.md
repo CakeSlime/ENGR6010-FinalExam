@@ -7,6 +7,7 @@ A physically actuated MuJoCo Go2 inspects one of two colored stations. Q1 receiv
 | Deliverable | Location |
 |---|---|
 | Final reports, videos and exam checklist | [Submission index](submission/README.md) |
+| Interactive exam presentation | [Python presentation and launch instructions](presentation/README.md) |
 | Collected training data and provenance | [Dataset index and verification](submission/data/README.md) |
 | Selected checkpoints, scores and commands | [Experiment results](FINAL_EXAM_STATUS.md) · [Checkpoint manifest](submission/evidence/model_manifest.json) |
 | Stationary Go2 lab session | [Lab quickstart](LAB_TEST_QUICKSTART.md) · [Supervised checklist](GO2_SUPERVISED_CHECKLIST.md) |
