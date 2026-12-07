@@ -4,7 +4,7 @@
 
 Tyler O’Donnell · ENGR 6010 AI in Robotics · Middle Tennessee State University
 
-Plan about **13 minutes** at the pace below. Use the recorded demonstrations for the main talk. Start in fullscreen with `--offline`. Space or Right advances one build or scene. Left reverses, R restarts the current animation and P holds the current frame. The numbers below are shown in the footer. [Keyboard sheet](KEYS.pdf)
+Plan about **14 minutes** at the pace below. Use the recorded demonstrations for the main talk. Start in fullscreen with `--offline`. Space or Right advances one build or scene. Left reverses, R restarts the current animation and P holds the current frame. The numbers below are shown in the footer. [Keyboard sheet](KEYS.pdf)
 
 | # | Time | Visual and talking point | What to do |
 |---|---:|---|---|
@@ -22,7 +22,7 @@ Plan about **13 minutes** at the pace below. Use the recorded demonstrations for
 | 12 | 0:55 | On one recorded image, red and blue turn in opposite directions. When the observed panels swap, the same instruction requests the opposite turn. Latency in this view is for the recorded CPU policy call. | C changes text. M swaps images. B selects the original or corrective head. O restores recorded playback. |
 | 13 | 0:50 | Compare 26/40 with 31/40 fresh canonical arrivals, with no canonical collisions. The paraphrase suite is separate and both reached 1/20. Offline action agreement cannot measure a trajectory that changes the next view. | B changes the details column. Space shows paraphrases. |
 | 14 | 0:55 | Replay successful red and blue trials. Show a timeout from stopping outside tolerance. After the accepted timeout, compare a paraphrase failure. | T cycles red success, blue success, canonical timeout, paraphrase timeout. P to freeze a near-goal frame. |
-| 15 | 0:35 | Describe supervised stationary camera, LiDAR and odometry capture and the pending verified alignment. Keep shadow proposals separate from physical navigation. | If genuine capture analysis is available, show camera with A, LiDAR with S, analysis with D and a permitted recorded excerpt with V. |
+| 15 | 1:35 | Show Go2 raw points and odometry. Compare 4 Hz raw camera-off, 1.9 Hz camera-on and 10 Hz required. Under the upright swap, 37/37 pairs had relative steering agreement, with only 3 opposite signs. Red near requested zero stops in 18 frames. | S for observed points, D to replay receipt timing and M then N for the actual camera comparisons. O is optional. |
 | 16 | 0:30 | Summarize the obstacle-reconstruction trade-off, canonical VLA gain and wording gap. State what the supported evidence can establish. | End here. Q exits. |
 
 ## Optional technical discussion

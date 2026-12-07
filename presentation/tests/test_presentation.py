@@ -216,6 +216,40 @@ class EvidenceTests(unittest.TestCase):
         self.assertNotIn("q2_worker", state.values)
         self.assertEqual(state.values["q2_worker_note"], "CPU worker failed")
 
+    def test_verified_physical_evidence_and_pair_counts(self):
+        data = load_physical()
+        report = data.report
+        self.assertEqual(report["mode"], "verified_stationary_physical")
+        self.assertFalse(report["motion_enabled"])
+        self.assertFalse(report["q1"]["forecast_scored"])
+        self.assertEqual(report["q1"]["required_hz"], 10)
+        trials = report["q1"]["trials"]
+        self.assertEqual(trials["off_pre"]["streams"]["raw"]["count"], 34)
+        self.assertEqual(trials["on"]["streams"]["raw"]["count"], 15)
+        q2 = report["q2"]
+        self.assertEqual(q2["physical_controlled_frames"], 74)
+        self.assertEqual(sum(p["ordered_turns"] for p in q2["paired_steering"]), 37)
+        self.assertEqual(sum(p["opposite_turns"] for p in q2["paired_steering"]), 3)
+        near = q2["layouts"]["D"]["prompts"]["red"]
+        self.assertEqual((near["frames"], near["stop_count"]), (18, 0))
+
+    def test_physical_offline_controls_display_recorded_views(self):
+        deck = Deck(offline=True)
+        deck.key("4")
+        for key, label in (
+            ("a", "Initial marker configurations"),
+            ("s", "Raw and deskewed LiDAR point clouds"),
+            ("d", "Arrival timing over each eight-second window"),
+            ("m", "Upright objects with positions swapped"),
+            ("n", "Farther and near red marker"),
+            ("o", "Measured odometry · stationary"),
+        ):
+            with self.subTest(key=key):
+                deck.key(key)
+                canvas = deck.draw()
+                self.assertIn(label, text_values(canvas))
+                self.assertFalse(layout_bounds(canvas))
+
     def test_mock_capture_cannot_appear_as_physical_evidence(self):
         with tempfile.TemporaryDirectory() as folder:
             summary = Path(folder) / "physical_results_summary.json"

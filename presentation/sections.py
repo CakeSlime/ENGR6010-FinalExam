@@ -6,6 +6,7 @@ from pathlib import Path
 from bisect import bisect_right
 
 from ui import ROOT, Scene, color
+from physical import EVIDENCE, physical_evidence
 
 SUBMISSION = ROOT / "submission"
 CAMERA = SUBMISSION / "demonstrations/q2/fresh_grounding_original.png"
@@ -66,9 +67,18 @@ class PhysicalEvidence:
 
 
 def load_physical(path=None, approved_clip=None):
-    if path is None:
-        return PhysicalEvidence()
-    folder = Path(path)
+    folder = EVIDENCE if path is None else Path(path)
+    curated = folder / "results.json"
+    if curated.is_file():
+        try:
+            report = json.loads(curated.read_text())
+            if (report["mode"] == "verified_stationary_physical" and report["motion_enabled"] is False
+                    and report["q1"]["forecast_scored"] is False and report["q2"]["physical_controlled_frames"] > 0):
+                clip = Path(approved_clip) if approved_clip else SUBMISSION / "videos/Q2_VLA_Physical.mp4"
+                return PhysicalEvidence(folder, report, clip)
+        except (OSError, KeyError, TypeError, ValueError):
+            pass
+        return PhysicalEvidence(status="The curated stationary evidence failed validation.")
     if not (folder / "physical_results_summary.json").exists():
         folder = folder / "analysis"
     try:
@@ -105,7 +115,10 @@ def movie_excerpt(path):
 
 
 def physical(c, s, t):
-    evidence = s.physical or PhysicalEvidence()
+    evidence = s.physical if s.physical is not None else load_physical()
+    if evidence.report and evidence.report.get("mode") == "verified_stationary_physical":
+        physical_evidence(c, s, t, evidence, movie_excerpt)
+        return
     c.panel((96, 266, 1128, 922))
     c.panel((1153, 266, 1824, 922))
     if evidence.report is None:
@@ -145,7 +158,7 @@ def physical(c, s, t):
         except (OSError, IndexError, ValueError, ImportError):
             c.missing(media_box)
     else:
-        title_text, file = boxes[selected]
+        title_text, file = boxes.get(selected, boxes["camera"])
         c.text(132, 350, title_text, 29, bold=True)
         c.image(evidence.path / file, media_box)
     c.text(1190, 303, "Captured data and proposals", 30, bold=True)
@@ -178,7 +191,7 @@ def conclude(c, s, t):
     c.text(1000, 552, "Paraphrasing reduced arrivals to 1 of 20.\nPremature stops remained visible in\nrecorded policy traces.", 29, "muted", spacing=12)
     c.rect((96, 780, 1824, 929), "dark", radius=16)
     c.text(135, 816, "Next engineering test", 34, "white", True)
-    c.text(135, 874, "Verify range alignment and camera grounding on a stationary Go2 before considering supervised motion.",
+    c.text(135, 874, "Improve LiDAR delivery and calibration, then validate stopping and target selection before supervised motion.",
            27, "#dce9ef", max_width=1620)
 
 
@@ -201,7 +214,9 @@ ENDING = [
           "Stationary acquisition and offline model evaluation", "physical", physical,
           controls={
               "a": ("camera", change_view("camera")), "s": ("LiDAR", change_view("lidar")),
-              "d": ("analysis", change_view("analysis")), "v": ("clip", change_view("clip")),
+              "d": ("timing", change_view("analysis")), "v": ("clip", change_view("clip")),
+              "m": ("upright swap", change_view("swap")), "n": ("far / near", change_view("distance")),
+              "o": ("odometry", change_view("odom")),
           }),
     Scene("conclusions", "What did the experiments establish?",
           "Frozen checkpoints · fresh simulation evidence", "conclusions", conclude),

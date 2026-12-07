@@ -1,6 +1,6 @@
 # Autonomous Intelligent Inspection Using the Unitree Go2
 
-An interactive Python presentation for Tyler O’Donnell’s ENGR 6010 AI in Robotics final exam at Middle Tennessee State University. Due December 8, 2026 at 5 PM CST. The 13-minute main talk uses frozen simulation evidence, animated explanations and keyboard-controlled comparisons. [Presenter guide](PRESENTER_GUIDE.md) · [Technical reference](TECHNICAL_REFERENCE.md) · [Printable keyboard sheet](KEYS.pdf)
+An interactive Python presentation for Tyler O’Donnell’s ENGR 6010 AI in Robotics final exam at Middle Tennessee State University. Due December 8, 2026 at 5 PM CST. The 13-minute main talk uses frozen simulation results, measured physical evidence, animated explanations and keyboard-controlled comparisons. [Presenter guide](PRESENTER_GUIDE.md) · [Technical reference](TECHNICAL_REFERENCE.md) · [Printable keyboard sheet](KEYS.pdf)
 
 ## Install and launch
 
@@ -35,14 +35,9 @@ The presentation reads the submitted scan and replay arrays, manifests, checkpoi
 
 Scene 12 opens using previously measured CPU VLA outputs on the saved original and swapped simulator frames. Press C for the other canonical target, M for the other image and B for the other head. To measure a new policy call, launch without `--offline` and press L. The bounded CPU worker imports the existing `.venv-q2-gpu` environment, pinned CLIP sources and local weights. An explicit notice identifies loading or unavailable inference alongside the recorded result. Press O for recorded playback. Timing refers to the policy call and is labelled separately from model load. [Probe records](assets/q2_recorded_probe.json) · [VLA evaluation data](../submission/evidence/q2/)
 
-Physical testing starts as pending. Once a valid supervised capture has been analyzed, point the presentation at the analysis output. Supply an optional approved local MP4 or GIF excerpt. The loader checks the current lab summary’s stationary provenance, keeps mock inputs out of the scene, and displays available images and proposal metrics. Physical motion and network connections are outside the presentation.
+Scene 15 opens with the verified stationary Go2 camera views and recorded offline proposals. A shows initial images, M compares the upright swap, N compares farther and near red scenes, S shows actual LiDAR points, D animates measured receipt timing, and O displays odometry. Public camera views keep real marker pixels and mask the background. All physical movement control stayed disabled. The link and sensor receipts left Q1 below its required 10 Hz. A local legacy capture can still be opened with `--physical-dir`.
 
-```bash
-.venv-presentation/bin/python presentation/main.py --fullscreen --offline --section physical \
-  --physical-dir /path/to/go2/analysis --physical-video /path/to/approved_excerpt.mp4
-```
-
-[Go2 lab workflow](../LAB_TEST_QUICKSTART.md)
+[Physical evidence and methods](../submission/evidence/physical/README.md)
 
 ## Tests and image export
 

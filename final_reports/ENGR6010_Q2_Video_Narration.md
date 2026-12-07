@@ -1,11 +1,11 @@
-# Q2 video narration · Vision-language-action policy
+# Q2 narration · Vision–language–action policy
 
-Tyler O’Donnell · ENGR 6010 · Approximately 80 seconds before the physical segment
+Tyler O’Donnell · ENGR 6010 AI in Robotics · Read over the captioned combined MP4.
 
-| Time | Visual | Narration |
-|---|---|---|
-| 0:00–0:17 | Start with the red-station approach. [Layout 900, red](../submission/demonstrations/q2/fresh_900_red.gif) | “This vision-language-action policy uses a forward camera and a text instruction to guide a simulated Go2 to a colored inspection station. Frozen CLIP encodes the instruction and image crops. A small learned head combines those features with marker geometry and predicts forward motion, yaw and stopping.” |
-| 0:17–0:33 | Show the same-view instruction test and the scene with swapped marker colors. [Grounding probe](../submission/figures/q2_instruction_and_marker_swap.png) | “On the same image, changing the instruction from red to blue reversed the turn direction. Swapping the two markers in the simulator reversed each instruction’s turn direction again. This tests whether both the picture and the instruction affect the commanded turn.” |
-| 0:33–0:53 | Show the comparison chart and the canonical stopping failure. [Results](../submission/figures/q2_training_and_results.png) · [Layout 905, blue](../submission/demonstrations/q2/fresh_905_blue.gif) | “I added expert corrections on approach and recovery roll-ins and chose a stop threshold of 0.98 on development trials. On 40 fresh trials with the trained instruction wording, the corrective policy arrived 31 times, compared with 26 for the original head. The other nine corrective trials timed out, with no collisions in this suite.” |
-| 0:53–1:18 | Show a paraphrase timeout, labeled with its instruction. [Layout 1100, red](../submission/demonstrations/q2/fresh-text_1100_red.gif) | “With new phrasing, such as ‘check the red panel,’ the corrective policy reached only one of 20 targets. The model could still identify the intended color in a controlled example, but its action outputs changed. Offline prediction measures agreement at recorded frames. Closed-loop testing also checks how those commands change later views, approach and stopping.” |
-| 1:18 onward | **Pending physical footage.** Insert the actual stationary camera frames, marker-swap capture and offline proposals when available. [Lab checklist](../GO2_SUPERVISED_CHECKLIST.md) | **Record now if ending with simulation:** “Physical Go2 testing is pending. These navigation scores are all from simulation.” **After physical capture:** Describe the actual camera setup, language prompts and measured shadow results. Report physical navigation only if an approved trial actually occurred. |
+| Segment | Narration |
+| --- | --- |
+| Simulation opening | “This policy uses a front image and a station instruction. Frozen CLIP encodes the three image crops and the text. A learned head uses those features together with red and blue marker geometry to predict forward speed, yaw and a stop score.” |
+| Simulation evidence | “Corrective demonstrations and a development-selected stop threshold raised fresh canonical performance from 26 to 31 of 40, with zero collisions. Only one of 20 new-wording trials arrived. The simulation footage includes both successes and failures.” |
+| Physical marker swap | “The frozen policy ran offline on real stationary Go2 camera frames. In the two upright layouts, the left marker's prompt gave a more leftward proposal in all 37 pairs. Only three pairs produced opposite directions. The response changes with the instruction, but it does not reliably choose the proper direction.” |
+| Far and near comparison | “The near red view requested zero stops in 18 frames. Blue background pixels still activated the mask without a designated blue station. The two physical objects differed in shape and the warmed CPU calls took about half a second each.” |
+| Close | “These velocities and stop scores are recorded proposals. Motion control was disabled, so physical navigation and stopping remain unverified.” |

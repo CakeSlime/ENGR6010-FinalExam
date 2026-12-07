@@ -81,11 +81,7 @@ The first final-evaluation shell exited at its tail after writing all four trial
 
 ## Physical testing and official requirements
 
-No physical Go2 sensor connection, command, or motion was made. [The supervised checklist](GO2_SUPERVISED_CHECKLIST.md) provides the exact stationary command and the group source hashes checked by the capture adapter. It uses the lab’s approved SDK2/DDS network setup and records camera, LiDAR, and pose/velocity with receipt and available device timing. The code has been verified with fake advancing and stalled streams. Offline Q1/Q2 inference produced valid JSONL from simulated inputs. The selected VLA threshold is supplied explicitly to shadow evaluation.
-
-A supervised lab session still needs the actual Go2 variant and firmware, approved interface and SDK environment, calibrated camera and LiDAR extrinsics, measured body velocities, source-clock alignment and verified conversion to the 36-ray frame. Q1 additionally needs a registered goal and previous accepted command. Physical behavior and autonomous authorization remain outstanding.
-
-The professor’s eight-slide `Final Exam.pptx` is the official instruction document. The [requirements checklist](final_reports/ENGR6010_Final_Exam_Requirements_Checklist.md) maps its deliverables and theory questions to the current evidence. The course deck is kept outside the repository.
+The December 7 stationary Go2 session recorded camera, raw and deskewed LiDAR and odometry. The frozen corrective VLA was evaluated offline. The 10 Mb/s Ethernet path and delivered cloud rate fell short of DreamerV3’s 10 Hz cadence. The VLA’s relative steering changed with instruction, but opposite yaw signs were uncommon and the near scene triggered no stops. Motion stayed disabled. [Measured physical evidence](submission/evidence/physical/README.md) · [Submission status](FINAL_SUBMISSION_STATUS.md)
 
 ## Repository and handoff
 
@@ -133,4 +129,4 @@ VLA_RECORDINGS=training_runs/vla_reproduction_data/recordings \
 ./run_vla_experiment.sh final training_runs/vla_reproduction
 ```
 
-The [final delivery checklist](submission/FINAL_SUBMISSION_CHECKLIST.md) tracks the remaining physical evidence and video links.
+The [final delivery checklist](submission/FINAL_SUBMISSION_CHECKLIST.md) tracks YouTube verification and Canvas delivery.

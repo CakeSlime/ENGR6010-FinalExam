@@ -4,7 +4,9 @@
     "step": 20000,
     "device": "cpu",
     "agent_sha256": "73d046681978098aa7f2437e8b3900b787d33065a7de11f01f32a4af9c9f7982",
-    "config_sha256": "ffe46634caeaf3959b017333476def7271811b25272dcd580fe4d8c0c5c35abb"
+    "config_sha256": "ffe46634caeaf3959b017333476def7271811b25272dcd580fe4d8c0c5c35abb",
+    "portable_inference_checkpoint": "submission/checkpoints/dreamerv3_selected",
+    "portable_inference_note": "Exact selected config and snapshot for frozen inference. Historical training replay stays in its original workspace."
   },
   "q1_baseline": {
     "checkpoint": "training_runs/q1_seeded_20261205-202527/stages/20000/checkpoint",

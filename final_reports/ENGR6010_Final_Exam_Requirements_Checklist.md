@@ -1,28 +1,24 @@
-# ENGR 6010 final exam requirements checklist
+# ENGR 6010 final exam requirements
 
-Tyler O’Donnell · Middle Tennessee State University
+Tyler O’Donnell · Middle Tennessee State University · December 8, 2026, 5 PM CST
 
-Due December 8, 2026, at 5:00 PM CST
+The official Final Exam PowerPoint contains eight slides. Its task/input/action and collection examples guide model design. The direct deliverables appear on slides 5, 6, 7 and 8. The GitHub paths below are relative to [the project repository](https://github.com/CakeSlime/ENGR6010-FinalExam).
 
-This checklist maps the eight slides in *Final Exam.pptx* to the handoff. Slides 6 and 8 list the deliverables. Slides 2–5 and 7 specify the technical work. The project handoff and experiment notes document implementation and results. The PowerPoint is the official instruction source.
+| Slide | Requirement | Status and supporting experiment | GitHub path | Remaining student action |
+| --- | --- | --- | --- | --- |
+| 2–3 | Train a DreamerV3 world model and define observations and outputs | Complete. 43-value vectors and two high-level actions, plus selected 20,000-step trained agent. Matched seeded and obstacle-weighted tests. | [Training](../train_q1.py) · [Q1 results](../submission/evidence/q1/README.md) | — |
+| 4 | Collect data in simulation or real world | Complete via simulation. Expert seed and online replay use executed actions and aligned boundaries. Stationary physical data are separate. | [Q1 dataset](../submission/data/README.md) | — |
+| 5.1 | Explain deterministic recurrent and stochastic categorical state versus one Gaussian | Complete. Report §4.1 and deck Scene 4. | [Q1 Word](ENGR6010_Final_Exam_Q1_DreamerV3_Tyler_ODonnell.docx) | — |
+| 5.2 | Explain symlog and two-hot stabilization | Complete. Report §4.2 answers for the pinned heads and distinguishes per-logit bounds from full-network gradient stability. | [Q1 Word](ENGR6010_Final_Exam_Q1_DreamerV3_Tyler_ODonnell.docx) | — |
+| 5.3 | Explain a 15-step imagined rollout and critic bootstrap | Complete. Report §4.3 and deck Scene 6. | [Q1 Word](ENGR6010_Final_Exam_Q1_DreamerV3_Tyler_ODonnell.docx) | — |
+| 6 | Q1 collected data in repository folder | Complete. Expert seed and learned online replay with manifest and checksum verifier. | [Q1 training data](../submission/data/README.md) | — |
+| 6 | Q1 training code and detailed README | Complete. CPU segmented procedure, matched forecasts, persistence, and frozen checkpoints. | [README](../README.md) · [Q1 experiment](../FINAL_Q1_EXPERIMENT.md) | — |
+| 6 | Q1 Word report with organized charts | Complete. Simulation outputs, physical LiDAR/odometry and acquisition timing, and limitations. | [Word](ENGR6010_Final_Exam_Q1_DreamerV3_Tyler_ODonnell.docx) · [PDF](ENGR6010_Final_Exam_Q1_DreamerV3_Tyler_ODonnell.pdf) | Submit Word copy in Canvas if requested. |
+| 6 | Q1 video showing simulation and real dog, linked from GitHub as YouTube | Simulation and genuine stationary Go2 camera/cloud/odometry evidence are in the combined MP4. The slide does not specify whether stationary hardware evidence satisfies the real-dog portion. The learned policy did not physically navigate. | [Combined MP4](../submission/videos/Q1_DreamerV3_Simulation_and_Physical.mp4) · [YouTube slot](../submission/README.md#youtube-links) | Upload, verify access, add URL. |
+| 7 | Identify a practical Go2 task and choose a VLA model | Complete. Color-directed inspection with frozen CLIP, spatial geometry and learned act/stop head. | [Q2 Word](ENGR6010_Final_Exam_Q2_VLA_Tyler_ODonnell.docx) · [Model](../train_q2.py) | — |
+| 8 | Q2 collected data in repository folder | Complete. Expert and corrective demonstration data are separated and digest-verified. | [Q2 data](../submission/data/README.md) | — |
+| 8 | Q2 training code and detailed README | Complete. Training and threshold selection, canonical and paraphrase tests, and offline grounding. | [README](../README.md) · [Training and evaluation](../run_vla_experiment.sh) | — |
+| 8 | Q2 Word report with organized charts | Complete. Simulation and stationary offline physical results with actual camera regions, inferred proposals, and limits. | [Word](ENGR6010_Final_Exam_Q2_VLA_Tyler_ODonnell.docx) · [PDF](ENGR6010_Final_Exam_Q2_VLA_Tyler_ODonnell.pdf) | Submit Word copy in Canvas if requested. |
+| 8 | Q2 video showing simulation and real dog, linked from GitHub as YouTube | Simulation plus genuine Go2 camera views and stationary shadow outputs are in the combined MP4. Acceptance of stationary shadow evidence as the real-dog portion is up to the instructor. Zero near-red stop requests and no physical navigation are reported accurately. | [Combined MP4](../submission/videos/Q2_VLA_Simulation_and_Physical.mp4) · [YouTube slot](../submission/README.md#youtube-links) | Upload, verify access, add URL. |
 
-| Slides | Requirement | Local evidence | Status |
-|---|---|---|---|
-| 2–4 | Train a DreamerV3 world model and describe its inputs, outputs and data collection | [Q1 Word report](ENGR6010_Final_Exam_Q1_DreamerV3_Tyler_ODonnell.docx) and [Q1 evidence](../submission/evidence/q1/README.md) | Complete for simulation. The report documents the actual replay prefill, 32-step sequences and scene variation. |
-| 5 | Answer the three DreamerV3 theory questions | [Q1 Word report](ENGR6010_Final_Exam_Q1_DreamerV3_Tyler_ODonnell.docx) | Complete. |
-| 6 | Put Q1 training data in a GitHub folder | [Expert seed, online replay and manifest](../submission/data/README.md) | The selected-run corpus is packaged for publication. Verify availability at the final GitHub commit. |
-| 6 | Include DreamerV3 training code and a detailed README on GitHub | [Training entry point](../train_q1.py), [segmented runner](../run_q1_overnight.sh) and [root README](../README.md) | Local code and documentation present. GitHub publication pending. |
-| 6 | Provide a clear Word report with charts | [Q1 Word report](ENGR6010_Final_Exam_Q1_DreamerV3_Tyler_ODonnell.docx) | Simulation report complete. Physical results section awaits measurements. |
-| 6 | Link a video showing simulation and the real dog on YouTube from the repo | [Q1 simulation video](../submission/videos/Q1_DreamerV3_Simulation.mp4) and [Q1 narration](ENGR6010_Q1_Video_Narration.md) | Simulation video ready. Actual Go2 footage, combined video and YouTube link pending. |
-| 7 | Define a practical robot task and select a suitable VLA | [Q2 Word report](ENGR6010_Final_Exam_Q2_VLA_Tyler_ODonnell.docx) | Complete. The task is instruction-guided inspection of one of two color-marked stations. |
-| 8 | Put Q2 training data in a GitHub folder | [Expert and corrective demonstrations and manifest](../submission/data/README.md) | The selected-run corpus is packaged for publication. Verify availability at the final GitHub commit. |
-| 8 | Include VLA training code and a detailed README on GitHub | [Training entry point](../train_q2.py), [corrective experiment runner](../run_vla_experiment.sh) and [root README](../README.md) | Local code and documentation present. GitHub publication pending. |
-| 8 | Provide a clear Word report with charts | [Q2 Word report](ENGR6010_Final_Exam_Q2_VLA_Tyler_ODonnell.docx) | Simulation report complete. Physical results section awaits measurements. |
-| 8 | Link a video showing simulation and the real dog on YouTube from the repo | [Q2 simulation video](../submission/videos/Q2_VLA_Simulation.mp4) and [Q2 narration](ENGR6010_Q2_Video_Narration.md) | Simulation video ready. Actual Go2 footage, combined video and YouTube link pending. |
-
-## Before submission
-
-- [ ] Complete the supervised stationary Go2 preflight. Save the capture and shadow inference results and enter the measured outcomes in the physical sections. Identify stationary shadow testing as such in the video. [Supervised Go2 checklist](../GO2_SUPERVISED_CHECKLIST.md)
-- [ ] Record the actual hardware footage available under lab approval. Label the hardware activity, supervision and measured outcomes accurately. The Q1 policy has zero fresh arrivals and eleven collisions in simulation and remains unapproved for autonomous hardware movement.
-- [ ] Add the final YouTube URLs to each question’s README when the videos exist and verify viewer access.
-- [ ] Include the final training data and both updated Word reports in the delivery. Verify the approved repository contents, links and access after publication. [Publication notes](../PUBLICATION_NOTES.md) · [Intended GitHub repository](https://github.com/CakeSlime/ENGR6010-FinalExam)
+The presentation is an additional offline demonstration. [Presenter guide](../presentation/PRESENTER_GUIDE.md) · [Physical evidence](../submission/evidence/physical/README.md) · [Canvas and upload steps](../submission/FINAL_SUBMISSION_CHECKLIST.md)

@@ -10,9 +10,12 @@ A physically actuated MuJoCo Go2 inspects one of two colored stations. Q1 receiv
 | Interactive exam presentation | [Python presentation and launch instructions](presentation/README.md) |
 | Collected training data and provenance | [Dataset index and verification](submission/data/README.md) |
 | Selected checkpoints, scores and commands | [Experiment results](FINAL_EXAM_STATUS.md) · [Checkpoint manifest](submission/evidence/model_manifest.json) |
-| Stationary Go2 lab session | [Lab quickstart](LAB_TEST_QUICKSTART.md) · [Supervised checklist](GO2_SUPERVISED_CHECKLIST.md) |
+| Stationary Go2 lab evidence | [Measured sensor and shadow results](submission/evidence/physical/README.md) |
+| Demonstration uploads | [YouTube link slots](submission/README.md#youtube-links) |
 
-All reported model performance comes from simulation. The selected Q1 model cut current obstacle-ray reconstruction error from 1.706 to 0.853 m, with 0/20 fresh arrivals, 11 collisions and worse aggregate forecasts. The selected Q2 model achieved 31/40 fresh canonical arrivals and 1/20 with paraphrased instructions. Physical testing and final video links are pending.
+The selected Q1 policy halved fresh obstacle reconstruction MAE from 1.706 to 0.853 m, with worse aggregate forecasts, 0/20 arrivals and 11 collisions in simulation. The selected Q2 policy achieved 31/40 fresh canonical arrivals versus 26/40 for the reference, with zero canonical collisions and 1/20 paraphrase arrivals.
+
+On the stationary Go2, camera, LiDAR and odometry acquisition worked. Delivered clouds fell short of DreamerV3’s 10 Hz input cadence. The VLA shadow test showed 37/37 relative steering agreements with only 3/37 opposite yaw signs and zero stops on 18 near-red frames. Physical motion stayed disabled.
 
 ## Model and task
 
@@ -36,7 +39,7 @@ source env.sh
 
 Use segmented **CPU** training for Q1. The RTX 4000 Ada encountered a long-run CUDA Xid 31 fault, and CPU checkpoint resume and training were verified. Use PyTorch **CUDA** for Q2. Test outputs go into fresh directories so earlier evidence stays intact.
 
-- Q1 procedure and original weighted ablation are in [FINAL_Q1_EXPERIMENT.md](FINAL_Q1_EXPERIMENT.md). The final handoff documents the additional 2× ablation and stop-practice experiment.
+- The [frozen portable Q1 inference snapshot](submission/checkpoints/dreamerv3_selected/) uses the original selected config and agent. The [model manifest](submission/evidence/model_manifest.json) records the original location and hashes. Q1 procedure and original weighted ablation are in [FINAL_Q1_EXPERIMENT.md](FINAL_Q1_EXPERIMENT.md). The final handoff documents the additional 2× ablation and stop-practice experiment.
 - Use the collected files or regenerate Q2 training data in a fresh directory with `./collect_training.sh training_runs/vla_reproduction_data`. Use `VLA_RECORDINGS=training_runs/vla_reproduction_data/recordings` when running `run_vla_experiment.sh`. See the [dataset index](submission/data/README.md) for the exact offline split and corrective labels.
 - [PUBLICATION_NOTES.md](PUBLICATION_NOTES.md) identifies matched validation files, model provenance and upstream licenses. [GPU_SETUP_STATUS.md](GPU_SETUP_STATUS.md), [SATURDAY_STATUS.md](SATURDAY_STATUS.md), and [TRAINING_INSTRUCTIONS.md](TRAINING_INSTRUCTIONS.md) record development and smoke tests.
 

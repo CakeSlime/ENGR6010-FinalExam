@@ -44,3 +44,6 @@ runs/*/plugins/
 .pypirc
 *.pem
 *.key
+
+/final_submission/
+/final_submission.zip
