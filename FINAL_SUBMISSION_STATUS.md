@@ -24,6 +24,6 @@ Tyler O’Donnell · Middle Tennessee State University · Due December 8, 2026, 
 The local deliverable commit is `0d599d9941e3e53debfe67a2fce12c42ec136913`. The public repository is [CakeSlime/ENGR6010-FinalExam](https://github.com/CakeSlime/ENGR6010-FinalExam). The published deliverable tree is byte-identical to that local commit. [Verified GitHub deliverable commit](https://github.com/CakeSlime/ENGR6010-FinalExam/commit/c1379e084f3d959012928793609d540fb3411012)
 
 1. Record optional narration from the two scripts. The captioned videos can also stand alone. Use the reviewed versions linked from the upload guide.
-2. Upload both combined MP4s to YouTube, verify their playback in a signed-out browser, and fill both watch-link slots in the [submission index](submission/README.md#youtube-links).
+2. Both combined videos are on YouTube. The signed-out watch pages reported playback available. [Watch links](submission/README.md#youtube-links)
 3. Rehearse with `.venv-presentation/bin/python presentation/main.py --fullscreen --offline`. Section 4 jumps to physical evidence.
 4. Submit the repository and official Word reports through the Canvas assignment. Include the verified video URLs if Canvas asks for separate links.

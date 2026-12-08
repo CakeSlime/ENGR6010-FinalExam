@@ -22,7 +22,7 @@ Use the two combined, captioned MP4 files. Each contains the original simulation
 
 1. In YouTube Studio, upload each combined MP4. Paste the corresponding title and description. Use the visibility allowed by the course and lab. An unlisted upload is usually appropriate when the instructor only needs playback by URL.
 2. Open both watch URLs while signed out. Verify that the simulation and physical portions play and that the Go2 integration and shadow-inference labels are visible.
-3. Replace both pending watch-URL slots in [the submission index](README.md#youtube-links). The root README links to that table. Commit and push the verified URL change before Canvas submission.
+3. The verified watch links are in [the submission index](README.md#youtube-links). Update that table if you replace either upload.
 4. Submit the GitHub repository URL and the two official Word reports through the course assignment. Include the individual video URLs if the Canvas form asks for them.
 
 ## Rebuild the videos

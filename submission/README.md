@@ -39,7 +39,7 @@ The full tables are the performance record. All clips above show simulation. Ear
 
 | Question | Verified YouTube watch URL |
 | --- | --- |
-| Q1 DreamerV3 | Awaiting upload |
-| Q2 VLA | Awaiting upload |
+| Q1 DreamerV3 | [Watch Q1 on YouTube](https://youtu.be/bso4cYVtg3A) |
+| Q2 VLA | [Watch Q2 on YouTube](https://youtu.be/BGdFS7FU79E) |
 
-Follow the [upload and verification steps](VIDEO_UPLOAD.md), then insert both watch links in this table.
+Both watch pages reported playback available without signing in.
