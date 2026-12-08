@@ -40,7 +40,7 @@ ANIMATION_KEY = {
     "q2-grounding": ("c", "m", "cm", "b", "bc", "bm", "bcm", "l"),
     "q2-results": ("b",),
     "q2-navigation": ("t", "tt", "ttt"),
-    "physical": ("s", "d", "m", "n", "o", "v"),
+    "physical": ("s", "d", "m", "n", "o", "v", "e"),
 }
 
 

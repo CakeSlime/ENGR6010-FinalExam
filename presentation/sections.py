@@ -217,6 +217,7 @@ ENDING = [
               "d": ("timing", change_view("analysis")), "v": ("clip", change_view("clip")),
               "m": ("upright swap", change_view("swap")), "n": ("far / near", change_view("distance")),
               "o": ("odometry", change_view("odom")),
+              "e": ("external view", change_view("external")),
           }),
     Scene("conclusions", "What did the experiments establish?",
           "Frozen checkpoints · fresh simulation evidence", "conclusions", conclude),

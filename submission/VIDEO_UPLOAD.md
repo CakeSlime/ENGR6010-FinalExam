@@ -27,10 +27,12 @@ Use the two combined, captioned MP4 files. Each contains the original simulation
 
 ## Rebuild the videos
 
-The original simulator videos remain byte-for-byte copies of the previously verified files. Their archives and traces are under `submission/videos/sources/` and the corresponding simulation evidence folders. The physical videos use curated Go2 camera/sensor assets and support adding a separately screened external excerpt.
+The original simulator videos remain byte-for-byte copies of the previously verified files. Their archives and traces are under `submission/videos/sources/` and the corresponding simulation evidence folders. The physical videos use curated Go2 camera/sensor assets and screened external phone excerpts. [External media provenance](evidence/physical/external/README.md)
 
 ```bash
 .venv-q1-gpu/bin/python build_submission_videos.py --out /tmp/engr6010_sim_video_rebuild
 .venv-q1-gpu/bin/python build_physical_videos.py --out /tmp/engr6010_physical_rebuild \
-  --work /tmp/engr6010_curated_camera_frames
+  --work /tmp/engr6010_curated_camera_frames \
+  --q1-phone submission/evidence/physical/external/go2_q1_phone.mp4 \
+  --q2-phone submission/evidence/physical/external/go2_q2_phone.mp4
 ```

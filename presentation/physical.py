@@ -14,7 +14,7 @@ def physical_evidence(c, s, t, evidence, load_clip):
     c.panel((1166, 266, 1824, 937))
     c.pill(127, 294, "PHYSICAL GO2  ·  STATIONARY RECORDING", "teal", 20)
     media = (126, 386, 1112, 900)
-    if display in ("camera", "swap", "distance", "clip"):
+    if display in ("camera", "swap", "distance", "clip", "external"):
         camera(c, evidence, report, display, assets, media, t, load_clip)
     elif display == "analysis":
         sampling(c, report, t)
@@ -26,10 +26,13 @@ def camera(c, evidence, report, display, assets, media, t, load_clip):
     selected = {"camera": ("Initial marker configurations", "initial"),
                 "swap": ("Upright objects with positions swapped", "swap"),
                 "distance": ("Farther and near red marker", "distance"),
-                "clip": ("Recorded physical camera evidence", "initial")}
+                "clip": ("Recorded physical camera evidence", "initial"),
+                "external": ("External phone views of the stationary Go2", "initial")}
     title, key = selected[display]
     c.text(127, 351, title, 30, bold=True)
-    if display == "clip" and evidence.clip and evidence.clip.is_file():
+    if display == "external":
+        c.image(evidence.path / "external/go2_external_layouts.png", (126, 390, 1112, 849))
+    elif display == "clip" and evidence.clip and evidence.clip.is_file():
         try:
             times, frames = load_clip(evidence.clip)
             c.place(frames[max(0, bisect_right(times, t) - 1)], media, False)
@@ -37,7 +40,10 @@ def camera(c, evidence, report, display, assets, media, t, load_clip):
             c.image(assets / "camera_initial.png", media)
     else:
         c.image(assets / f"camera_{key}.png", media)
-    c.text(127, 857, "Original marker pixels · background masked · recorded inference", 22, "muted")
+    caption = ("Camera photographs · cropped for privacy · setup context" if display == "external"
+               else "Recorded video · stationary evidence" if display == "clip"
+               else "Original marker pixels · background masked · recorded inference")
+    c.text(127, 857, caption, 22, "muted")
     q2 = report["q2"]
     c.text(1203, 304, "Frozen VLA · physical frames", 30, bold=True)
     if display == "distance":

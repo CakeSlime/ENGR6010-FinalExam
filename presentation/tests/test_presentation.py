@@ -243,6 +243,7 @@ class EvidenceTests(unittest.TestCase):
             ("m", "Upright objects with positions swapped"),
             ("n", "Farther and near red marker"),
             ("o", "Measured odometry · stationary"),
+            ("e", "External phone views of the stationary Go2"),
         ):
             with self.subTest(key=key):
                 deck.key(key)

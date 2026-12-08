@@ -17,13 +17,13 @@ Tyler O’Donnell · Middle Tennessee State University · Due December 8, 2026, 
 - The operator confirmed that measured physical comparisons agreed where made. The submitted figures and tables use recoverable sensor or inference logs. Nominal design dimensions and standoffs remain nominal. Exact tape readings and independent calibration records were unavailable in the workspace.
 - Read all eight original slides, including the embedded collection example and three theoretical questions. Rendered and visually inspected the Word reports through LibreOffice. Checked all 16 automated presentation tests, the dummy-window launch, the 16-scene export at 1280 × 720, and physical evidence layouts at 1280 × 720, 1366 × 768, 1920 × 1080 and 1920 × 1200.
 - Decoded the simulation and physical videos and checked duration, frames and H.264 playback. Verified the full submitted simulation datasets, loaded the portable Q1 checkpoint with one finite simulated action, ran the offline mock Go2 regression suite, and verified the original physical-record checksums.
-- Publication uses verified camera marker crops and derived plots. The original camera recordings, complete cloud payloads, absolute device timestamps, network identifiers and physical logs remain private. Evidence videos use the actual onboard camera and sensor stream. A separate external phone clip was indicated but has not been supplied as a file.
+- Publication uses verified camera marker crops and derived plots. The original camera recordings, complete cloud payloads, absolute device timestamps, network identifiers and physical logs remain private. Evidence videos use the actual onboard camera and sensor stream. The public demonstrations now include reviewed, muted phone excerpts and the reports and presentation include cropped external photographs. [External media provenance](submission/evidence/physical/external/README.md)
 
 ## Repository and handoff
 
 The local deliverable commit is `0d599d9941e3e53debfe67a2fce12c42ec136913`. The public repository is [CakeSlime/ENGR6010-FinalExam](https://github.com/CakeSlime/ENGR6010-FinalExam). The published deliverable tree is byte-identical to that local commit. [Verified GitHub deliverable commit](https://github.com/CakeSlime/ENGR6010-FinalExam/commit/c1379e084f3d959012928793609d540fb3411012)
 
-1. Record optional narration from the two scripts. The captioned videos can also stand alone. If supplying the external Go2 phone excerpt, include only lab-authorized footage and state that the Go2 was stationary.
+1. Record optional narration from the two scripts. The captioned videos can also stand alone. Use the reviewed versions linked from the upload guide.
 2. Upload both combined MP4s to YouTube, verify their playback in a signed-out browser, and fill both watch-link slots in the [submission index](submission/README.md#youtube-links).
 3. Rehearse with `.venv-presentation/bin/python presentation/main.py --fullscreen --offline`. Section 4 jumps to physical evidence.
 4. Submit the repository and official Word reports through the Canvas assignment. Include the verified video URLs if Canvas asks for separate links.

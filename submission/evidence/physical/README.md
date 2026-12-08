@@ -26,6 +26,8 @@ Collected by Tyler O’Donnell on December 7, 2026 for ENGR 6010 AI in Robotics 
 
 The current optimizer, replay and selected model artifacts were preserved. Local results use capture IDs `go2_lab_20261207-163357`, `go2_controlled_20261207-164921` and `go2_ethernet_20261207-170603_3VI4vm`. In their respective directories, use `sha256sum -c --quiet LAB_SHA256SUMS` for both capture archives and `sha256sum -c --quiet SHA256SUMS` for Ethernet diagnostics. No live robot is needed to use the public evidence.
 
+[External phone excerpts and provenance](external/README.md) show the stationary Go2 setup and original, swapped and single-red arrangements. Experimental measurements remain in the Go2 logs.
+
 ## Reproduce the offline views
 
 From the repository root after installing the independent presentation environment:

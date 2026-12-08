@@ -47,7 +47,13 @@ def camera_clip(question, source_file, scratch, original=False):
 
 def phone_clip(question, video):
     with av.open(str(video)) as container:
-        decoded = [(f.time,f.to_image()) for f in container.decode(video=0) if f.time is not None and f.time <= 10.0]
+        decoded = []
+        for frame in container.decode(video=0):
+            if frame.time is None:
+                continue
+            if frame.time > 10.0:
+                break
+            decoded.append((frame.time, frame.to_image()))
     if len(decoded)<2:
         raise ValueError("Approved phone excerpt is empty")
     # The input is the separately reviewed and sanitized excerpt, not the source phone recording.
@@ -56,7 +62,7 @@ def phone_clip(question, video):
     frames=[im for _,im in decoded]
     def render(t):
         slide=PhysicalSlide(question,"Stationary Unitree Go2 in the lab",
-                            "External camera view. This records the physical setup during the lab session. Motion control stayed disabled.")
+                            "External phone footage shows the lab setup. Sensor and shadow-mode results are shown separately. Motion control stayed disabled.")
         slide.photo(frames[max(0,bisect_right(times,t)-1)],58,129,1164,460)
         return slide.image
     return times[-1]+.08,render
@@ -155,10 +161,13 @@ def concatenate(sources, path, transition_seconds):
 
 def main(args):
     args.out.mkdir(parents=True,exist_ok=True)
-    for question, name, generate in (("Q1","Q1_DreamerV3",scenes_q1),("Q2","Q2_VLA",scenes_q2)):
+    for question, name, generate, phone in (
+        ("Q1", "Q1_DreamerV3", scenes_q1, args.q1_phone),
+        ("Q2", "Q2_VLA", scenes_q2, args.q2_phone),
+    ):
         physical=args.out/(name+"_Physical.mp4")
         if not args.combine_only:
-            encode(physical,generate(args.run,args.work,args.approved_phone))
+            encode(physical,generate(args.run,args.work,phone or args.approved_phone))
         concatenate((VIDEOS/(name+"_Simulation.mp4"),physical),args.out/(name+"_Simulation_and_Physical.mp4"), 6 if question == "Q1" else 7)
 
 
@@ -168,5 +177,7 @@ if __name__=="__main__":
     parser.add_argument("--run",type=Path,default=DEFAULT_RUN)
     parser.add_argument("--work",type=Path,required=True)
     parser.add_argument("--approved-phone",type=Path)
+    parser.add_argument("--q1-phone", type=Path, help="Reviewed Q1 excerpt; overrides --approved-phone for Q1")
+    parser.add_argument("--q2-phone", type=Path, help="Reviewed Q2 excerpt; overrides --approved-phone for Q2")
     parser.add_argument("--combine-only",action="store_true")
     main(parser.parse_args())
